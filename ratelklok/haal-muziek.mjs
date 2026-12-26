@@ -19,7 +19,7 @@ for (const rij of uit) {
   for (const land of ['nl', 'us']) {
     const q = new URLSearchParams({ term: `${t.replace(/[()]/g, '')} ${a}`, entity: 'song', country: land, limit: '25' });
     let res = [];
-    await wacht(3000); // Apple staat ongeveer 20 zoekopdrachten per minuut toe
+    await wacht(4000); // Apple staat ongeveer 20 zoekopdrachten per minuut toe
     for (let p = 0; p < 3; p++) {
       try { res = JSON.parse(execFileSync('curl', ['-sf', '-m', '15', `https://itunes.apple.com/search?${q}`], { encoding: 'utf8' })).results; break; }
       catch (e) { if (p === 2) gevonden = 'geen antwoord van Apple'; await wacht(15000); }
