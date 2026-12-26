@@ -1,26 +1,18 @@
-// Ratelklok offline: toon de bewaarde versie en haal op de achtergrond de nieuwste op.
+// Ratelklok zonder internet: alle bestanden staan op het toestel, alleen de liedjes komen van buiten.
+// Verhoog het nummer bij elke wijziging, anders blijven telefoons de oude versie tonen.
 // Deze worker werkt alleen binnen deze map en alleen met de eigen cache.
-const CACHE = 'ratelklok-6';
-self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'kaarten.js', 'personen.js', 'muziek.js', 'qrcode.js', 'manifest.webmanifest', 'icon-192.png'])));
-  self.skipWaiting();
-});
+const CACHE = 'ratelklok-7';
+const BESTANDEN = ['./', 'lijst.html', 'stijl.css', 'kaarten.js', 'personen.js', 'muziek.js', 'gegevens.js', 'spel.js', 'qrcode.js',
+  'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+self.addEventListener('install', e => e.waitUntil(
+  caches.open(CACHE).then(c => c.addAll(BESTANDEN.map(b => new Request(b, {cache: 'reload'})))).then(() => self.skipWaiting())
+));
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('ratelklok-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())
 ));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
-  const eigen = u.href.startsWith(self.registration.scope);
-  const font = u.hostname === 'fonts.googleapis.com' || u.hostname === 'fonts.gstatic.com';
-  if (e.request.method !== 'GET' || !(eigen || font)) return;
-  e.respondWith(caches.open(CACHE).then(async c => {
-    const oud = await c.match(e.request);
-    const nieuw = fetch(e.request).then(r => {
-      if (r.ok || r.type === 'opaque') c.put(e.request, r.clone());
-      return r;
-    });
-    if (!oud) return nieuw;
-    e.waitUntil(nieuw.catch(() => {}));
-    return oud;
-  }));
+  if (e.request.method !== 'GET' || !u.href.startsWith(self.registration.scope)) return;
+  const zoek = u.pathname.endsWith('/index.html') ? './' : e.request;
+  e.respondWith(caches.open(CACHE).then(c => c.match(zoek, {ignoreSearch: true})).then(bewaard => bewaard || fetch(e.request)));
 });

@@ -1,234 +1,2671 @@
-Love Me Tender|Elvis Presley|1956
-Jailhouse Rock|Elvis Presley|1957
-Johnny B. Goode|Chuck Berry|1958
-I Want to Hold Your Hand|The Beatles|1963
-Oh, Pretty Woman|Roy Orbison|1964
-Yesterday|The Beatles|1965
-(I Can't Get No) Satisfaction|The Rolling Stones|1965
-Yellow Submarine|The Beatles|1966
-Paint It, Black|The Rolling Stones|1966
-Respect|Aretha Franklin|1967
-Brown Eyed Girl|Van Morrison|1967
-Hey Jude|The Beatles|1968
-Venus|Shocking Blue|1969
-Sweet Caroline|Neil Diamond|1969
-Suspicious Minds|Elvis Presley|1969
-Let It Be|The Beatles|1970
-Imagine|John Lennon|1971
-Stairway to Heaven|Led Zeppelin|1971
-Superstition|Stevie Wonder|1972
-Radar Love|Golden Earring|1973
-'t Is weer voorbij die mooie zomer|Gerard Cox|1973
-Waterloo|ABBA|1974
-Bohemian Rhapsody|Queen|1975
-Mamma Mia|ABBA|1975
-Ding-a-dong|Teach-In|1975
-Dancing Queen|ABBA|1976
-Daddy Cool|Boney M.|1976
-Stayin' Alive|Bee Gees|1977
-We Will Rock You|Queen|1977
+// De liedjes van Ratelklok, per genre. Per regel: titel|artiest|jaar van de eerste uitgave.
+// Iets toegevoegd? Voer dan uit: node haal-muziek.mjs (zoekt het fragment van 30 seconden erbij).
+
+# Nederlandse rap
+Holiday Rap|MC Miker G & DJ Sven|1986
+Moordenaars|Osdorp Posse|1992
+Spraakwater|Extince|1995
+Braakwater|Osdorp Posse|1996
+Cocktail|Postmen|1998
+De Bom|Postmen|1998
+Viervoeters|Extince|1998
+Zoete Inval|Extince|1998
+Doekoe|Def Rhymz|1999
+U Wait|Postmen|1999
+Crisis|Postmen|2000
+Origineel Amsterdams|Osdorp Posse|2000
+De Vierde Kaart|Brainpower ft. Lloyd de Meza|2001
+Je Moest Waarschijnlijk Gaan|Brainpower|2001
+Puf|Def Rhymz|2001
+Schudden|Def Rhymz|2001
+Dansplaat|Brainpower|2002
+Alles|Brainpower|2003
+Tjappies & Mammies|Opgezwolle|2003
+Verre Oosten|Opgezwolle|2003
+Moppie|Lange Frans & Baas B ft. Brace|2004
+Zinloos|Lange Frans & Baas B ft. Ninthe|2004
+Het Land Van|Lange Frans & Baas B|2005
+Mellow|Pete Philly & Perquisite, Pete Philly & Perquisite|2005
+Slaap|The Opposites|2005
+Watskeburt?!|De Jeugd Van Tegenwoordig|2005
+'N Beetje Verliefd|Yes-R|2006
+Eigen Wereld|Opgezwolle|2006
+Hoedenplank|Opgezwolle|2006
+Dom, Lomp & Famous|The Opposites ft. Dio & Willie Wartaal|2007
+Hey Schatje|Yes-R ft. Soesi B|2007
+Shenkie|De Jeugd Van Tegenwoordig|2007
+Zoveel Stress|Kempi|2007
+Aye|Dio ft. Sef|2008
+Hollereer|De Jeugd Van Tegenwoordig|2008
+Tijdmachine|Dio ft. Sef|2008
+Broodje Bakpao|The Opposites ft. Sef & Gers|2009
+Licht Uit|The Opposites|2009
+Lotgenoot|Winne|2009
+Slaap Lekker (Fantastig Toch)|Diggy Dex ft. Eva de Rovere|2009
+Get Spanish|De Jeugd Van Tegenwoordig|2010
+Huilend Naar De Club|De Jeugd Van Tegenwoordig|2010
+Nieuwe Dag|Fresku ft. Winne|2010
+Sterrenstof|De Jeugd Van Tegenwoordig|2010
+Twijfel|Fresku|2010
+Bagagedrager|Gers Pardoel ft. Sef|2011
+De Leven|Sef|2011
+Ik Neem Je Mee|Gers Pardoel|2011
+Zijn|Gers Pardoel|2011
+Allermooiste Feestje|Yellow Claw|2012
+Hey DJ|The Opposites|2012
+Krokobil|Yellow Claw ft. Sjaak & Mr. Polska|2012
+Nooit Meer Slapen|Yellow Claw ft. Ronnie Flex, MocroManiac & Jebroer|2012
+Slapeloze Nachten|The Opposites|2012
+Waar Is Kraan|Kraantje Pappie|2012
+De Formule|De Jeugd Van Tegenwoordig|2013
+Een Barkie|De Jeugd Van Tegenwoordig|2013
+Hele Meneer|Adje|2013
+Mijn Alles|Jayh|2013
+Sukkel Voor De Liefde|The Opposites ft. Mr. Probz|2013
+Thunder|Yellow Claw & The Opposites|2013
+Eenmans|Ismo|2014
+Feesttent|Kraantje Pappie ft. MC Jiggy Djé|2014
+Hemel Valt|Typhoon|2014
+Louise|Gers Pardoel|2014
+Mooie Dag|Jayh|2014
+Oeh Na Na|SBMG|2014
+Surfen|Typhoon|2014
+Zandloper|Typhoon ft. Rico & Andre Manuel|2014
+Zusje|Ronnie Flex ft. Mr. Polska|2014
+43|Bokoesam, Lil Kleine & D-Double|2015
+Alaka|Broederliefde ft. Kalibwoy & SBMG|2015
+Drank & Drugs|Lil Kleine & Ronnie Flex|2015
+Investeren In De Liefde|SFB, Ronnie Flex, Lil Kleine & Bokoesam|2015
+Lauw|Boef|2015
+Ma3lish|Sevn Alias ft. Frenna & D-Double|2015
+Manon|De Jeugd Van Tegenwoordig|2015
+Niemand|Ronnie Flex & Mr. Polska|2015
+Nu Sta Je Hier|SFB ft. Broederliefde & Ronnie Flex|2015
+Ravotten|Mr. Polska & Ronnie Flex|2015
+Treur Niet (Ode Aan Het Leven)|Diggy Dex ft. JW Roy|2015
+Do or Die|Jonna Fraser ft. Broederliefde|2016
+Energie|Ronnie Flex ft. Frenna|2016
+Eng|Lijpe|2016
+Gass|Sevn Alias & Jairzinho ft. Jason Futuristic & BKO|2016
+Goud|Lil Kleine|2016
+Jungle|Broederliefde|2016
+Kom Dichterbij Me|Jan Smit & Broederliefde|2016
+Mi No Lob|Broederliefde|2016
+My Love|Frenna ft. Emms & Jonna Fraser|2016
+Pompen|Kraantje Pappie|2016
+4x Duurder|SBMG & Stijco ft. Lil Kleine|2017
+Alleen|Lil Kleine|2017
+Blijf Bij Mij|Ronnie Flex ft. Maan|2017
+Cartier|Dopebwoy ft. Chivv & 3robi|2017
+Come Again|Ronnie Flex ft. Boef|2017
+Darbas|3robi ft. Mula B & LouiVos|2017
+Geven Aan Mijn Neven|Childsplay ft. Mula B|2017
+Habiba|Boef|2017
+Is Dit Over|Ronnie Flex ft. Tabitha|2017
+Krantenwijk|Lil Kleine ft. Boef|2017
+Loterij|Lil Kleine ft. Ronnie Flex|2017
+Oh Na Na|Team Rush Hour & Caza ft. Keizer & Dopebwoy|2017
+Op Me Monnie|Famke Louise|2017
+Patsergedrag|Sevn Alias, Lil Kleine & Boef|2017
+Ride Or Die|Josylvio|2017
+Slapend Rijk|Boef & Sevn Alias|2017
+Traag|Bizzey ft. Jozo & Kraantje Pappie|2017
+Wie Praat Die Gaat|Boef, Ismo & Lijpe|2017
+Beetje Moe|Kevin ft. Lil Kleine & Chivv|2018
+COCA|Bizzey, Yung Felix, Josylvio & Rockywhereyoubeen|2018
+De Zon Op|Diggy Dex|2018
+Drama|Bizzey & Boef|2018
+Fan|Ronnie Flex ft. Famke Louise|2018
+Glasbak|De Jeugd Van Tegenwoordig|2018
+Go Go Club|Bokoesam ft. Chivv|2018
+Hey Meisje|Esko, Josylvio & FLORABWOYY|2018
+Hoe Je Bent|Broederliefde & Frenna|2018
+Ja!|Bizzey ft. Kraantje Pappie, Chivv & Yung Felix|2018
+Lekker He|Poke|2018
+Liefde In De Lucht|Kraantje Pappie ft. Joshua Nolet|2018
+Lil Craney|Kraantje Pappie|2018
+Loco|Yung Felix ft. Poke & Dopebwoy|2018
+Louboutin|Frenna ft. Jonna Fraser, Emms & Idaly|2018
+Mag Het Ff Lekker Gaan|Sevn Alias ft. Josylvio|2018
+Miljonair|$hirak ft. SBMG, Lil' Kleine, Boef & Ronnie Flex|2018
+Omarm Me|Ronnie Flex & BLØF|2018
+Pepepe|Mr. Polska ft. Bizzey|2018
+Snelle Planga|Donnie|2018
+Verleden Tijd|Frenna & Lil Kleine|2018
+Viraal|Frenna ft. Mula|2018
+4 Life|Jonna Fraser, Lil Kleine & $hirak|2019
+birthday|Idaly ft. Emms|2019
+Dichterbij Je|Lil Kleine|2019
+Doekoe|JoeyAK & Djaga Djaga|2019
+DRUP|Bizzey, Kraantje Pappie, Jonna Fraser & Ramiks|2019
+FAKA|Famke Louise ft. Poke|2019
+Gimma|Josylvio|2019
+Guap|Boef ft. Dopebwoy|2019
+Hup|Bizzey ft. SFB|2019
+Lippenstift|Marco Borsato, Snelle & John Ewbank|2019
+My Bébé|Bryan Mg & Frenna|2019
+Only You|Frenna ft. Philly Moré|2019
+Reünie|Snelle|2019
+Snelle Jongen Dunne Jasje|Henkie T & JoeyAK|2019
+Vroeger|Josylvio ft. Esko|2019
+Alles Is Gezegend|Typhoon & Freez|2020
+Als Ik Je Niet Zie|Kevin ft. Yade Lauren|2020
+Champagne Papi|Dopebwoy, 3robi & Boef ft. SRNO|2020
+Corona|Qlas & Blacka & $hirak|2020
+Geen Centen Maar Spullen|Donnie ft. Frans Bauer|2020
+Hyperventilatie|Antoon|2020
+In De Schuur|Snelle & Ronnie Flex|2020
+Jongen Van De Straat|Lil Kleine|2020
+Leuk|Antoon & Big2|2020
+McDrive|Qlas & Blacka ft. Bryan Mg & Priceless|2020
+Nooit Thuis|Boef & Ashafar|2020
+Scooter|Yssi SB ft. Qlas & Blacka, Ashafar & ADF Samski|2020
+Smoorverliefd|Snelle|2020
+Tigers|Bilal Wahib|2020
+Tout Est Bon|Boef & Numidia|2020
+Vakantie|Dopebwoy & Jonna Fraser|2020
+Video Vixen|Bilal Wahib & Bizzey|2020
+Blijven Slapen|Snelle & Maan|2021
+Bon Gepakt|Donnie ft. Rene Froger|2021
+Geen Hype|JoeyAK, Lil Kleine & kevonito|2021
+Ibiza|Bilal Wahib|2021
+MANSORY|Lijpe ft. Frenna|2021
+NIKE TECH|Ashafar ft. Mula, Josylvio, 3robi & JoeyAK|2021
+Schaduw|KA ft. S10|2021
+UHUH|$hirak ft. Ronnie Flex, Yssi SB & Lil Kleine|2021
+Vluchtstrook|Kris Kross Amsterdam, Antoon & Sigourney K|2021
+Amsterdam|Cristian D ft. $hirak, Brysa & Ashafar|2022
+COKE IN DE UITVERKOOP|Mula B & Trobi|2022
+Eyh!|Trobi ft. Josylvio & Poke|2022
+FAKTAP BROEDER|Mula B|2022
+Hotelschool|Antoon|2022
+Olivia|Antoon|2022
+Ome Duo|Trobi, Chivv & Kraantje Pappie|2023
+Pornstar Martini|$hirak ft. Cristian D, Lil Kleine & Boef|2023
+After Six|Broederliefde ft. Antoon & Ronnie Flex|2024
+Chin Chin|Ronnie Flex|2024
+Dansvloerkiller|Broederliefde|2024
+Pretty Girls|Frenna|2024
+Beetje Van Mij|Antoon|2025
+Don Julio Daddy|Jonna Fraser ft. Lil Kleine|2025
+Matcha Coco|Noano ft. Jonna Fraser|2025
+Wat Zou Je Doen?|Turfy Gang & Trobi|2025
+ZAAZAA|Frenna ft. Shallipopi|2025
+100 Tranen|Qlas, Antoon & Boef|2026
+AMG Met Matje|Qlas ft. Mula B|2026
+BADDIES IN HOLLANDA|Issah & Frenna|2026
+Bare Minimum|Frsh, KM & LA$$A|2026
+BLIJF RUSTIG|KM|2026
+De Enige|Antoon|2026
+DJ|Frenna ft. 3ddy|2026
+DRIBBELEN|Venti, FJ & BTJE|2026
+Ewa Safi|Noano & Lil Kleine|2026
+Exotisch|Frsh, 3robi & LA$$A|2026
+Fashionweek|Lil Kleine & Jonna Fraser|2026
+Feestje Op Mijn Graf|The Opposites|2026
+Gassan|3robi, Mensa, Henkie T & SRNO|2026
+Ghetto|Lil Kleine & Qlas|2026
+Go Bad Girl|Jonna Fraser ft. Frenna|2026
+HELLOW|Bryan Mg|2026
+HVB|Mula B ft. Lijpe|2026
+Jij Hebt Mij|Kevin ft. Roxy Dekker|2026
+Lijntje|Lil Kleine & Milolaathetlukken|2026
+Moët Dat Nou|Robert van Hemert & Donnie|2026
+Pistache|Kevin ft. JoeyAK|2026
+POPULAIR|Idaly ft. Ronnie Flex & Frenna|2026
+Snuifbezorgd|Trobi, Mula B & WINSON|2026
+Spaarpot|Qlas & Lijpe|2026
+Stupid (Move It)|Dopebwoy ft. AJ Tracey|2026
+Tot Het Eind Van Mij|Antoon|2026
+VOODOO|Carel & Ronnie Flex|2026
+Zandloopster|Robert van Hemert|2026
+
+# Nederlands en Vlaams
+Geef Mij Maar Amsterdam|Johnny Jordaan|1955
+Brandend Zand|Anneke Grönloh|1962
+Spiegelbeeld|Willeke Alberti|1963
+Een Meisje Van Zestien|Boudewijn de Groot|1966
+Het Land Van Maas En Waal|Boudewijn de Groot|1966
+Sammy|Ramses Shaffy|1966
+Testament|Boudewijn de Groot|1966
+Verdronken Vlinder|Boudewijn de Groot|1966
+Welterusten Mijnheer De President|Boudewijn de Groot|1966
+Mama|Heintje Simons|1967
+Pastorale|Liesbeth List & Ramses Shaffy|1968
+Huilen Is Voor Jou Te Laat|Corry Konings|1970
+Meisjes Met Rode Haren|Arne Jansen|1971
+Zing-Vecht-Huil-Bid-Lach-Werk En Bewonder|Ramses Shaffy|1971
+Wij Zullen Doorgaan|Ramses Shaffy|1972
+'t Is Weer Voorbij Die Mooie Zomer|Gerard Cox|1973
+Jan Klaassen De Trompetter|Rob de Nijs|1973
+Jimmy|Boudewijn de Groot|1973
+Malle Babbe|Rob de Nijs|1973
+Foxie Foxtrot|Nico Haak & De Paniekzaaiers|1975
+Telkens Weer|Willeke Alberti|1975
+Het Kleine Café Aan De Haven|Vader Abraham|1976
+Zeven Dagen Lang|Bots|1976
 't Smurfenlied|Vader Abraham|1977
-Y.M.C.A.|Village People|1978
-I Will Survive|Gloria Gaynor|1978
-Rasputin|Boney M.|1978
-Another Brick in the Wall|Pink Floyd|1979
-Highway to Hell|AC/DC|1979
-Gimme! Gimme! Gimme!|ABBA|1979
-The Winner Takes It All|ABBA|1980
+De Vlieger|André Hazes|1977
+Het Werd Zomer|Rob de Nijs|1977
+KL 204 (Als Ik God Was)|Peter Koelewijn|1977
+Oerend Hard|Normaal|1977
+Flappie|Youp van 't Hek|1978
+Laat Me|Ramses Shaffy|1978
+Opzij|Herman van Veen|1979
 De Vogeltjesdans|De Electronica's|1980
-Zij gelooft in mij|André Hazes|1981
-Eye of the Tiger|Survivor|1982
-Africa|Toto|1982
-Is dit alles|Doe Maar|1982
+Foto Van Vroeger|Rob de Nijs|1980
+Een Beetje Verliefd|André Hazes|1981
+Het Laatste Rondje|André Hazes|1981
+Je Loog Tegen Mij|Drukwerk|1981
+Sinds 1 Dag Of 2 (32 Jaar)|Doe Maar|1981
+Smoorverliefd|Doe Maar|1981
+Zij Gelooft In Mij|André Hazes|1981
+België (Is Er Leven Op Pluto)|Het Goede Doel|1982
+Belle Hélène|Doe Maar|1982
+Bloedend Hart|De Dijk|1982
+Counting Sheep|Jan Rot|1982
+De Bom|Doe Maar|1982
+Deurdonderen|Normaal|1982
+Doris Day|Doe Maar|1982
+Is Dit Alles|Doe Maar|1982
+Net Als In De Film|Toontje Lager|1982
+Schijn 'n Lichtje Op Mij|Drukwerk|1982
+Sinterklaas (Wie Kent Hem Niet)|Het Goede Doel|1982
 Vriendschap|Het Goede Doel|1982
-Sweet Dreams|Eurythmics|1983
-Girls Just Want to Have Fun|Cyndi Lauper|1983
-Every Breath You Take|The Police|1983
-99 Luftballons|Nena|1983
-Karma Chameleon|Culture Club|1983
-Suzanne|VOF de Kunst|1983
-Wake Me Up Before You Go-Go|Wham!|1984
-Last Christmas|Wham!|1984
-Like a Virgin|Madonna|1984
-Purple Rain|Prince|1984
-I Want to Break Free|Queen|1984
-The Final Countdown|Europe|1986
-Livin' on a Prayer|Bon Jovi|1986
-Walk Like an Egyptian|The Bangles|1986
-Bad|Michael Jackson|1987
-Never Gonna Give You Up|Rick Astley|1987
-I Wanna Dance with Somebody|Whitney Houston|1987
-Like a Prayer|Madonna|1989
-Nothing Compares 2 U|Sinéad O'Connor|1990
-Ice Ice Baby|Vanilla Ice|1990
-Smells Like Teen Spirit|Nirvana|1991
-Losing My Religion|R.E.M.|1991
-Black or White|Michael Jackson|1991
-I Will Always Love You|Whitney Houston|1992
-Rhythm Is a Dancer|Snap!|1992
-What Is Love|Haddaway|1993
-No Limit|2 Unlimited|1993
-Zombie|The Cranberries|1994
-All I Want for Christmas Is You|Mariah Carey|1994
-Dromen zijn bedrog|Marco Borsato|1994
-Wonderwall|Oasis|1995
-Gangsta's Paradise|Coolio|1995
-Het is een nacht|Guus Meeuwis|1995
-Insomnia|Faithless|1995
-Children|Robert Miles|1995
-Rainbow in the Sky|DJ Paul Elstak|1995
-I Wanna Be a Hippy|Technohead|1995
+Geef Mij Je Angst|André Hazes|1983
+Pa|Doe Maar|1983
+Stiekem Gedanst|Toontje Lager|1983
+Suzanne|VOF De Kunst|1983
+Zoveel Te Doen|Toontje Lager|1983
+Hilversum III|Herman van Veen|1984
+Ik Voel Me Zo Verdomd Alleen|Danny de Munk|1984
+Mijn Stad|Danny de Munk|1984
+Over De Muur|Klein Orkest|1984
+Zwart Wit|Frank Boeijen Groep|1984
+Kronenburg Park|Frank Boeijen Groep|1985
+Ticket To The Tropics|Gerard Joling|1985
+Wasmasjien|Trafassi|1985
+Eén Kopje Koffie|VOF De Kunst|1987
+Mag Het Licht Uit|De Dijk|1987
+De Steen|Bram Vermeulen|1988
+Wij Houden Van Oranje|André Hazes|1988
+Alles Kan Een Mens Gelukkig Maken|René Froger|1989
+Anne|Clouseau|1989
+Daar Gaat Ze|Clouseau|1989
+Ik Kan Het Niet Alleen|De Dijk|1989
+Zeg Me Dat Het Niet Zo Is|Frank Boeijen|1989
+Blauw|The Scene|1990
+Iedereen Is Van De Wereld|The Scene|1990
+Ik Wil Je|De Kreuners|1990
+Kleine Jongen|André Hazes|1990
+Limburg|Rowwen Hèze|1990
+Met Hart En Ziel|Tröckener Kecks|1990
+Papa|Stef Bos|1990
+Bestel Mar|Rowwen Hèze|1991
+Een Dag, Zo Mooi|Tröckener Kecks|1992
+Mia|Gorki|1992
+Ome Jan|Willeke Alberti|1993
+Vrede|Ruth Jacott|1993
+Als Ze Er Niet Is|De Dijk|1994
+Dromen Zijn Bedrog|Marco Borsato|1994
+Stil In Mij|Van Dik Hout|1994
+Waarom Nou Jij|Marco Borsato|1994
 Ademnood|Linda, Roos & Jessica|1995
-Wannabe|Spice Girls|1996
-15 miljoen mensen|Fluitsma & Van Tijn|1996
-Banger hart|Rob de Nijs|1996
-Per spoor (Kedeng kedeng)|Guus Meeuwis|1996
-Have You Ever Been Mellow|Party Animals|1996
-Freed from Desire|Gala|1996
-No Diggity|Blackstreet|1996
-Barbie Girl|Aqua|1997
-My Heart Will Go On|Céline Dion|1997
-Everybody (Backstreet's Back)|Backstreet Boys|1997
-Torn|Natalie Imbruglia|1997
-Bitter Sweet Symphony|The Verve|1997
-Angels|Robbie Williams|1997
-...Baby One More Time|Britney Spears|1998
-Believe|Cher|1998
-Blue (Da Ba Dee)|Eiffel 65|1998
-Het regent zonnestralen|Acda en de Munnik|1998
+Het Is Een Nacht... (Levensecht)|Guus Meeuwis|1995
+Passie|Clouseau|1995
+15 Miljoen Mensen|Fluitsma & Van Tijn|1996
+Avond|Boudewijn de Groot|1996
+Banger Hart|Rob de Nijs|1996
+Per Spoor (Kedeng Kedeng)|Guus Meeuwis|1996
+'t Dondert En 't Bliksemt|Guus Meeuwis|1997
+In De Wolken|De Kast|1997
+Liefs Uit Londen|BLØF|1997
+Op Fietse|Skik|1997
+Toen Ik Je Zag|Guus Meeuwis|1997
 Afscheid|Volumia!|1998
-I Want It That Way|Backstreet Boys|1999
-Livin' la Vida Loca|Ricky Martin|1999
-Mambo No. 5|Lou Bega|1999
-Sandstorm|Darude|1999
-No Scrubs|TLC|1999
-Genie in a Bottle|Christina Aguilera|1999
-It Wasn't Me|Shaggy|2000
-Oops!... I Did It Again|Britney Spears|2000
-Bye Bye Bye|*NSYNC|2000
-Stan|Eminem|2000
-Can't Get You Out of My Head|Kylie Minogue|2001
-Whenever, Wherever|Shakira|2001
+De Bestemming|Marco Borsato|1998
+De Kapitein Deel II|Acda en de Munnik|1998
+Het Regent Zonnestralen|Acda en de Munnik|1998
+Hou Me Vast|Volumia!|1998
+Niet Of Nooit Geweest|Acda en de Munnik|1998
+Heyah Mama|K3|1999
+Alle Kleuren|K3|2000
+Dansen Aan Zee|BLØF|2000
+Onderweg|Abel|2000
+Zij Maakt Het Verschil|De Poema's|2001
+Bagagedrager|Spinvis|2002
+Bloed, Zweet En Tranen|André Hazes|2002
+Brabant|Guus Meeuwis|2002
+Afscheid Nemen Bestaat Niet|Marco Borsato|2003
+Heb Je Even Voor Mij|Frans Bauer|2003
+Omarm|BLØF|2003
+Oya Lélé|K3|2003
+Holiday in Spain|BLØF|2004
+Als De Morgen Is Gekomen|Jan Smit|2006
+Rood|Marco Borsato|2006
+Schatje, Mag Ik Je Foto?|Gebroeders Ko|2006
+Alles Is Liefde|BLØF|2007
+Father & Friend|Alain Clark|2007
+Jij Bent Zo|Jeroen van der Boom|2007
+Kijk Omhoog|Nick & Simon|2007
+Maak Me Gek|Gerard Joling|2007
+Pak Maar M'n Hand|Nick & Simon|2007
+Rosanne|Nick & Simon|2007
+Wat Is Dromen|3JS & Ellen Ten Damme|2007
+Dochters|Marco Borsato|2008
+Je Naam In De Sterren|Jan Smit|2008
+Stilte In De Storm|Jan Smit|2008
+Viva Hollandia|Wolter Kroes|2008
+Mi Rowsu (Tuintje In Mijn Hart)|Damaru & Jan Smit|2009
+Kom Terug|Spinvis|2011
+Beauty and the Brains|Nielson|2012
+Beggin'|Sandra van Nieuwland|2012
+Oceaan|Racoon|2012
+Simone|The Kik|2012
+Dat Ik Je Mis|Maaike Ouboter|2013
+Jij Liet Me Vallen|Tino Martin|2014
+Sexy Als Ik Dans|Nielson|2014
+Als Je Gaat|Kenny B|2015
+Goud|Bazart|2015
+Links Rechts|Snollebollekes|2015
+Parijs|Kenny B|2015
+Slow Down|Douwe Bob|2016
+Tabee|Guus Meeuwis & Diggy Dex|2016
+Zin In Jou|Yves Berendse|2016
+Gek Van Geluk|Nick & Simon|2017
+Zoutelande|BLØF ft. Geike|2017
+Als Het Avond Is|Suzan & Freek|2018
+Diamant|Nielson|2018
+Duurt Te Lang|Davina Michelle & Beste Zangers|2018
+Hij Is Van Mij|Kris Kross Amsterdam, Maan & Tabitha ft. Bizzey|2018
+IJskoud|Nielson|2018
+Lekker Met De Meiden|MEROL|2018
+Ome Robert|Joost|2018
+Zij Weet Het|Tino Martin|2018
+Bitterzoet|Eefje de Visser|2019
+Blauwe Dag|Suzan & Freek|2019
+Hoe Het Danst|Marco Borsato, Armin van Buuren & Davina Michelle|2019
+Moment|Kris Kross Amsterdam, Kraantje Pappie & Tabitha|2019
+Witte Was|GOLDBAND|2019
+Ze Huilt Maar Ze Lacht|Maan|2019
+Beuk De Ballen Uit De Boom|Snollebollekes|2020
+De Overkant|Suzan & Freek & Snelle|2020
+Door De Wind|Miss Montreal|2020
+Groter Dan Ik|Froukje|2020
+Hallo Met Mij|Tabitha|2020
+Ik Wil Dansen|Froukje|2020
+Ja Ja Nee Nee|GOLDBAND|2020
+Loop Niet Weg|Kris Kross Amsterdam, Tino Martin & Emma Heesters|2020
+Waar Ga Je Heen|Emma Heesters|2020
+Adem Je In|S10|2021
+Als Ik Je Weer Zie|Thomas Acda, Paul de Munnik, Maan & Typhoon|2021
+Amsterdam|FLEMMING|2021
+Dat Heb Jij Gedaan|MEAU|2021
+De Langste Nacht|GOLDBAND|2021
+Goud|Suzan & Freek|2021
+Ik Ga Zwemmen|Mart Hoogkamer|2021
+Lichtje Branden|Suzan & Freek|2021
+Noodgeval|GOLDBAND|2021
+Vuurwerk|Camille|2021
+Als Ik Met De Wind Kon Dansen|Bente|2022
+Automatisch|FLEMMING|2022
+De Diepte|S10|2022
+Engelbewaarder|Marco Schuitmaker|2022
+Je Blik Richting Mij|Bankzitters|2022
+Ladada (Mon Dernier Mot)|Claude|2022
+Paracetamollen|FLEMMING|2022
+Stiekem|Maan & Goldband|2022
+Vanavond (Uit M'n Bol)|Kris Kross Amsterdam, Donnie & Tino Martin|2022
+Anne-Fleur Vakantie|Roxy Dekker|2023
+Champions League|FLEMMING & Boef|2023
+Cupido|Bankzitters|2023
+Erop Of Eronder|Pommelien Thijs|2023
+Satisfyer|Roxy Dekker|2023
+Terug In De Tijd|Yves Berendse|2023
+Europapa|Joost|2024
+Gaan We Weg?|Roxy Dekker ft. Ronnie Flex|2024
+Het Midden|Pommelien Thijs & MEAU|2024
+Huisfeestje|Bankzitters ft. Roxy Dekker|2024
+Ik Haat Hem Voor Jou|Froukje & S10|2024
+Luchtballon|Joost|2024
+Stukje Van Mij|MEAU|2024
+Sugardaddy|Roxy Dekker|2024
+Vleugels|Kris Kross Amsterdam, Antoon & Zoë Tauran|2024
+Alles Wordt Beter|Emma Heesters|2025
+C'est La Vie|Claude|2025
+Echte Liefde Is Te Koop|Samuel Welten|2025
+Ga Dan!|Roxy Dekker|2025
+Ik Zing|Zoë Livay ft. Snelle|2025
+Nachtenlang|Donnie & Yves Berendse|2025
+3.2.1.|Bente|2026
+BOEM!|Samuel Welten & Russo|2026
+Cheerio|Justen de Wildt|2026
+Door Het Oog Van De Nacht|Flaire|2026
+Droom Jij Over Mij Vannacht|Yves Berendse|2026
+Halverwege|Suzan & Freek|2026
+Hartenbreker|Emma Heesters|2026
+Laat Het Licht Aan|Snelle|2026
+Loesoe|Marco Schuitmaker|2026
+Maak Me Nou Niet Gek|Lil Kleine, Samuel Welten & De Amsterdamse Zomer|2026
+Parachute|Bente|2026
+Pijnstiller|Suzan & Freek|2026
+Rapido|Bankzitters & Robert van Hemert|2026
+Roze|Flaire|2026
+Sluit Me In Je Armen|Zoë Livay|2026
+Spijt Komt Later|Isabèl Usher & Kraantje Pappie|2026
+SUPERSTAR|Roxy Dekker|2026
+Uitslover|Samuel Welten & Bankzitters|2026
+Waar Blijf Je Nou|Donnie & Senna|2026
+Zij Hoort Bij Mij|Kris Kross Amsterdam, Jan Smit & Frans Bauer|2026
+Zwoele Zomernachten|Rutger van Barneveld|2026
+
+# Hiphop
+Rapper's Delight|The Sugarhill Gang|1979
+The Breaks|Kurtis Blow|1980
+The Message|Grandmaster Flash & The Furious Five|1982
+It's Like That|Run-DMC|1983
+Fight for Your Right|Beastie Boys|1986
+It's Tricky|Run-DMC|1986
+Walk This Way|Run-DMC ft. Aerosmith|1986
+I Need Love|LL Cool J|1987
+Paid in Full|Eric B. & Rakim|1987
+Push It|Salt-N-Pepa|1987
+Express Yourself|N.W.A|1988
+It Takes Two|Rob Base & DJ EZ Rock|1988
+Straight Outta Compton|N.W.A|1988
+Wild Thing|Tone-Loc|1988
+Bust a Move|Young MC|1989
+Fight the Power|Public Enemy|1989
+Just a Friend|Biz Markie|1989
+Me Myself and I|De La Soul|1989
+Can I Kick It?|A Tribe Called Quest|1990
+Ice Ice Baby|Vanilla Ice|1990
+Let's Talk About Sex|Salt-N-Pepa|1990
+Mama Said Knock You Out|LL Cool J|1990
+The Humpty Dance|Digital Underground|1990
+U Can't Touch This|MC Hammer|1990
+O.P.P.|Naughty By Nature|1991
+Summertime|DJ Jazzy Jeff & The Fresh Prince|1991
+The Choice Is Yours|Black Sheep|1991
+Baby Got Back|Sir Mix-A-Lot|1992
+It Was a Good Day|Ice Cube|1992
+Jump|Kris Kross|1992
+Jump Around|House of Pain|1992
+Mr. Wendal|Arrested Development|1992
+Nuthin' But a "G" Thang|Dr. Dre ft. Snoop Dogg|1992
+Rump Shaker|Wreckx-N-Effect|1992
+Boom! Shake the Room|DJ Jazzy Jeff & The Fresh Prince|1993
+C.R.E.A.M.|Wu-Tang Clan|1993
+Electric Relaxation|A Tribe Called Quest|1993
+Gin and Juice|Snoop Dogg|1993
+Hip Hop Hooray|Naughty By Nature|1993
+Insane in the Brain|Cypress Hill|1993
+Shoop|Salt-N-Pepa|1993
+Slam|Onyx|1993
+Whatta Man|Salt-N-Pepa ft. En Vogue|1993
+Who Am I (What's My Name)?|Snoop Dogg|1993
+Big Poppa|The Notorious B.I.G.|1994
+Bring the Pain|Method Man|1994
+Juicy|The Notorious B.I.G.|1994
+N.Y. State of Mind|Nas|1994
+Regulate|Warren G ft. Nate Dogg|1994
+Sabotage|Beastie Boys|1994
+California Love|2Pac|1995
+Dear Mama|2Pac|1995
+Gangsta's Paradise|Coolio ft. L.V.|1995
+Hey Lover|LL Cool J ft. Boyz II Men|1995
+I Got 5 On It|Luniz ft. Michael Marshall|1995
+I Wish|Skee-Lo|1995
+Shook Ones, Pt. II|Mobb Deep|1995
+All Eyez on Me|2Pac ft. Big Syke|1996
+Can't Knock the Hustle|Jay-Z ft. Mary J. Blige|1996
+Hit 'Em Up|2Pac ft. Outlawz|1996
+I'll Be|Foxy Brown ft. JAŸ-Z|1996
+If I Ruled the World|Nas ft. Lauryn Hill|1996
+Killing Me Softly With His Song|Fugees|1996
+Ready or Not|Fugees|1996
+Tha Crossroads|Bone Thugs-N-Harmony|1996
+Feel So Good|Mase|1997
+Gettin' Jiggy Wit It|Will Smith|1997
+Hypnotize|The Notorious B.I.G.|1997
+Men in Black|Will Smith|1997
+Miami|Will Smith|1997
+Mo Money Mo Problems|The Notorious B.I.G. ft. Ma$e & Puff Daddy|1997
+Put Your Hands Where My Eyes Could See|Busta Rhymes|1997
+Changes|2Pac ft. Talent|1998
+Doo Wop (That Thing)|Lauryn Hill|1998
+Ex-Factor|Lauryn Hill|1998
+Ghetto Supastar|Pras|1998
+Hard Knock Life (Ghetto Anthem)|JAY-Z|1998
+Intergalactic|Beastie Boys|1998
+Ruff Ryders' Anthem|DMX|1998
+Still Not a Player|Big Punisher ft. Joe|1998
+Big Pimpin'|JAY-Z ft. UGK|1999
+Forgot About Dre|Dr. Dre ft. Eminem|1999
+Ms. Fat Booty|Mos Def|1999
+My Name Is|Eminem|1999
+Party Up|DMX|1999
+Still D.R.E.|Dr. Dre ft. Snoop Dogg|1999
+The Next Episode|Dr. Dre ft. Snoop Dogg|1999
+You Can Do It|Ice Cube ft. Mack 10 & Ms. Toi|1999
+(Rock) Superstar|Cypress Hill ft. Chino Moreno & Everlast|2000
+Country Grammar|Nelly|2000
+Gravel Pit|Wu-Tang Clan|2000
+Ms. Jackson|OutKast|2000
+Ride Wit Me|Nelly ft. City Spud|2000
+Stan|Eminem ft. Dido|2000
+The Light|Common|2000
+The Real Slim Shady|Eminem|2000
+X|Xzibit|2000
+Always On Time|Ja Rule ft. Ashanti|2001
+Break Ya Neck|Busta Rhymes|2001
+Get Ur Freak On|Missy Elliott|2001
+Izzo (H.O.V.A.)|JAY-Z|2001
+Lady Marmalade|Christina Aguilera, Lil' Kim, Mýa & P!nk|2001
+Lapdance|N.E.R.D ft. Lee Harvey & Vita|2001
+Let Me Blow Ya Mind|Eve ft. Gwen Stefani & Stevie J.|2001
+Livin' It Up|Ja Rule ft. Case|2001
+My Baby|Lil' Romeo|2001
+Purple Pills|D12|2001
+Beautiful|Snoop Dogg ft. Pharrell Williams & Uncle Charlie Wilson|2002
+Dilemma|Nelly ft. Kelly Rowland|2002
+Get Low|Lil Jon & The East Side Boyz ft. Ying Yang Twins|2002
+Grindin'|Clipse|2002
+Hot in Herre|Nelly|2002
+I Can|Nas|2002
 Lose Yourself|Eminem|2002
-Bloed, zweet en tranen|André Hazes|2002
-Dilemma|Nelly|2002
-Complicated|Avril Lavigne|2002
-Clocks|Coldplay|2002
-Crazy in Love|Beyoncé|2003
-Seven Nation Army|The White Stripes|2003
+Without Me|Eminem|2002
+Work It|Missy Elliott|2002
+X Gon' Give It to Ya|DMX|2002
+21 Questions|50 Cent ft. Nate Dogg|2003
+99 Problems|JAY-Z|2003
+Got Some Teeth|Obie Trice|2003
 Hey Ya!|OutKast|2003
 In Da Club|50 Cent|2003
-Heb je even voor mij|Frans Bauer|2003
-Mr. Brightside|The Killers|2003
-Bring Me to Life|Evanescence|2003
-Dragostea Din Tei|O-Zone|2003
-Yeah!|Usher|2004
-Het land van|Lange Frans & Baas B|2005
-Watskeburt|De Jeugd van Tegenwoordig|2005
-Hung Up|Madonna|2005
-Fix You|Coldplay|2005
-Rood|Marco Borsato|2006
-Hips Don't Lie|Shakira|2006
-Chasing Cars|Snow Patrol|2006
-Rehab|Amy Winehouse|2006
+P.I.M.P.|50 Cent|2003
+Roses|OutKast|2003
+Shut Up|The Black Eyed Peas|2003
+Slow Jamz|Twista ft. Kanye West & Jamie Foxx|2003
+Stand Up|Ludacris ft. Shawnna|2003
+The Way You Move|OutKast ft. Sleepy Brown|2003
+Through the Wire|Kanye West|2003
+Where Is the Love?|The Black Eyed Peas|2003
+Drop It Like It's Hot|Snoop Dogg ft. Pharrell Williams|2004
+Dry Your Eyes|The Streets|2004
+Fit but You Know It|The Streets|2004
+How We Do|The Game ft. 50 Cent|2004
+Lean Back|Terror Squad ft. Fat Joe & Remy Ma|2004
+Lonely|Akon|2004
+Mockingbird|Eminem|2004
+My Band|D12|2004
+She Wants to Move|N.E.R.D|2004
+Candy Shop|50 Cent ft. Olivia|2005
+Gold Digger|Kanye West ft. Jamie Foxx|2005
+Hate It or Love It|The Game ft. 50 Cent|2005
+Just a Lil Bit|50 Cent|2005
+Lose Control|Missy Elliott ft. Ciara & Fat Man Scoop|2005
+Remember the Name|Fort Minor ft. Styles of Beyond|2005
+Ridin'|Chamillionaire ft. Krayzie Bone|2005
+Touch It|Busta Rhymes|2005
+Where'd You Go|Fort Minor ft. Holly Brook & Jonah Matranga|2005
+Hustlin'|Rick Ross|2006
+It's Goin' Down|Yung Joc ft. Nitti|2006
+Money Maker|Ludacris ft. Pharrell Williams|2006
+Smack That|Akon ft. Eminem|2006
+Ayo Technology|50 Cent ft. Justin Timberlake|2007
+Beautiful Girls|Sean Kingston|2007
+Crank That (Soulja Boy)|Soulja Boy Tell 'Em|2007
+Flashing Lights|Kanye West ft. Dwele|2007
+Low|Flo Rida ft. T-Pain|2007
+Paper Planes|M.I.A.|2007
+Sensual Seduction|Snoop Dogg|2007
+Stronger|Kanye West|2007
+Superstar|Lupe Fiasco ft. Matthew Santos|2007
+This Is Why I'm Hot|Mims|2007
+A Milli|Lil Wayne|2008
+American Boy|Estelle ft. Kanye West|2008
+Dance wiv Me|Dizzee Rascal|2008
+Day 'N' Nite|Kid Cudi|2008
+Heartless|Kanye West|2008
+Live Your Life|T.I. ft. Rihanna|2008
+Lollipop|Lil Wayne|2008
+Wearing My Rolex|Wiley|2008
+Whatever You Like|T.I.|2008
+Best I Ever Had|Drake|2009
+Bonkers|Dizzee Rascal|2009
+Empire State of Mind|JAY-Z ft. Alicia Keys|2009
+Nothin' on You|B.o.B ft. Bruno Mars|2009
+Number 1|Tinchy Stryder ft. N-Dubz|2009
+Oopsy Daisy|Chipmunk|2009
+Pursuit of Happiness|Kid Cudi ft. MGMT & Ratatat|2009
+Right Round|Flo Rida ft. Ke$ha|2009
+6 Foot 7 Foot|Lil Wayne ft. Cory Gunz|2010
+Airplanes|B.o.B ft. Hayley Williams of Paramore|2010
+Black and Yellow|Wiz Khalifa|2010
+Like a G6|Far East Movement ft. Cataracs & Dev|2010
+Love the Way You Lie|Eminem ft. Rihanna|2010
+Not Afraid|Eminem|2010
+Pass Out|Tinie Tempah|2010
+She Said|Plan B|2010
+Super Bass|Nicki Minaj|2010
+The Show Goes On|Lupe Fiasco|2010
+The Spins|Mac Miller & Empire Of The Sun|2010
+Written in the Stars|Tinie Tempah ft. Eric Turner|2010
+212|Azealia Banks ft. Lazy Jay|2011
+Changed the Way You Kiss Me|Example|2011
+Earthquake|Labrinth ft. Tinie Tempah|2011
+Good Feeling|Flo Rida|2011
+Headlines|Drake|2011
+International Love|Pitbull ft. Chris Brown|2011
+Rack City|Tyga|2011
+Read All About It|Professor Green ft. Dolcenera|2011
+Stereo Hearts|Gym Class Heroes ft. Adam Levine|2011
+Take Care|Drake ft. Rihanna|2011
+Work Out|J. Cole|2011
+Young, Wild & Free|Snoop Dogg & Wiz Khalifa ft. Bruno Mars|2011
+Bad Girls|M.I.A.|2012
+Heatwave|Wiley ft. Ms D|2012
+I'm Different|2 Chainz|2012
+Money Trees|Kendrick Lamar ft. Jay Rock|2012
+Starships|Nicki Minaj|2012
+Swimming Pools (Drank)|Kendrick Lamar|2012
+Thrift Shop|Macklemore & Ryan Lewis ft. Wanz|2012
+Whistle|Flo Rida|2012
+3005|Childish Gambino|2013
+Collard Greens|Schoolboy Q ft. Kendrick Lamar|2013
+Hold On, We're Going Home|Drake ft. Majid Jordan|2013
+Rap God|Eminem|2013
+Started From the Bottom|Drake|2013
+The Monster|Eminem ft. Rihanna|2013
+Anaconda|Nicki Minaj|2014
+Fancy|Iggy Azalea ft. Charli XCX|2014
+I Don't F**k With You|Big Sean ft. E-40|2014
+No Role Modelz|J. Cole|2014
+That's Not Me|Skepta ft. JME|2014
+Trap Queen|Fetty Wap|2014
+Ain't Nothing Changed|Loyle Carner|2015
+Alright|Kendrick Lamar|2015
+Freak of the Week|Krept & Konan ft. Jeremih|2015
+Hotline Bling|Drake|2015
+King Kunta|Kendrick Lamar|2015
+Me, Myself & I|G-Eazy x Bebe Rexha|2015
+Not Letting Go|Tinie Tempah ft. Jess Glynne|2015
+One Night|Lil Yachty|2015
+Panda|Desiigner|2015
+See You Again|Wiz Khalifa ft. Charlie Puth|2015
+Shut Up|Stormzy|2015
+Shutdown|Skepta|2015
+White Iverson|Post Malone|2015
+Bad and Boujee|Migos ft. Lil Uzi Vert|2016
+Bad Things|mgk & Camila Cabello|2016
+Black Beatles|Rae Sremmurd ft. Gucci Mane|2016
+goosebumps|Travis Scott|2016
+One Dance|Drake ft. Wizkid & Kyla|2016
+1-800-273-8255|Logic ft. Alessia Cara & Khalid|2017
+Addison Lee|Not3s|2017
+Bank Account|21 Savage|2017
+Bodak Yellow|Cardi B|2017
+Did You See|J Hus|2017
+DNA.|Kendrick Lamar|2017
+Gucci Gang|Lil Pump|2017
+HUMBLE.|Kendrick Lamar|2017
+I'm Not Racist|Joyner Lucas|2017
+I'm the One|DJ Khaled|2017
+Let You Down|NF|2017
+LOVE.|Kendrick Lamar ft. Zacari|2017
+Magnolia|Playboi Carti|2017
+Mask Off|Future|2017
+No Limit|G-Eazy ft. A$AP Rocky & Cardi B|2017
+Passionfruit|Drake|2017
+Plain Jane|A$AP Ferg|2017
+rockstar|Post Malone ft. 21 Savage|2017
+See You Again|Tyler, The Creator ft. Kali Uchis|2017
+Truth Hurts|Lizzo|2017
+Unforgettable|French Montana ft. Swae Lee|2017
+Wild Thoughts|DJ Khaled ft. Rihanna & Bryson Tiller|2017
+XO Tour Llif3|Lil Uzi Vert|2017
+a lot|21 Savage|2018
+Act Up|City Girls|2018
+All Girls Are the Same|Juice WRLD|2018
+All the Stars|Kendrick Lamar, SZA|2018
+Better Now|Post Malone|2018
+Drip Too Hard|Lil Baby & Gunna|2018
+Funky Friday|Dave & Fredo|2018
+God's Plan|Drake|2018
+I Like It|Cardi B ft. Kontra K and AK Ausserkontrolle|2018
+In My Feelings|Drake|2018
+Look Alive|BlocBoy JB ft. Drake|2018
+Lucid Dreams|Juice WRLD|2018
+Nice For What|Drake|2018
+Praise The Lord (Da Shine)|A$AP Rocky ft. Skepta|2018
+Psycho|Post Malone ft. Ty Dolla $ign|2018
+Self Care|Mac Miller|2018
+SICKO MODE|Travis Scott|2018
+Sunflower|Post Malone & Swae Lee|2018
+Taste|Tyga ft. Offset|2018
+This Is America|Childish Gambino|2018
+Thotiana|Blueface|2018
+Walk It Talk It|Migos ft. Drake|2018
+ZEZE|Kodak Black ft. Travis Scott & Offset|2018
+18HUNNA|Headie One ft. Dave|2019
+Circles|Post Malone|2019
+Dior|Pop Smoke|2019
+EARFQUAKE|Tyler, The Creator|2019
+Heart On Ice|Rod Wave|2019
+HIGHEST IN THE ROOM|Travis Scott|2019
+Juice|Lizzo|2019
+Ladbroke Grove|AJ Tracey|2019
+Location|Dave & Burna Boy|2019
+MIDDLE CHILD|J. Cole|2019
+My Type|Saweetie|2019
+Old Town Road|Lil Nas X ft. Billy Ray Cyrus|2019
+Own It|Stormzy ft. Ed Sheeran & Burna Boy|2019
+Ransom|Lil Tecca|2019
+Robbery|Juice WRLD|2019
+Say So|Doja Cat|2019
+Taste (Make It Shake)|Aitch|2019
+The Box|Roddy Ricch|2019
+Venom|Little Simz|2019
+Vossi Bop|Stormzy|2019
+After Party|Don Toliver|2020
+Godzilla|Eminem ft. Juice WRLD|2020
+Laugh Now Cry Later|Drake ft. Lil Durk|2020
+Life Is Good|Future ft. Drake|2020
+Loading|Central Cee|2020
+Mood|24kGoldn ft. iann dior|2020
+ROCKSTAR|DaBaby ft. Roddy Ricch|2020
+Savage|Megan Thee Stallion|2020
+Toosie Slide|Drake|2020
+WAP|Cardi B ft. Megan Thee Stallion|2020
+What You Know Bout Love|Pop Smoke|2020
+WHATS POPPIN|Jack Harlow|2020
+Best Friend|Saweetie ft. Doja Cat|2021
+Big Energy|Latto|2021
+Body|Russ Millions x Tion Wayne|2021
+family ties|Baby Keem & Kendrick Lamar|2021
+Flowers (Say My Name)|ArrDee|2021
+INDUSTRY BABY|Lil Nas X & Jack Harlow|2021
+Kiss Me More|Doja Cat ft. SZA|2021
+MONTERO (Call Me By Your Name)|Lil Nas X|2021
+Monëy So Big|Yeat|2021
+Obsessed With You|Central Cee|2021
+RAPSTAR|Polo G|2021
+Woman|Doja Cat|2021
+About Damn Time|Lizzo|2022
+Creepin'|Metro Boomin, The Weeknd & 21 Savage|2022
+Doja|Central Cee|2022
+First Class|Jack Harlow|2022
+Gorilla|Little Simz|2022
+Just Wanna Rock|Lil Uzi Vert|2022
+Munch (Feelin' U)|Ice Spice|2022
+N95|Kendrick Lamar|2022
+Payback|Kojey Radical ft. Knucks|2022
+Players|Coi Leray|2022
+Rich Flex|Drake & 21 Savage|2022
+Starlight|Dave|2022
+Super Freaky Girl|Nicki Minaj|2022
+Superhero (Heroes & Villains)|Metro Boomin, Future & Chris Brown|2022
+WAIT FOR U|Future ft. Drake & Tems|2022
+Agora Hills|Doja Cat|2023
+All My Life|Lil Durk ft. J. Cole|2023
+Boy's a liar Pt. 2|PinkPantheress & Ice Spice|2023
+FE!N|Travis Scott ft. Playboi Carti|2023
+First Person Shooter|Drake ft. J. Cole|2023
+fukumean|Gunna|2023
+In Ha Mood|Ice Spice|2023
+Lovin On Me|Jack Harlow|2023
+Never Lose Me|Flo Milli|2023
+Paint The Town Red|Doja Cat|2023
+Sprinter|Dave & Central Cee|2023
+Who Told You|J Hus ft. Drake|2023
+BAND4BAND|Central Cee & Lil Baby|2024
+Big Dawgs|Hanumankind & Kalmi|2024
+DENIAL IS A RIVER|Doechii|2024
+Drink Don't Need No Mix|Shaboozey & BigXthaPlug|2024
+Get It Sexyy|Sexyy Red|2024
+Houdini|Eminem|2024
+Like That|Future, Metro Boomin & Kendrick Lamar|2024
+luther|Kendrick Lamar|2024
+Mamushi|Megan Thee Stallion ft. Yuki Chiba|2024
+Not Like Us|Kendrick Lamar|2024
+redrum|21 Savage|2024
+St. Chroma|Tyler, The Creator ft. Daniel Caesar|2024
+Sticky|Tyler, The Creator ft. GloRilla, Sexyy Red & Lil Wayne|2024
+TGIF|GloRilla|2024
+tv off|Kendrick Lamar ft. Lefty Gunplay|2024
+Yeah Glo!|GloRilla|2024
+All The Way|BigXthaPlug & Bailey Zimmerman|2025
+Anxiety|Doechii|2025
+Chains & Whips|Clipse, Kendrick Lamar, Pusha T & Malice|2025
+Dum, Dumb, and Dumber|Lil Baby, Young Thug & Future|2025
+EVIL J0RDAN|Playboi Carti|2025
+GBP|Central Cee & 21 Savage|2025
+Illegal|PinkPantheress|2025
+NOKIA|Drake|2025
+Raindance|Dave & Tems|2025
+Sugar On My Tongue|Tyler, The Creator|2025
+What Did I Miss?|Drake|2025
+What You Saying|Lil Uzi Vert|2025
+WHIM WHAMIEE|PLUTO & YKNIECE|2025
+E85|Don Toliver|2026
+Janice STFU|Drake|2026
+RHYNO|Travis Scott|2026
+RMB (Ring My Bell)|Aitch|2026
+Shabang|Drake|2026
+STAY HERE 4 LIFE|A$AP Rocky ft. Brent Faiyaz|2026
+Ya Hit|Future ft. Drake, Travis Scott & Loe Shimmy|2026
+
+# Rap wereldwijd
+Der Kommissar|Falco|1981
+Rock Me Amadeus|Falco|1985
+Caroline|MC Solaar|1991
+Die da!?!|Die Fantastischen Vier|1992
+Je danse le Mia|IAM|1993
+Nouveau Western|MC Solaar|1994
+Serenata Rap|Jovanotti|1994
+L'ombelico del mondo|Jovanotti|1995
+Respect|Alliance Ethnik ft. Vinia Mojica|1995
+Jein|Fettes Brot|1996
+Laisse pas traîner ton fils|Suprême NTM|1998
+Ma Benz|Suprême NTM|1998
+Mundian to Bach Ke|Panjabi MC|1998
+Dickes B|Seeed ft. Black Kappa|2001
+Mein Block|Sido|2004
+Ding|Seeed|2005
+Emanuela|Fettes Brot|2005
+Alles neu|Peter Fox|2008
+Für immer jung|Bushido ft. Karel Gott|2008
+Haus am See|Peter Fox|2008
+Vieni a ballare in Puglia|Caparezza|2008
+Alors on danse|Stromae|2009
+Désolé|Sexion d'Assaut|2010
+Enter the Ninja|Die Antwoord|2010
+Tranne te|Fabri Fibra|2010
+Augenbling|Seeed|2012
+Avant qu'elle parte|Sexion d'Assaut|2012
+Bilder im Kopf|Sido|2012
+Easy|Cro|2012
+Lila Wolken|Marteria, Yasha & Miss Platnum|2012
+Bella|GIMS|2013
+Formidable|Stromae|2013
+Ginseng Strip 2002|Yung Lean|2013
+J'me tire|GIMS|2013
+Papaoutai|Stromae|2013
+Tous les mêmes|Stromae|2013
+Cosmo|Soprano|2014
+Sur ma route|Black M|2014
+Traum|Cro|2014
+Ugly Boy|Die Antwoord|2014
+Afro Trap, Pt. 3 (Champions League)|MHD|2015
+Astronaut|Sido ft. Andreas Bourani|2015
+Est-ce que tu m'aimes ?|GIMS|2015
+Sapés comme jamais|GIMS ft. Niska|2015
+A Kele Nta|MHD|2016
+Bazardée|KeBlack|2016
+DA|PNL|2016
+Ohne mein Team|Bonez MC & RAF Camora ft. Maxwell|2016
+Palmen aus Plastik|Bonez MC & RAF Camora|2016
+Tchikita|JUL|2016
+Vorrei ma non posto|J-Ax & Fedez|2016
+Basique|OrelSan|2017
+Dommage|Bigflo & Oli|2017
+Macarena|Damso|2017
+Reine|Dadju|2017
+Réseaux|Niska ft. Quavo & Stefflon Don|2017
+500 PS|Bonez MC & RAF Camora|2018
+Cara Italia|Ghali|2018
+Copines|Aya Nakamura|2018
+Cupido|Sfera Ebbasta ft. Quavo|2018
+Djadja|Aya Nakamura|2018
+Guérilla|Soolking|2018
+Skibidi|Little Big|2018
+Au DD|PNL|2019
+Cherry Lady|Capital Bra|2019
+Gib ihm|SHIRIN DAVID|2019
+Pookie|Aya Nakamura|2019
+Prinzessa|Capital Bra|2019
+Roller|Apache 207|2019
+Soldi|Mahmood|2019
+A un passo dalla luna|Rocco Hunt & Ana Mena|2020
+Anissa|Wejdene|2020
+Bande organisée|13'Organisé|2020
+Jolie nana|Aya Nakamura|2020
+Lettre à une femme|Ninho|2020
+Sousou|JUL|2020
+La kiffance|Naps|2021
+La quête|OrelSan|2021
+MILLE|Fedez, Achille Lauro & Orietta Berti|2021
+Pelele|Morad|2021
+Santé|Stromae|2021
+Bamba|Luciano & Aitch ft. BIA|2022
+Beautiful Girl|Luciano|2022
+DIE|Gazo|2022
+L'enfer|Stromae|2022
+Meuda|Tiakola|2022
+Party Sahne|Ski Aggu, Endzone & Ericson|2022
+Stefania|KALUSH & Kalush Orchestra|2022
+Suavemente|Soolking|2022
+Tiki Taka|Vacra|2022
+Wildberry Lillet|Nina Chuba|2022
+Zukunft Pink|Peter Fox ft. Inéz|2022
+CENERE|Lazza|2023
+Cha Cha Cha|Käärijä|2023
+Friesenjung|Ski Aggu, Joost & Otto Waalkes|2023
+Komet|Udo Lindenberg & Apache 207|2023
+La|DYSTINCT|2023
+Tek Tek|DYSTINCT ft. MHD|2023
+Bauch Beine Po|SHIRIN DAVID|2024
+Espresso Macchiato|Tommy Cash|2024
+KONGOLESE SOUS BBL|Theodora|2024
+Position|Franglish|2024
+TUTA GOLD|Mahmood|2024
+CHARGER|TRIANGLE DES BERMUDES|2025
+NINAO|GIMS|2025
+Pilé|Mauvais djo|2025
+Sexy Nana|Aya Nakamura & La Rvfleuze|2025
+Unsicher|Nina Chuba|2025
+Allo Doudou|Niska, litleboy lsbeats767 & Miimii KDS|2026
+La Nocturne|Tiakola & Theodora|2026
+LES DIAMANTS DE BOKASSA|Ninho & Tiakola|2026
+Ma préférée|Jul & J Balvin|2026
+Macronie|Niska|2026
+Maladie|Mauvais djo|2026
+MO' MONEY MO' HATERS|Summer Cem & Shirin David|2026
+Mélo Décalé|Tiakola|2026
+Pocahontas|PLK|2026
+Sex Model|PLK & Theodora|2026
+SPA|GIMS & Theodora|2026
+Tilt!|Peter Fox & 2nd Movement|2026
+Uber|Franglish, KeBlack & Mauvais Djo|2026
+VIVE LA MONNAIE|GIMS & Mauvais Djo|2026
+
+# R&B en soul
+Shout|The Isley Brothers|1959
+What'd I Say|Ray Charles|1959
+At Last|Etta James|1960
+Wonderful World|Sam Cooke|1960
+Hit the Road Jack|Ray Charles|1961
+Stand By Me|Ben E. King|1961
+Be My Baby|The Ronettes|1963
+A Change Is Gonna Come|Sam Cooke|1964
+Baby Love|The Supremes|1964
+My Girl|The Temptations|1964
+I Got You (I Feel Good)|James Brown|1965
+In the Midnight Hour|Wilson Pickett|1965
+Stop! In the Name of Love|The Supremes|1965
+It's a Man's Man's Man's World|James Brown|1966
+Reach Out (I'll Be There)|Four Tops|1966
+Try a Little Tenderness|Otis Redding|1966
+When a Man Loves a Woman|Percy Sledge|1966
+You Can't Hurry Love|The Supremes|1966
+(You Make Me Feel Like) A Natural Woman|Aretha Franklin|1967
+Ain't No Mountain High Enough|Marvin Gaye & Tammi Terrell|1967
+Respect|Aretha Franklin|1967
+Soul Man|Sam & Dave|1967
+(Sittin' On) The Dock of the Bay|Otis Redding|1968
+I Heard It Through the Grapevine|Marvin Gaye|1968
+I Say a Little Prayer|Aretha Franklin|1968
+Think|Aretha Franklin|1968
+I Want You Back|The Jackson 5|1969
+ABC|The Jackson 5|1970
+Get Up (I Feel Like Being A) Sex Machine|James Brown|1970
+Move On Up|Curtis Mayfield|1970
+Signed, Sealed, Delivered (I'm Yours)|Stevie Wonder|1970
+The Ghetto|Donny Hathaway|1970
+Ain't No Sunshine|Bill Withers|1971
+Let's Stay Together|Al Green|1971
+Theme from Shaft|Isaac Hayes|1971
+What's Going On|Marvin Gaye|1971
+Across 110th Street|Bobby Womack|1972
+Lean on Me|Bill Withers|1972
+Love Train|The O'Jays|1972
+Papa Was a Rollin' Stone|The Temptations|1972
+Superfly|Curtis Mayfield|1972
+Superstition|Stevie Wonder|1972
+Use Me|Bill Withers|1972
+Killing Me Softly With His Song|Roberta Flack|1973
+Let's Get It On|Marvin Gaye|1973
+Midnight Train to Georgia|Gladys Knight & The Pips|1973
+Lovin' You|Minnie Riperton|1974
+The Bottle|Gil Scott-Heron & Brian Jackson|1974
+Isn't She Lovely|Stevie Wonder|1976
+Sir Duke|Stevie Wonder|1976
+Young Hearts Run Free|Candi Staton|1976
+Easy|Commodores|1977
+Lovely Day|Bill Withers|1977
+I'm Every Woman|Chaka Khan|1978
+Three Times a Lady|Commodores|1978
+Street Life|The Crusaders featuring Randy Crawford|1979
+I'm Coming Out|Diana Ross|1980
+Just the Two of Us|Grover Washington, Jr. ft. Bill Withers|1980
+Upside Down|Diana Ross|1980
+Never Too Much|Luther Vandross|1981
+I'm So Excited|The Pointer Sisters|1982
+Sexual Healing|Marvin Gaye|1982
+Ain't Nobody|Rufus & Chaka Khan|1983
+All Night Long (All Night)|Lionel Richie|1983
+Between the Sheets|The Isley Brothers|1983
+Hello|Lionel Richie|1983
+Jump (For My Love)|The Pointer Sisters|1983
+Caribbean Queen|Billy Ocean|1984
+Cherish|Kool & The Gang|1984
+I Feel for You|Chaka Khan|1984
+I Just Called to Say I Love You|Stevie Wonder|1984
+Lovergirl|Teena Marie|1984
+Smooth Operator|Sade|1984
+Computer Love|Zapp & Roger|1985
+How Will I Know|Whitney Houston|1985
+Living in America|James Brown|1985
+Saving All My Love for You|Whitney Houston|1985
+The Sweetest Taboo|Sade|1985
+Midas Touch|Midnight Star|1986
+Sweet Love|Anita Baker|1986
+Criticize|Alexander O'Neal|1987
+I Wanna Dance with Somebody (Who Loves Me)|Whitney Houston|1987
+Every Little Step|Bobby Brown|1988
+My Prerogative|Bobby Brown|1988
+Superwoman|Karyn White|1988
+Teardrops|Womack & Womack|1988
+All Around the World|Lisa Stansfield|1989
+Back to Life (However Do You Want Me)|Soul II Soul|1989
+Rhythm Nation|Janet Jackson|1989
+Hold On|En Vogue|1990
+Poison|Bell Biv DeVoe|1990
+End of the Road|Boyz II Men|1992
+I Will Always Love You|Whitney Houston|1992
+If I Ever Fall in Love|Shai|1992
+My Lovin' (You're Never Gonna Get It)|En Vogue|1992
+No Ordinary Love|Sade|1992
+Real Love|Mary J. Blige|1992
+Weak|SWV|1992
+Breathe Again|Toni Braxton|1993
+Can We Talk|Tevin Campbell|1993
+Dreams|Gabrielle|1993
+Hero|Mariah Carey|1993
+Hey Mr. D.J.|Zhané|1993
+If I Had No Loot|Tony! Toni! Toné!|1993
+That's the Way Love Goes|Janet Jackson|1993
+Creep|TLC|1994
+I'll Make Love to You|Boyz II Men|1994
+If You Love Me|Brownstone|1994
+Waterfalls|TLC|1994
+You Gotta Be|Des'ree|1994
+Always Be My Baby|Mariah Carey|1995
+Brown Sugar|D'Angelo|1995
+Fantasy|Mariah Carey|1995
+Freak Like Me|Adina Howard|1995
+Freek'n You|Jodeci|1995
+Lifted|Lighthouse Family|1995
+This Is How We Do It|Montell Jordan|1995
+Ascension (Don't Ever Wonder)|Maxwell|1996
+Don't Let Go (Love)|En Vogue|1996
+No Diggity|Blackstreet ft. Dr. Dre & Queen Pen|1996
+On & On|Erykah Badu|1996
+Pony|Ginuwine|1996
+Return of the Mack|Mark Morrison|1996
+Twisted|Keith Sweat|1996
+Un-Break My Heart|Toni Braxton|1996
+You're Makin' Me High|Toni Braxton|1996
+High|Lighthouse Family|1997
+Never Ever|All Saints|1997
+Together Again|Janet Jackson|1997
+Too Close|Next|1997
+You Make Me Wanna...|USHER|1997
+Friend of Mine|Kelly Price|1998
+How Deep Is Your Love|Dru Hill|1998
+Life|Des'ree|1998
+My Love Is Your Love|Whitney Houston|1998
+So Into You|Tamia|1998
+The Boy Is Mine|Brandy & Monica|1998
+The First Night|Monica|1998
+Bills, Bills, Bills|Destiny's Child|1999
+I Try|Macy Gray|1999
+No Scrubs|TLC|1999
+Say My Name|Destiny's Child|1999
+Thong Song|Sisqó|1999
+7 Days|Craig David|2000
+By Your Side|Sade|2000
+Case of the Ex|Mýa|2000
+Fill Me In|Craig David|2000
+Gotta Tell You|Samantha Mumba|2000
+He Wasn't Man Enough|Toni Braxton|2000
+Love|Musiq Soulchild|2000
+Pure Shores|All Saints|2000
+Stutter|Joe|2000
+Try Again|Aaliyah|2000
+Untitled (How Does It Feel)|D'Angelo|2000
+Walking Away|Craig David|2000
+All for You|Janet Jackson|2001
+AM to PM|Christina Milian|2001
+Bootylicious|Destiny's Child|2001
+Differences|Ginuwine|2001
+Fallin'|Alicia Keys|2001
+Family Affair|Mary J. Blige|2001
+Hit 'Em Up Style (Oops!)|Blu Cantrell|2001
+More Than a Woman|Aaliyah|2001
+No More Drama|Mary J. Blige|2001
+Peaches & Cream|112|2001
+Rock the Boat|Aaliyah|2001
+Survivor|Destiny's Child|2001
+U Got It Bad|USHER|2001
+U Remind Me|USHER|2001
+Video|India.Arie|2001
+Where the Party At|Jagged Edge ft. Nelly|2001
+Wish I Didn't Miss You|Angie Stone|2001
+Foolish|Ashanti|2002
+Oops (Oh My)|Tweet ft. Missy Elliott|2002
+Stole|Kelly Rowland|2002
+Baby Boy|Beyoncé ft. Sean Paul|2003
+Breathe|Blu Cantrell ft. Sean Paul|2003
+Crazy in Love|Beyoncé ft. JAŸ-Z|2003
+If I Ain't Got You|Alicia Keys|2003
+Milkshake|Kelis|2003
+Never Leave You (Uh Oooh, Uh Oooh)|Lumidee|2003
+Real Things|Javine|2003
+Super Duper Love|Joss Stone|2003
+Superstar|Jamelia|2003
+Trick Me|Kelis|2003
+1, 2 Step|Ciara ft. Missy Elliott|2004
+Burn|USHER|2004
+Dip It Low|Christina Milian|2004
+Goodies|Ciara ft. Petey Pablo|2004
+Let Me Love You|Mario|2004
+Lose My Breath|Destiny's Child|2004
+Move Ya Body|Nina Sky ft. Jabba|2004
+My Boo|Usher & Alicia Keys|2004
+Ordinary People|John Legend|2004
+Yeah!|USHER ft. Lil Jon & Ludacris|2004
+1 Thing|Amerie|2005
+Be Without You|Mary J. Blige|2005
+Pon de Replay|Rihanna|2005
+Run It!|Chris Brown ft. Juelz Santana|2005
+So Sick|Ne-Yo|2005
+We Belong Together|Mariah Carey|2005
+Back to Black|Amy Winehouse|2006
 Crazy|Gnarls Barkley|2006
-SexyBack|Justin Timberlake|2006
-Umbrella|Rihanna|2007
-Jij bent zo|Jeroen van der Boom|2007
-Alles is liefde|BLØF|2007
-Viva la Vida|Coldplay|2008
-Poker Face|Lady Gaga|2008
-Single Ladies|Beyoncé|2008
-Sex on Fire|Kings of Leon|2008
-I Gotta Feeling|Black Eyed Peas|2009
-Bad Romance|Lady Gaga|2009
-Rolling in the Deep|Adele|2010
-Waka Waka|Shakira|2010
-Firework|Katy Perry|2010
-Sterrenstof|De Jeugd van Tegenwoordig|2010
-Ik neem je mee|Gers Pardoel|2011
-Call Me Maybe|Carly Rae Jepsen|2011
-Party Rock Anthem|LMFAO|2011
-Somebody That I Used to Know|Gotye|2011
-Levels|Avicii|2011
-Titanium|David Guetta|2011
-Gangnam Style|PSY|2012
+Irreplaceable|Beyoncé|2006
+Lost Without U|Robin Thicke|2006
+Me & U|Cassie|2006
+Put Your Records On|Corinne Bailey Rae|2006
+Rehab|Amy Winehouse|2006
+SOS|Rihanna|2006
+You Know I'm No Good|Amy Winehouse|2006
+Don't Stop the Music|Rihanna|2007
+No One|Alicia Keys|2007
+Umbrella|Rihanna ft. JAŸ-Z|2007
+With You|Chris Brown|2007
+Bust Your Windows|Jazmine Sullivan|2008
+Closer|Ne-Yo|2008
+Disturbia|Rihanna|2008
+Forever|Chris Brown|2008
+Halo|Beyoncé|2008
+If I Were a Boy|Beyoncé|2008
+Mercy|Duffy|2008
+Miss Independent|Ne-Yo|2008
+Single Ladies (Put a Ring on It)|Beyoncé|2008
+Spotlight|Jennifer Hudson|2008
+Birthday Sex|Jeremih|2009
+Empire State of Mind (Part II) Broken Down|Alicia Keys|2009
+I Like|Keri Hilson|2009
+Knock You Down|Keri Hilson, Kanye West & Ne-Yo|2009
+Rude Boy|Rihanna|2009
+Bottoms Up|Trey Songz ft. Nicki Minaj|2010
+DJ Got Us Fallin' In Love|USHER ft. Pitbull|2010
+Grenade|Bruno Mars|2010
+I Need a Dollar|Aloe Blacc|2010
+Just the Way You Are|Bruno Mars|2010
+Man Down|Rihanna|2010
+OMG|USHER ft. will.i.am|2010
+Only Girl (In the World)|Rihanna|2010
+Sure Thing|Miguel|2010
+The Lazy Song|Bruno Mars|2010
+Love On Top|Beyoncé|2011
+Motivation|Kelly Rowland ft. Lil Wayne|2011
+Run the World (Girls)|Beyoncé|2011
+We Found Love|Rihanna ft. Calvin Harris|2011
+Adorn|Miguel|2012
+Diamonds|Rihanna|2012
+Girl on Fire|Alicia Keys|2012
+Locked Out of Heaven|Bruno Mars|2012
+Losing You|Solange|2012
+Lost|Frank Ocean|2012
+Stay|Rihanna ft. Mikky Ekko|2012
+Thinkin Bout You|Frank Ocean|2012
+Treasure|Bruno Mars|2012
+When I Was Your Man|Bruno Mars|2012
+All of Me|John Legend|2013
+Blurred Lines|Robin Thicke ft. T.I. & Pharrell Williams|2013
+Drunk in Love|Beyoncé ft. JAŸ-Z|2013
 Happy|Pharrell Williams|2013
-Wake Me Up|Avicii|2013
-Get Lucky|Daft Punk|2013
-Roar|Katy Perry|2013
-Dat ik je mis|Maaike Ouboter|2013
-Animals|Martin Garrix|2013
-Counting Stars|OneRepublic|2013
-Uptown Funk|Mark Ronson|2014
-Shake It Off|Taylor Swift|2014
-Thinking Out Loud|Ed Sheeran|2014
-Hello|Adele|2015
-Sorry|Justin Bieber|2015
-Links rechts|Snollebollekes|2015
-Drank & drugs|Lil' Kleine|2015
-Lean On|Major Lazer|2015
-Can't Stop the Feeling!|Justin Timberlake|2016
-One Dance|Drake|2016
-Closer|The Chainsmokers|2016
-Starboy|The Weeknd|2016
-Cheap Thrills|Sia|2016
-Shape of You|Ed Sheeran|2017
-Despacito|Luis Fonsi|2017
-Zoutelande|BLØF|2017
-Perfect|Ed Sheeran|2017
-Havana|Camila Cabello|2017
-Duurt te lang|Davina Michelle|2018
-Als het avond is|Suzan & Freek|2018
-Someone You Loved|Lewis Capaldi|2018
-Shallow|Lady Gaga|2018
-Arcade|Duncan Laurence|2019
-Hoe het danst|Marco Borsato|2019
-Dance Monkey|Tones and I|2019
-Bad Guy|Billie Eilish|2019
+Loyal|Chris Brown ft. Lil Wayne & Tyga|2013
+2 On|Tinashe ft. Schoolboy Q|2014
+Conqueror|Estelle|2014
+Don't Tell 'Em|Jeremih ft. YG|2014
+Earned It|The Weeknd|2014
+Post to Be|Omarion ft. Chris Brown & Jhene Aiko|2014
+Recognize|PARTYNEXTDOOR ft. Drake|2014
+Stay With Me|Sam Smith|2014
+Can't Feel My Face|The Weeknd|2015
+Coming Home|Leon Bridges|2015
+Don't|Bryson Tiller|2015
+Exchange|Bryson Tiller|2015
+Here|Alessia Cara|2015
+River|Leon Bridges|2015
+Say It|Tory Lanez|2015
+The Hills|The Weeknd|2015
+24K Magic|Bruno Mars|2016
+Blue Lights|Jorja Smith|2016
+Cold Little Heart|Michael Kiwanuka|2016
+Come Down|Anderson .Paak|2016
+Cranes in the Sky|Solange|2016
+Die For You|The Weeknd|2016
+Formation|Beyoncé|2016
+Get You|Daniel Caesar ft. Kali Uchis|2016
+I Feel It Coming|The Weeknd ft. Daft Punk|2016
+Location|Khalid|2016
+Needed Me|Rihanna|2016
+Pink + White|Frank Ocean|2016
+PRBLMS|6LACK|2016
+Redbone|Childish Gambino|2016
+Starboy|The Weeknd ft. Daft Punk|2016
+That's What I Like|Bruno Mars|2016
+Work|Rihanna ft. Drake|2016
+Best Part|H.E.R. ft. Daniel Caesar|2017
+Dark Red|Steve Lacy|2017
+Sativa|Jhené Aiko ft. Swae Lee|2017
+The Weekend|SZA|2017
+Young Dumb & Broke|Khalid|2017
+Another Lifetime|NAO|2018
+Better|Khalid|2018
+Girls Need Love|Summer Walker|2018
+Level Up|Ciara|2018
+Make Me Feel|Janelle Monáe|2018
+Shea Butter Baby|Ari Lennox & J. Cole|2018
+Trip|Ella Mai|2018
+Be Honest|Jorja Smith ft. Burna Boy|2019
 Blinding Lights|The Weeknd|2019
-Señorita|Shawn Mendes|2019
-Reünie|Snelle|2019
-Cruel Summer|Taylor Swift|2019
-Watermelon Sugar|Harry Styles|2019
-Don't Start Now|Dua Lipa|2019
-Levitating|Dua Lipa|2020
-Smoorverliefd|Snelle|2020
-Heat Waves|Glass Animals|2020
+I Want You Around|Snoh Aalegra|2019
+Motivation|Normani|2019
+Playing Games|Summer Walker|2019
+Streets|Doja Cat|2019
+Talk|Khalid|2019
+Under the Influence|Chris Brown|2019
+Good Days|SZA|2020
+Heartbreak Anniversary|GIVĒON|2020
 Save Your Tears|The Weeknd|2020
-drivers license|Olivia Rodrigo|2021
-good 4 u|Olivia Rodrigo|2021
+telepatía|Kali Uchis|2020
+Wildfires|SAULT|2020
+Girl Like Me|Jazmine Sullivan ft. H.E.R.|2021
+Have Mercy|Chlöe|2021
+Hrs & Hrs|Muni Long|2021
+Know That You Are Loved|Cleo Sol|2021
+Leave the Door Open|Silk Sonic, Bruno Mars & Anderson .Paak|2021
+Over|Lucky Daye|2021
+Pressure|Ari Lennox|2021
+Smokin Out The Window|Bruno Mars, Anderson .Paak & Silk Sonic|2021
+ALL MINE|Brent Faiyaz|2022
+Bad Habit|Steve Lacy|2022
+BREAK MY SOUL|Beyoncé|2022
+Cardboard Box|FLO|2022
+CUFF IT|Beyoncé|2022
+Escapism.|RAYE & 070 Shake|2022
+ICU|Coco Jones|2022
+Kill Bill|SZA|2022
+Snooze|SZA|2022
+Unholy|Sam Smith & Kim Petras|2022
+Always|Daniel Caesar|2023
+Dive|Olivia Dean|2023
+Good Good|USHER, Summer Walker & 21 Savage|2023
+Little Things|Jorja Smith|2023
+Lose Control|Teddy Swims|2023
+Made for Me|Muni Long|2023
+On My Mama|Victoria Monét|2023
+The Door|Teddy Swims|2023
+After Hours|Kehlani|2024
+ART|Tyla|2024
+BMF|SZA|2024
+Love Me Not|Ravyn Lenae|2024
+MILLION DOLLAR BABY|Tommy Richman|2024
+MUTT|Leon Thomas|2024
+Nasty|Tinashe|2024
+Residuals|Chris Brown|2024
+Saturn|SZA|2024
+Timeless|The Weeknd & Playboi Carti|2024
+Burning Blue|Mariah the Scientist|2025
+Cry For Me|The Weeknd|2025
+Folded|Kehlani|2025
+Is It a Crime|Mariah the Scientist & Kali Uchis|2025
+Man I Need|Olivia Dean|2025
+So Easy (To Fall In Love)|Olivia Dean|2025
+WHERE IS MY HUSBAND!|RAYE|2025
+YUKON|Justin Bieber|2025
+Back and Forth|Kehlani ft. Missy Elliott|2026
+Drop The Lo|Bryson Tiller|2026
+I Just Might|Bruno Mars|2026
+Joy.|RAYE, Amma & Absolutely|2026
+Let Me|Victoria Monét|2026
+Man On A Mission|Chris Brown ft. Wizkid|2026
+MORNING DEW (DONK)|Beyoncé|2026
+Mr. Know It All|Teddy Swims|2026
+oh yeah?|Steve Lacy|2026
+On My Soul|Bruno Mars|2026
+Risk It All|Bruno Mars|2026
+Trophy|Leon Thomas|2026
+
+# Pop
+That's Amore|Dean Martin|1953
+All I Have to Do Is Dream|The Everly Brothers|1958
+Nel blu, dipinto di blu|Domenico Modugno|1958
+Non, je ne regrette rien|Édith Piaf|1960
+I Want to Hold Your Hand|The Beatles|1963
+She Loves You|The Beatles|1963
+Surfin' U.S.A.|The Beach Boys|1963
+Twist and Shout|The Beatles|1963
+A Hard Day's Night|The Beatles|1964
+Fly Me to the Moon|Frank Sinatra ft. Count Basie and His Orchestra|1964
+Oh, Pretty Woman|Roy Orbison|1964
+The Sound of Silence|Simon & Garfunkel|1964
+California Dreamin'|The Mamas & The Papas|1965
+Help!|The Beatles|1965
+These Boots Are Made for Walkin'|Nancy Sinatra|1965
+Yesterday|The Beatles|1965
+Eleanor Rigby|The Beatles|1966
+Good Vibrations|The Beach Boys|1966
+I'm a Believer|The Monkees|1966
+Strangers in the Night|Frank Sinatra|1966
+Wouldn't It Be Nice|The Beach Boys|1966
+Yellow Submarine|The Beatles|1966
+A Whiter Shade of Pale|Procol Harum|1967
+All You Need Is Love|The Beatles|1967
+Brown Eyed Girl|Van Morrison|1967
+San Francisco (Be Sure to Wear Flowers in Your Hair)|Scott McKenzie|1967
+What a Wonderful World|Louis Armstrong|1967
+Hey Jude|The Beatles|1968
+Mrs. Robinson|Simon & Garfunkel|1968
+Come Together|The Beatles|1969
+Here Comes the Sun|The Beatles|1969
+Les Champs-Élysées|Joe Dassin|1969
+My Way|Frank Sinatra|1969
+Sweet Caroline|Neil Diamond|1969
+Bridge Over Troubled Water|Simon & Garfunkel|1970
+Let It Be|The Beatles|1970
+Your Song|Elton John|1970
+Imagine|John Lennon|1971
+Maggie May|Rod Stewart|1971
+Crocodile Rock|Elton John|1972
+Rocket Man|Elton John|1972
+Piano Man|Billy Joel|1973
+Waterloo|ABBA|1974
+Ding-a-Dong|Teach-In|1975
+Mamma Mia|ABBA|1975
+SOS|ABBA|1975
+Dancing Queen|ABBA|1976
+Fernando|ABBA|1976
+Knowing Me, Knowing You|ABBA|1976
+Take a Chance On Me|ABBA|1977
+Ti amo|Umberto Tozzi|1977
+Da Ya Think I'm Sexy?|Rod Stewart|1978
+Heart of Glass|Blondie|1978
+Hold the Line|Toto|1978
+Roxanne|The Police|1978
+Wuthering Heights|Kate Bush|1978
+Don't Stop 'Til You Get Enough|Michael Jackson|1979
+Gimme! Gimme! Gimme! (A Man After Midnight)|ABBA|1979
+Gloria|Umberto Tozzi|1979
+Theme from New York, New York|Frank Sinatra|1979
+Call Me|Blondie|1980
+Super Trouper|ABBA|1980
+The Winner Takes It All|ABBA|1980
+Don't You Want Me|The Human League|1981
+In the Air Tonight|Phil Collins|1981
+Just Can't Get Enough|Depeche Mode|1981
+Kids in America|Kim Wilde|1981
+Tainted Love|Soft Cell|1981
+1999|Prince|1982
+Africa|Toto|1982
+Beat It|Michael Jackson|1982
+Billie Jean|Michael Jackson|1982
+Felicità|Al Bano & Romina Power|1982
+Gloria|Laura Branigan|1982
+Hungry Like the Wolf|Duran Duran|1982
+Rosanna|Toto|1982
+Thriller|Michael Jackson|1982
+99 Luftballons|Nena|1983
+Club Tropicana|Wham!|1983
+Every Breath You Take|The Police|1983
+Girls Just Want to Have Fun|Cyndi Lauper|1983
+Gold|Spandau Ballet|1983
+Holiday|Madonna|1983
+I Like Chopin|Gazebo|1983
+I'm Still Standing|Elton John|1983
+Karma Chameleon|Culture Club|1983
+L'italiano|Toto Cutugno|1983
+Sweet Dreams (Are Made of This)|Eurythmics|1983
+Time After Time|Cyndi Lauper|1983
+Total Eclipse of the Heart|Bonnie Tyler|1983
+True|Spandau Ballet|1983
+Uptown Girl|Billy Joel|1983
+Big in Japan|Alphaville|1984
+Careless Whisper|George Michael|1984
+Forever Young|Alphaville|1984
+Holding Out for a Hero|Bonnie Tyler|1984
+Like a Virgin|Madonna|1984
+Material Girl|Madonna|1984
+Purple Rain|Prince & The Revolution|1984
+Self Control|Laura Branigan|1984
+Shout|Tears for Fears|1984
+Smalltown Boy|Bronski Beat|1984
+Wake Me Up Before You Go-Go|Wham!|1984
+What's Love Got to Do with It|Tina Turner|1984
+When Doves Cry|Prince|1984
+Addicted to Love|Robert Palmer|1985
+Don't You (Forget About Me)|Simple Minds|1985
+Everybody Wants to Rule the World|Tears for Fears|1985
+Running Up That Hill (A Deal with God)|Kate Bush|1985
+Take On Me|a-ha|1985
+West End Girls|Pet Shop Boys|1985
+Kiss|Prince & The Revolution|1986
+La Isla Bonita|Madonna|1986
+Voyage, voyage|Desireless|1986
+Walk Like an Egyptian|The Bangles|1986
+Bad|Michael Jackson|1987
+Ella, elle l'a|France Gall|1987
+Faith|George Michael|1987
+Heaven Is a Place on Earth|Belinda Carlisle|1987
+I Should Be So Lucky|Kylie Minogue|1987
+It's a Sin|Pet Shop Boys|1987
+Joe le taxi|Vanessa Paradis|1987
+Luka|Suzanne Vega|1987
+Man in the Mirror|Michael Jackson|1987
+Never Gonna Give You Up|Rick Astley|1987
+Smooth Criminal|Michael Jackson|1987
+Together Forever|Rick Astley|1987
+Don't Worry, Be Happy|Bobby McFerrin|1988
+Eternal Flame|The Bangles|1988
+Fast Car|Tracy Chapman|1988
+Girl You Know It's True|Milli Vanilli|1988
+I'm Gonna Be (500 Miles)|The Proclaimers|1988
+Listen to Your Heart|Roxette|1988
+Orinoco Flow|Enya|1988
+The Look|Roxette|1988
+Another Day in Paradise|Phil Collins|1989
+If I Could Turn Back Time|Cher|1989
+Like a Prayer|Madonna|1989
+Personal Jesus|Depeche Mode|1989
+The Best|Tina Turner|1989
+We Didn't Start the Fire|Billy Joel|1989
+Enjoy the Silence|Depeche Mode|1990
+Nothing Compares 2 U|Sinéad O'Connor|1990
+Vogue|Madonna|1990
+Black or White|Michael Jackson|1991
+Joyride|Roxette|1991
+All That She Wants|Ace of Base|1992
+What's Up?|4 Non Blondes|1992
+La solitudine|Laura Pausini|1993
+Mr. Jones|Counting Crows|1993
+The Sign|Ace of Base|1993
+7 Seconds|Neneh Cherry|1994
+Back for Good|Take That|1995
+Con te partirò|Andrea Bocelli|1995
+Don't Speak|No Doubt|1995
+Earth Song|Michael Jackson|1995
+Ironic|Alanis Morissette|1995
+Pour que tu m'aimes encore|Céline Dion|1995
+They Don't Care About Us|Michael Jackson|1995
+You Oughta Know|Alanis Morissette|1995
+2 Become 1|Spice Girls|1996
+Lovefool|The Cardigans|1996
+Più bella cosa|Eros Ramazzotti|1996
+Wannabe|Spice Girls|1996
+Angels|Robbie Williams|1997
+As Long As You Love Me|Backstreet Boys|1997
+Barbie Girl|Aqua|1997
+Doctor Jones|Aqua|1997
+Everybody (Backstreet's Back)|Backstreet Boys|1997
+Let Me Entertain You|Robbie Williams|1997
+Man! I Feel Like a Woman!|Shania Twain|1997
+MMMBop|Hanson|1997
+My Heart Will Go On|Céline Dion|1997
+Spice Up Your Life|Spice Girls|1997
+That Don't Impress Me Much|Shania Twain|1997
+Torn|Natalie Imbruglia|1997
+Truly Madly Deeply|Savage Garden|1997
+Tubthumping|Chumbawamba|1997
+...Baby One More Time|Britney Spears|1998
+Believe|Cher|1998
+Frozen|Madonna|1998
+My Favourite Game|The Cardigans|1998
+Genie in a Bottle|Christina Aguilera|1999
+I Want It That Way|Backstreet Boys|1999
+Let's Get Loud|Jennifer Lopez|1999
+Bye Bye Bye|*NSYNC|2000
+I'm Like a Bird|Nelly Furtado|2000
+I'm Outta Love|Anastacia|2000
+Life Is a Rollercoaster|Ronan Keating|2000
+Moi... Lolita|Alizée|2000
+Music|Madonna|2000
+Oops!... I Did It Again|Britney Spears|2000
+Rock DJ|Robbie Williams|2000
+What It Is|Mark Knopfler|2000
+Yellow|Coldplay|2000
+Can't Get You Out of My Head|Kylie Minogue|2001
+Get the Party Started|P!nk|2001
+Just Like a Pill|P!nk|2001
+Murder On the Dancefloor|Sophie Ellis-Bextor|2001
+Beautiful|Christina Aguilera|2002
+Clocks|Coldplay|2002
+Complicated|Avril Lavigne|2002
+Cry Me a River|Justin Timberlake|2002
+Dirrty|Christina Aguilera ft. Redman|2002
+Don't Know Why|Norah Jones|2002
+Feel|Robbie Williams|2002
+Hey Sexy Lady|Shaggy ft. Brian & Tony Gold|2002
+Rock Your Body|Justin Timberlake|2002
+Sk8er Boi|Avril Lavigne|2002
+The Scientist|Coldplay|2002
+The Tide Is High (Get the Feeling)|Atomic Kitten|2002
+This Love|Maroon 5|2002
+Dragostea Din Tei|O-Zone|2003
+Toxic|Britney Spears|2003
+White Flag|Dido|2003
+Left Outside Alone|Anastacia|2004
+Unwritten|Natasha Bedingfield|2004
+You're Beautiful|James Blunt|2004
+Bad Day|Daniel Powter|2005
+Don't Cha|The Pussycat Dolls ft. Busta Rhymes|2005
+Fix You|Coldplay|2005
+Hung Up|Madonna|2005
+My Humps|The Black Eyed Peas|2005
+Nine Million Bicycles|Katie Melua|2005
+Pump It|The Black Eyed Peas|2005
+Push the Button|Sugababes|2005
+Maneater|Nelly Furtado|2006
+Promiscuous|Nelly Furtado ft. Timbaland|2006
+Say It Right|Nelly Furtado|2006
+SexyBack|Justin Timberlake ft. Timbaland|2006
+Apologize|Timbaland ft. OneRepublic|2007
+Bleeding Love|Leona Lewis|2007
+Gimme More|Britney Spears|2007
+Girlfriend|Avril Lavigne|2007
+Grace Kelly|Mika|2007
+Relax, Take It Easy|Mika|2007
+The Way I Are|Timbaland ft. Keri Hilson & D.O.E.|2007
+This Is the Life|Amy Macdonald|2007
+Valerie|Mark Ronson featuring Amy Winehouse|2007
+Ayo Technology|Milow|2008
+Hot N Cold|Katy Perry|2008
+I Kissed a Girl|Katy Perry|2008
+I'm Yours|Jason Mraz|2008
+Just Dance|Lady Gaga ft. Colby O'Donis|2008
+Love Story|Taylor Swift|2008
+Paparazzi|Lady Gaga|2008
+Poker Face|Lady Gaga|2008
+So What|P!nk|2008
+Viva La Vida|Coldplay|2008
+Womanizer|Britney Spears|2008
+You Belong With Me|Taylor Swift|2008
+A Night Like This|Caro Emerald|2009
+Alejandro|Lady Gaga|2009
+Back It Up|Caro Emerald|2009
+Bad Romance|Lady Gaga|2009
+Boom Boom Pow|The Black Eyed Peas|2009
+Fairytale|Alexander Rybak|2009
+Fireflies|Owl City|2009
+Hey, Soul Sister|Train|2009
+I Gotta Feeling|The Black Eyed Peas|2009
+Meet Me Halfway|The Black Eyed Peas|2009
+Party In the U.S.A.|Miley Cyrus|2009
+TiK ToK|Kesha|2009
+Baby|Justin Bieber ft. Ludacris|2010
+California Gurls|Katy Perry ft. Snoop Dogg|2010
+Firework|Katy Perry|2010
+Je veux|Zaz|2010
+Rolling in the Deep|Adele|2010
+Satellite|Lena|2010
+Teenage Dream|Katy Perry|2010
+Born This Way|Lady Gaga|2011
+Call Me Maybe|Carly Rae Jepsen|2011
+Domino|Jessie J|2011
+I Follow Rivers|Lykke Li|2011
+Judas|Lady Gaga|2011
+Moves Like Jagger|Maroon 5 ft. Christina Aguilera|2011
+On the Floor|Jennifer Lopez ft. Pitbull|2011
+Paradise|Coldplay|2011
+Price Tag|Jessie J ft. B.o.B|2011
+Set Fire to the Rain|Adele|2011
+Somebody That I Used to Know|Gotye ft. Kimbra|2011
+Someone Like You|Adele|2011
+The A Team|Ed Sheeran|2011
+Video Games|Lana Del Rey|2011
+We Are Young|fun. ft. Janelle Monáe|2011
+What Makes You Beautiful|One Direction|2011
+Another Love|Tom Odell|2012
+Demons|Imagine Dragons|2012
+Euphoria|Loreen|2012
+I Knew You Were Trouble.|Taylor Swift|2012
+I Love It|Icona Pop ft. Charli XCX|2012
+Just Give Me a Reason|P!nk ft. Nate Ruess|2012
+Let Her Go|Passenger|2012
+Radioactive|Imagine Dragons|2012
+Skyfall|Adele|2012
+Summertime Sadness|Lana Del Rey|2012
+Try|P!nk|2012
+Burn|Ellie Goulding|2013
+Counting Stars|OneRepublic|2013
+Dark Horse|Katy Perry ft. Juicy J|2013
+Dernière danse|Indila|2013
+Love Me Again|John Newman|2013
+Mirrors|Justin Timberlake|2013
+Pompeii|Bastille|2013
+Roar|Katy Perry|2013
+Royals|Lorde|2013
+Story of My Life|One Direction|2013
+Take Me to Church|Hozier|2013
+Wrecking Ball|Miley Cyrus|2013
+Young and Beautiful|Lana Del Rey|2013
+A Sky Full of Stars|Coldplay|2014
+All About That Bass|Meghan Trainor|2014
+Blank Space|Taylor Swift|2014
+Boom Clap|Charli xcx|2014
+Break Free|Ariana Grande ft. Zedd|2014
+Chandelier|Sia|2014
+Photograph|Ed Sheeran|2014
+Problem|Ariana Grande ft. Iggy Azalea|2014
+Shake It Off|Taylor Swift|2014
+Sugar|Maroon 5|2014
+Thinking Out Loud|Ed Sheeran|2014
+Uptown Funk|Mark Ronson ft. Bruno Mars|2014
+Drag Me Down|One Direction|2015
+Hello|Adele|2015
+Love Me Like You Do|Ellie Goulding|2015
+Love Yourself|Justin Bieber|2015
+Lush Life|Zara Larsson|2015
+Sorry|Justin Bieber|2015
+Stitches|Shawn Mendes|2015
+What Do You Mean?|Justin Bieber|2015
+CAN'T STOP THE FEELING!|Justin Timberlake|2016
+Cheap Thrills|Sia ft. Sean Paul|2016
+Side To Side|Ariana Grande ft. Nicki Minaj|2016
+Treat You Better|Shawn Mendes|2016
+Unstoppable|Sia|2016
+We Don't Talk Anymore|Charlie Puth ft. Selena Gomez|2016
+Attention|Charlie Puth|2017
+Beggin'|Måneskin|2017
+Believer|Imagine Dragons|2017
+Castle On the Hill|Ed Sheeran|2017
+IDGAF|Dua Lipa|2017
+Look What You Made Me Do|Taylor Swift|2017
+New Rules|Dua Lipa|2017
+Perfect|Ed Sheeran|2017
+Shape of You|Ed Sheeran|2017
+Sign of the Times|Harry Styles|2017
+Something Just Like This|The Chainsmokers & Coldplay|2017
+Thunder|Imagine Dragons|2017
+Babydoll|Dominic Fike|2018
+Girls Like You|Maroon 5 ft. Cardi B|2018
+lovely|Billie Eilish & Khalid|2018
+no tears left to cry|Ariana Grande|2018
+Shallow|Lady Gaga & Bradley Cooper|2018
+Someone You Loved|Lewis Capaldi|2018
+thank u, next|Ariana Grande|2018
+Toy|Netta|2018
+7 rings|Ariana Grande|2019
+Adore You|Harry Styles|2019
+Arcade|Duncan Laurence|2019
+bad guy|Billie Eilish|2019
+Before You Go|Lewis Capaldi|2019
+Cruel Summer|Taylor Swift|2019
+Dance Monkey|Tones And I|2019
+Don't Start Now|Dua Lipa|2019
+everything i wanted|Billie Eilish|2019
+Lose You To Love Me|Selena Gomez|2019
+Memories|Maroon 5|2019
+Roller Coaster|Danny Vera|2019
+Señorita|Shawn Mendes & Camila Cabello|2019
+Watermelon Sugar|Harry Styles|2019
+cardigan|Taylor Swift|2020
+Heat Waves|Glass Animals|2020
+Levitating|Dua Lipa ft. DaBaby|2020
+Midnight Sky|Miley Cyrus|2020
+Physical|Dua Lipa|2020
+Pink Pony Club|Chappell Roan|2020
+abcdefu|GAYLE|2021
 Bad Habits|Ed Sheeran|2021
-Stay|The Kid LAROI|2021
-Easy on Me|Adele|2021
-Zitti e buoni|Måneskin|2021
-Vluchtstrook|Antoon|2021
-Ik wil dansen|Froukje|2021
-As It Was|Harry Styles|2022
+Cold Heart|Elton John & Dua Lipa|2021
+deja vu|Olivia Rodrigo|2021
+drivers license|Olivia Rodrigo|2021
+Easy On Me|Adele|2021
+Enemy|Imagine Dragons, Arcane & League of Legends Music|2021
+good 4 u|Olivia Rodrigo|2021
+I WANNA BE YOUR SLAVE|Måneskin|2021
+My Universe|Coldplay X BTS|2021
+Peaches|Justin Bieber ft. Daniel Caesar & GIVĒON|2021
+Seventeen Going Under|Sam Fender|2021
+Shivers|Ed Sheeran|2021
+STAY|The Kid LAROI & Justin Bieber|2021
+ZITTI E BUONI|Måneskin|2021
 Anti-Hero|Taylor Swift|2022
-De diepte|S10|2022
-Ladada|Claude|2022
-Olivia|Antoon|2022
-Automatisch|Flemming|2022
-Calm Down|Rema|2022
-I'm Good (Blue)|David Guetta|2022
+As It Was|Harry Styles|2022
+End of Beginning|Djo|2022
+I Ain't Worried|OneRepublic|2022
+Lift Me Up|Rihanna|2022
+Nonsense|Sabrina Carpenter|2022
+SNAP|Rosa Linn|2022
+Dance The Night|Dua Lipa|2023
 Flowers|Miley Cyrus|2023
-Terug in de tijd|Yves Berendse|2023
-Friesenjung|Ski Aggu|2023
+greedy|Tate McRae|2023
+HOT TO GO!|Chappell Roan|2023
+Houdini|Dua Lipa|2023
+Now and Then|The Beatles|2023
+Padam Padam|Kylie Minogue|2023
+Stumblin' In|Cyril|2023
 Tattoo|Loreen|2023
-Paint the Town Red|Doja Cat|2023
 vampire|Olivia Rodrigo|2023
-Europapa|Joost Klein|2024
-Espresso|Sabrina Carpenter|2024
-Birds of a Feather|Billie Eilish|2024
-APT.|ROSÉ|2024
+What Was I Made For?|Billie Eilish|2023
+360|Charli xcx|2024
+Apple|Charli xcx|2024
+back to friends|sombr|2024
+Bad Dreams|Teddy Swims|2024
+Bad Idea|Ravyn Lenae|2024
 Beautiful Things|Benson Boone|2024
-Texas Hold 'Em|Beyoncé|2024
+BIRDS OF A FEATHER|Billie Eilish|2024
+Die With A Smile|Lady Gaga & Bruno Mars|2024
+Diet Pepsi|Addison Rae|2024
+Espresso|Sabrina Carpenter|2024
+Fortnight|Taylor Swift ft. Post Malone|2024
 Good Luck, Babe!|Chappell Roan|2024
-A Bar Song (Tipsy)|Shaboozey|2024
-Die With A Smile|Lady Gaga|2024
+i like the way you kiss me|Artemas|2024
+Ma Meilleure Ennemie|Stromae, Pomme & Coldplay|2024
 Messy|Lola Young|2024
-C'est la vie|Claude|2025
+Please Please Please|Sabrina Carpenter|2024
+Sailor Song|Gigi Perez|2024
+Stargazing|Myles Smith|2024
+Taste|Sabrina Carpenter|2024
+That's So True|Gracie Abrams|2024
+The Code|Nemo|2024
+Too Sweet|Hozier|2024
+we can't be friends (wait for your love)|Ariana Grande|2024
+WILDFLOWER|Billie Eilish|2024
+12 to 12|sombr|2025
 Abracadabra|Lady Gaga|2025
+Azizam|Ed Sheeran|2025
+Camera|Ed Sheeran|2025
+DAISIES|Justin Bieber|2025
+Die On This Hill|SIENNA SPIRO|2025
+Dracula|Tame Impala|2025
+Fast|Demi Lovato|2025
+Jealous Type|Doja Cat|2025
+Manchild|Sabrina Carpenter|2025
+Midnight Sun|Zara Larsson|2025
+Opalite|Taylor Swift|2025
 Ordinary|Alex Warren|2025
+Rein Me In|Sam Fender|2025
+Revolving door|Tate McRae|2025
+Sapphire|Ed Sheeran|2025
+Sports car|Tate McRae|2025
+Survive|Lewis Capaldi|2025
+Suzanne|Mark Ronson & RAYE|2025
+The Dead Dance|Lady Gaga|2025
+The Fate of Ophelia|Taylor Swift|2025
+TIT FOR TAT|Tate McRae|2025
+undressed|sombr|2025
+American Girls|Harry Styles|2026
+Aperture|Harry Styles|2026
+Boston|STELLA LEFTY|2026
+Bring Your Love|Madonna & Sabrina Carpenter|2026
+Coming Up Roses|Harry Styles|2026
+drop dead|Olivia Rodrigo|2026
+FEVER DREAM|Alex Warren|2026
+Go Easy|Dua Lipa|2026
+Great Expectation|SIENNA SPIRO|2026
+hate that i made you love me|Ariana Grande|2026
+Homewrecker|sombr|2026
+Housewife|Tate McRae|2026
+I Knew It, I Knew You|Taylor Swift|2026
+My Body Isn't Ready|sombr|2026
+PASSENGER|Alex Warren|2026
+Patient Zero|Taylor Swift|2026
+Save Me Tonight|Jennifer Lopez & David Guetta|2026
+Self Aware|Temper City|2026
+stupid song|Olivia Rodrigo|2026
+the cure|Olivia Rodrigo|2026
+
+# Rock
+Rock Around the Clock|Bill Haley & His Comets|1954
+Tutti Frutti|Little Richard|1955
+Heartbreak Hotel|Elvis Presley|1956
+Hound Dog|Elvis Presley|1956
+Long Tall Sally|Little Richard|1956
+Love Me Tender|Elvis Presley|1956
+Great Balls of Fire|Jerry Lee Lewis|1957
+Jailhouse Rock|Elvis Presley|1957
+Peggy Sue|Buddy Holly|1957
+Johnny B. Goode|Chuck Berry|1958
+Can't Help Falling in Love|Elvis Presley|1961
+The House of the Rising Sun|The Animals|1964
+You Really Got Me|The Kinks|1964
+(I Can't Get No) Satisfaction|The Rolling Stones|1965
+Like a Rolling Stone|Bob Dylan|1965
+My Generation|The Who|1965
+Hey Joe|The Jimi Hendrix Experience|1966
+Paint It, Black|The Rolling Stones|1966
+Light My Fire|The Doors|1967
+Purple Haze|The Jimi Hendrix Experience|1967
+All Along the Watchtower|Jimi Hendrix|1968
+Born to Be Wild|Steppenwolf|1968
+Sympathy for the Devil|The Rolling Stones|1968
+Bad Moon Rising|Creedence Clearwater Revival|1969
+Gimme Shelter|The Rolling Stones|1969
+Little Green Bag|George Baker Selection|1969
+Proud Mary|Creedence Clearwater Revival|1969
+Space Oddity|David Bowie|1969
+Suspicious Minds|Elvis Presley|1969
+Venus|Shocking Blue|1969
+Whole Lotta Love|Led Zeppelin|1969
+Have You Ever Seen the Rain|Creedence Clearwater Revival|1970
+Iron Man|Black Sabbath|1970
+Lola|The Kinks|1970
+Paranoid|Black Sabbath|1970
+Baba O'Riley|The Who|1971
+Hocus Pocus|Focus|1971
+Riders on the Storm|The Doors|1971
+Stairway to Heaven|Led Zeppelin|1971
+Smoke On the Water|Deep Purple|1972
+Starman|David Bowie|1972
+Angie|The Rolling Stones|1973
+Dream On|Aerosmith|1973
+Knockin' On Heaven's Door|Bob Dylan|1973
+Money|Pink Floyd|1973
+Radar Love|Golden Earring|1973
+Killer Queen|Queen|1974
+Sweet Home Alabama|Lynyrd Skynyrd|1974
+Bohemian Rhapsody|Queen|1975
+Born to Run|Bruce Springsteen|1975
+Kashmir|Led Zeppelin|1975
+Paloma Blanca|George Baker Selection|1975
+Wish You Were Here|Pink Floyd|1975
+Blitzkrieg Bop|Ramones|1976
+Go Your Own Way|Fleetwood Mac|1976
+Hotel California|Eagles|1976
+More Than a Feeling|Boston|1976
+Somebody to Love|Queen|1976
+"Heroes"|David Bowie|1977
+Dreams|Fleetwood Mac|1977
+God Save the Queen|Sex Pistols|1977
+Paradise By the Dashboard Light|Meat Loaf & Ellen Foley|1977
+The Chain|Fleetwood Mac|1977
+We Are the Champions|Queen|1977
+We Will Rock You|Queen|1977
+Don't Stop Me Now|Queen|1978
+Saturday Night|Herman Brood & His Wild Romance|1978
+Sultans of Swing|Dire Straits|1978
+Another Brick in the Wall, Pt. 2|Pink Floyd|1979
+Boys Don't Cry|The Cure|1979
+Highway to Hell|AC/DC|1979
+London Calling|The Clash|1979
+Another One Bites the Dust|Queen|1980
+Back In Black|AC/DC|1980
+Love Will Tear Us Apart|Joy Division|1980
+You Shook Me All Night Long|AC/DC|1980
+Don't Stop Believin'|Journey|1981
+Start Me Up|The Rolling Stones|1981
+Under Pressure|Queen ft. David Bowie|1981
+Eye of the Tiger|Survivor|1982
+Run to the Hills|Iron Maiden|1982
+Should I Stay or Should I Go|The Clash|1982
+The Number of the Beast|Iron Maiden|1982
+Twilight Zone|Golden Earring|1982
+Jump|Van Halen|1983
+Let's Dance|David Bowie|1983
+Rebel Yell|Billy Idol|1983
+Sunday Bloody Sunday|U2|1983
+Born in the U.S.A.|Bruce Springsteen|1984
+Dancing In the Dark|Bruce Springsteen|1984
+I Want to Break Free|Queen|1984
+I Want to Know What Love Is|Foreigner|1984
+Radio Ga Ga|Queen|1984
+Rock You Like a Hurricane|Scorpions|1984
+When the Lady Smiles|Golden Earring|1984
+Money for Nothing|Dire Straits|1985
+Livin' On a Prayer|Bon Jovi|1986
+Master of Puppets|Metallica|1986
+The Final Countdown|Europe|1986
+You Give Love a Bad Name|Bon Jovi|1986
+Everywhere|Fleetwood Mac|1987
+I Still Haven't Found What I'm Looking For|U2|1987
+Sweet Child O' Mine|Guns N' Roses|1987
+Welcome to the Jungle|Guns N' Roses|1987
+With or Without You|U2|1987
+Thunderstruck|AC/DC|1990
+Wind of Change|Scorpions|1990
+Alive|Pearl Jam|1991
+Black|Pearl Jam|1991
+Come As You Are|Nirvana|1991
+Enter Sandman|Metallica|1991
+Losing My Religion|R.E.M.|1991
+Nothing Else Matters|Metallica|1991
+November Rain|Guns N' Roses|1991
+One|U2|1991
+Smells Like Teen Spirit|Nirvana|1991
+The Show Must Go On|Queen|1991
+Under the Bridge|Red Hot Chili Peppers|1991
+Creep|Radiohead|1992
+Everybody Hurts|R.E.M.|1992
+Friday I'm in Love|The Cure|1992
+Killing In the Name|Rage Against the Machine|1992
+Are You Gonna Go My Way|Lenny Kravitz|1993
+Heart-Shaped Box|Nirvana|1993
+I'd Do Anything for Love (But I Won't Do That)|Meat Loaf|1993
+Basket Case|Green Day|1994
+Black Hole Sun|Soundgarden|1994
+Self Esteem|The Offspring|1994
+Zombie|The Cranberries|1994
+Champagne Supernova|Oasis|1995
+Don't Look Back In Anger|Oasis|1995
+Wonderwall|Oasis|1995
+Bitter Sweet Symphony|The Verve|1997
+Du hast|Rammstein|1997
+Everlong|Foo Fighters|1997
+Karma Police|Radiohead|1997
+Nobody's Wife|Anouk|1997
+Song 2|Blur|1997
+Every You Every Me|Placebo|1998
+Fly Away|Lenny Kravitz|1998
+I Don't Want to Miss a Thing|Aerosmith|1998
+Pretty Fly (For a White Guy)|The Offspring|1998
+All the Small Things|blink-182|1999
+Break Stuff|Limp Bizkit|1999
+Californication|Red Hot Chili Peppers|1999
+Beautiful Day|U2|2000
+I Would Stay|Krezip|2000
+Ice Queen|Within Temptation|2000
+In the End|Linkin Park|2000
+It's My Life|Bon Jovi|2000
+Last Resort|Papa Roach|2000
+Rollin' (Air Raid Vehicle)|Limp Bizkit|2000
+Teenage Dirtbag|Wheatus|2000
+Chop Suey!|System Of A Down|2001
+Clint Eastwood|Gorillaz|2001
+Fat Lip|Sum 41|2001
+How You Remind Me|Nickelback|2001
+Plug In Baby|Muse|2001
+Rain Down On Me|Kane|2001
+Sonne|Rammstein|2001
+Toxicity|System Of A Down|2001
+By the Way|Red Hot Chili Peppers|2002
+Can't Stop|Red Hot Chili Peppers|2002
+Bring Me To Life|Evanescence|2003
+I Miss You|blink-182|2003
+Mr. Brightside|The Killers|2003
+Numb|Linkin Park|2003
+Seven Nation Army|The White Stripes|2003
+American Idiot|Green Day|2004
+Boulevard of Broken Dreams|Green Day|2004
+Lost|Anouk|2004
+Take Me Out|Franz Ferdinand|2004
+Best of You|Foo Fighters|2005
+Feel Good Inc.|Gorillaz|2005
+I Bet You Look Good On the Dancefloor|Arctic Monkeys|2005
+I Write Sins Not Tragedies|Panic! At the Disco|2005
+Love You More|Racoon|2005
+Rockstar|Nickelback|2005
+Sugar, We're Goin Down|Fall Out Boy|2005
+Chasing Cars|Snow Patrol|2006
+Hard Rock Hallelujah|Lordi|2006
+Supermassive Black Hole|Muse|2006
+Welcome to the Black Parade|My Chemical Romance|2006
+505|Arctic Monkeys|2007
+Electric Feel|MGMT|2007
+Kids|MGMT|2007
+Misery Business|Paramore|2007
+Ruby|Kaiser Chiefs|2007
+Sweet Goodbyes|Krezip|2007
+The Pretender|Foo Fighters|2007
+What I've Done|Linkin Park|2007
+Dog Days Are Over|Florence + the Machine|2008
+Human|The Killers|2008
+Sex on Fire|Kings of Leon|2008
+Use Somebody|Kings of Leon|2008
+Little Lion Man|Mumford & Sons|2009
+No Surrender|Kane|2009
+Times Are Changing|Di-rect|2009
+Uprising|Muse|2009
+Pumped Up Kicks|Foster the People|2010
+Lonely Boy|The Black Keys|2011
+Ho Hey|The Lumineers|2012
+I Will Wait|Mumford & Sons|2012
+Birds|Anouk|2013
+Do I Wanna Know?|Arctic Monkeys|2013
+I Wanna Be Yours|Arctic Monkeys|2013
+Still Into You|Paramore|2013
+In Your Arms|Chef'Special|2014
+Streets|Kensington|2014
+Stressed Out|Twenty One Pilots|2015
+The Less I Know the Better|Tame Impala|2015
+Heathens|Twenty One Pilots ft. MUTEMATH|2016
+Sorry|Kensington|2016
+High Hopes|Panic! At the Disco|2018
+Deutschland|Rammstein|2019
+Mary On a Cross|Ghost|2019
+Soldier On|Di-rect|2020
+Chaise Longue|Wet Leg|2021
+Multicolor|Son Mieux|2022
+The Emptiness Machine|Linkin Park|2024
+Caramel|Sleep Token|2025
+
+# Dance
+Das Modell|Kraftwerk|1978
+Blue Monday '88|New Order|1988
+Pump Up the Jam|Technotronic|1989
+Ride on Time|Black Box|1989
+Gonna Make You Sweat (Everybody Dance Now)|C+C Music Factory ft. Freedom Williams|1990
+The Power|SNAP!|1990
+Finally|CeCe Peniston|1991
+Get Ready for This|2 Unlimited|1991
+Gypsy Woman (She's Homeless)|Crystal Waters|1991
+James Brown Is Dead|L.A. Style|1991
+It's My Life|Dr. Alban|1992
+Out of Space|The Prodigy|1992
+Rhythm Is a Dancer|SNAP!|1992
+Twilight Zone|2 Unlimited|1992
+I Like to Move It|Reel 2 Real ft. The Mad Stuntman|1993
+Mr. Vain|Culture Beat|1993
+No Limit|2 Unlimited|1993
+Saturday Night|Whigfield|1993
+Show Me Love|Robin S|1993
+The Rhythm of the Night|Corona|1993
+What Is Love|Haddaway|1993
+Cotton Eye Joe|Rednex|1994
+Hyper Hyper|Scooter|1994
+Wonderfull Days|Charly Lownoise & Mental Theo|1994
+Be My Lover|La Bouche|1995
+Born Slippy (Nuxx)|Underworld|1995
+Burnin' Love|Critical Mass|1995
+Captain Jack|Captain Jack|1995
+Children|Robert Miles|1995
+I Wanna Be a Hippy|Technohead|1995
+Insomnia|Faithless|1995
+Luv U More|DJ Paul Elstak|1995
+Rainbow In the Sky|DJ Paul Elstak|1995
+Breathe|The Prodigy|1996
+Coco Jamboo|Mr. President|1996
+Firestarter|The Prodigy|1996
+Freed from Desire|Gala|1996
+Have You Ever Been Mellow|Party Animals|1996
+Around the World|Daft Punk|1997
+9 PM (Till I Come)|ATB|1998
+Blue (Da Ba Dee)|Eiffel 65|1998
+Boom, Boom, Boom, Boom!!|Vengaboys|1998
+God Is a DJ|Faithless|1998
+How Much Is the Fish?|Scooter|1998
+Music Sounds Better With You|Stardust, Benjamin Diamond & Alan Braxe|1998
+Right Here, Right Now|Fatboy Slim|1998
+The Rockafeller Skank|Fatboy Slim|1998
+We Like to Party! (The Vengabus)|Vengaboys|1998
+We're Going to Ibiza!|Vengaboys|1998
+Better Off Alone|Alice Deejay|1999
+Bla Bla Bla|Gigi D'Agostino|1999
+Hey Boy Hey Girl|The Chemical Brothers|1999
+Kernkraft 400|Zombie Nation|1999
+L'Amour Toujours|Gigi D'Agostino|1999
+Natural Blues|Moby|1999
+Porcelain|Moby|1999
+Sandstorm|Darude|1999
+Lady (Hear Me Tonight)|Modjo|2000
+One More Time|Daft Punk|2000
+Played-A-Live (The Bongo Song)|Safri Duo|2000
+Harder, Better, Faster, Stronger|Daft Punk|2001
+Where's Your Head At|Basement Jaxx|2001
+Satisfaction|Benny Benassi|2002
+Adagio for Strings|Tiësto|2004
+Call on Me|Eric Prydz|2004
+Galvanize|The Chemical Brothers ft. Q-Tip|2004
+Everytime We Touch|Cascada|2005
+Love Generation|Bob Sinclar ft. Gary Pine|2005
+Boten Anna|Basshunter|2006
+Put Your Hands Up For Detroit|Fedde Le Grand|2006
+World, Hold On (Children of the Sky)|Bob Sinclar ft. Steve Edwards|2006
+Love Is Gone|David Guetta|2007
+Ghosts 'n' Stuff|deadmau5 ft. Rob Swire|2008
+Hot|Inna|2008
+Sexy Chick|David Guetta ft. Akon|2009
+Stereo Love|Edward Maya ft. Vika Jigulina|2009
+When Love Takes Over|David Guetta ft. Kelly Rowland|2009
+Barbra Streisand|Duck Sauce|2010
+Mr. Saxobeat|Alexandra Stan|2010
+One (Your Name)|Swedish House Mafia|2010
+We No Speak Americano|Yolanda Be Cool & DCUP|2010
+Bangarang|Skrillex ft. Sirah|2011
+Feel So Close|Calvin Harris|2011
+Levels|Avicii|2011
+Party Rock Anthem|LMFAO ft. Lauren Bennett & GoonRock|2011
+Sexy and I Know It|LMFAO|2011
+Titanium|David Guetta ft. Sia|2011
+Clarity|Zedd ft. Foxes|2012
+Don't You Worry Child|Swedish House Mafia ft. John Martin|2012
+Dragonborn|Headhunterz|2012
+Feel the Love|Rudimental ft. John Newman|2012
+Spaceman|Hardwell|2012
+Year of Summer|Wildstylez ft. Niels Geusebroek|2012
+Animals|Martin Garrix|2013
+Get Lucky|Daft Punk, Pharrell Williams & Nile Rodgers|2013
+Hey Brother|Avicii|2013
+Red Lights|Tiësto|2013
+This Is What It Feels Like|Armin van Buuren ft. Trevor Guthrie|2013
+Turn Down for What|DJ Snake & Lil Jon|2013
+Wake Me Up|Avicii|2013
+Waves|Mr. Probz|2013
+Are You With Me|Lost Frequencies|2014
+Firestone|Kygo ft. Conrad Sewell|2014
+Gecko (Overdrive)|Oliver Heldens & Becky Hill|2014
+Prayer in C|Lilly Wood & The Prick|2014
+Rather Be|Clean Bandit ft. Jess Glynne|2014
+Runaway (U & I)|Galantis|2014
+Summer|Calvin Harris|2014
+The Nights|Avicii|2014
+Faded|Alan Walker|2015
+Fast Car|Jonas Blue ft. Dakota|2015
+Reality|Lost Frequencies ft. Janieck Devy|2015
+Roses|The Chainsmokers ft. ROZES|2015
+Show Me Love|Sam Feldt|2015
+Stole the Show|Kygo ft. Parson James|2015
+Waiting For Love|Avicii|2015
+Alone|Marshmello|2016
+Closer|The Chainsmokers ft. Halsey|2016
+Don't Let Me Down|The Chainsmokers ft. Daya|2016
+In the Name of Love|Martin Garrix & Bebe Rexha|2016
+Let Me Love You|DJ Snake ft. Justin Bieber|2016
+Rockabye|Clean Bandit ft. Sean Paul & Anne-Marie|2016
+This Is What You Came For|Calvin Harris & Rihanna|2016
+It Ain't Me|Kygo & Selena Gomez|2017
+Mama|Jonas Blue ft. William Singe|2017
+More Than You Know|Axwell /\ Ingrosso|2017
+Scared to Be Lonely|Martin Garrix & Dua Lipa|2017
+Zombie|Ran-D|2017
+Blah Blah Blah|Armin van Buuren|2018
+Happier|Marshmello & Bastille|2018
+High On Life|Martin Garrix ft. Bonn|2018
+Losing It|FISHER|2018
+One Kiss|Calvin Harris, Dua Lipa|2018
+The Middle|Zedd, Maren Morris & Grey|2018
+Breaking Me|Topic & A7S|2019
+Higher Love|Kygo & Whitney Houston|2019
+Piece Of Your Heart|MEDUZA & Goodboys|2019
+Roses (Imanbek Remix)|SAINt JHN & J Balvin|2019
+SOS|Avicii ft. Aloe Blacc|2019
+Head & Heart|Joel Corry ft. MNEK|2020
+Hypnotized|Purple Disco Machine & Sophie and the Giants|2020
+The Business|Tiësto|2020
+Do It To It|ACRAZE ft. Cherish|2021
+Marea (we've lost dancing)|Fred again.. & The Blessed Madonna|2021
+Where Are You Now|Lost Frequencies & Calum Scott|2021
+B.O.T.A. (Baddest Of Them All)|Eliza Rose & Interplanetary Criminal|2022
+Delilah (pull me out of this)|Fred again.. & Delilah Montagu|2022
+Drugs From Amsterdam|Mau P|2022
+I'm Good (Blue)|David Guetta & Bebe Rexha|2022
+Relax My Eyes|ANOTR & Abel Balder|2022
+(It Goes Like) Nanana|Peggy Gou|2023
+Prada|cassö, RAYE & D-Block Europe|2023
+I Adore You|HUGEL, J Balvin & Ellie Goulding|2024
+Move|Adam Port, Stryv & Malachiii|2024
+Somedays|Sonny Fodera, Jazzy & D.O.D|2024
+Beautiful People|David Guetta & Sia|2025
+Blessings|Calvin Harris & Clementine Douglas|2025
+I Run|HAVEN. & Kaitlin Aragon|2025
+Jamaican (Bam Bam)|HUGEL & SOLTO (FR)|2025
+No Broke Boys|Disco Lines & Tinashe|2025
+Show Me Love|WizTheMc & bees & honey ft. Tyla|2025
+Victory Lap|Fred again.., Skepta & PlaqueBoyMax|2025
+Flower In A Hurricane|Justice|2026
+Movin' To The Sun|HUGEL, Imael Angel & Ultra Naté|2026
+New Religion|Bebe Rexha & Faithless|2026
+Repeat It|Martin Garrix & Ed Sheeran|2026
+Talk To You|ANOTR ft. 54 Ultra|2026
+
+# Disco en funk
+Jungle Boogie|Kool & The Gang|1973
+Can't Get Enough of Your Love, Babe|Barry White|1974
+Kung Fu Fighting|Carl Douglas|1974
+Never Can Say Goodbye|Gloria Gaynor|1974
+Rock Your Baby|George McCrae|1974
+You're the First, the Last, My Everything|Barry White|1974
+Get Down Tonight|KC and the Sunshine Band|1975
+That's the Way (I Like It)|KC and the Sunshine Band|1975
+The Hustle|Van McCoy|1975
+You Sexy Thing|Hot Chocolate|1975
+Car Wash|Rose Royce|1976
+Daddy Cool|Boney M.|1976
+Disco Inferno|The Trammps|1976
+Heaven Must Be Missing an Angel|Tavares|1976
+Play That Funky Music|Wild Cherry|1976
+You Should Be Dancing|Bee Gees|1976
+Everybody Dance|Chic|1977
+How Deep Is Your Love|Bee Gees|1977
+I Feel Love|Donna Summer|1977
+Ma Baker|Boney M.|1977
+Night Fever|Bee Gees|1977
+Stayin' Alive|Bee Gees|1977
+Yes Sir, I Can Boogie|Baccara|1977
+Blame It On the Boogie|The Jacksons|1978
+Cuba|Gibson Brothers|1978
+Every 1's a Winner|Hot Chocolate|1978
+Got to Be Real|Cheryl Lynn|1978
+I Will Survive|Gloria Gaynor|1978
+Le Freak|Chic|1978
+Macho Man|Village People|1978
+Rasputin|Boney M.|1978
+Rivers of Babylon|Boney M.|1978
+September|Earth, Wind & Fire|1978
+Y.M.C.A.|Village People|1978
+You're the Greatest Lover|Luv'|1978
+Ain't No Stoppin' Us Now|McFadden & Whitehead|1979
+Bad Girls|Donna Summer|1979
+Boogie Wonderland|Earth, Wind & Fire ft. The Emotions|1979
+Born to Be Alive|Patrick Hernandez|1979
+D.I.S.C.O.|Ottawan|1979
+Funkytown|Lipps Inc.|1979
+Good Times|Chic|1979
+He's the Greatest Dancer|Sister Sledge|1979
+Hot Stuff|Donna Summer|1979
+In the Navy|Village People|1979
+Knock On Wood|Amii Stewart|1979
+Ladies' Night|Kool & The Gang|1979
+Lost in Music|Sister Sledge|1979
+Que Sera Mi Vida|Gibson Brothers|1979
+Ring My Bell|Anita Ward|1979
+Tragedy|Bee Gees|1979
+We Are Family|Sister Sledge|1979
+Can You Feel It|The Jacksons|1980
+Celebration|Kool & The Gang|1980
+Fame|Irene Cara|1980
+Give Me the Night|George Benson|1980
+You and Me|Spargo|1980
+Get Down On It|Kool & The Gang|1981
+Hands Up (Give Me Your Heart)|Ottawan|1981
+Let's Groove|Earth, Wind & Fire|1981
+Super Freak|Rick James|1981
+A Night to Remember|Shalamar|1982
+Give It Up|KC and the Sunshine Band|1982
+It's Raining Men|The Weather Girls|1982
+Just an Illusion|Imagination|1982
+Flashdance... What a Feeling|Irene Cara|1983
+Word Up!|Cameo|1986
+Cosmic Girl|Jamiroquai|1996
+Virtual Insanity|Jamiroquai|1996
+Little L|Jamiroquai|2001
+
+# Latin
+Mambo No. 5|Pérez Prado|1950
+La Bamba|Ritchie Valens|1958
+The Girl from Ipanema|Stan Getz & João Gilberto|1964
+Mas Que Nada|Sérgio Mendes & Brasil '66|1966
+Oye Como Va|Santana|1970
+Dr. Beat|Gloria Estefan & Miami Sound Machine|1984
+Conga|Gloria Estefan & Miami Sound Machine|1985
+Bamboléo|Gipsy Kings|1987
+Lambada|Kaoma|1989
+Ojalá Que Llueva Café|Juan Luis Guerra 4.40|1989
+Volare|Gipsy Kings|1989
+Burbujas de amor|Juan Luis Guerra 4.40|1990
+Mi Tierra|Gloria Estefan|1993
+Macarena|Los Del Rio|1995
+María|Ricky Martin|1995
+Chan Chan|Buena Vista Social Club|1997
+Bongo Bong|Manu Chao|1998
+La Vida Es un Carnaval|Celia Cruz|1998
+Suavemente|Elvis Crespo|1998
+The Cup of Life|Ricky Martin|1998
+Bailamos|Enrique Iglesias|1999
+Livin' la Vida Loca|Ricky Martin|1999
+Mambo No. 5 (A Little Bit Of...)|Lou Bega|1999
+Maria Maria|Santana ft. The Product G&B|1999
+Smooth|Santana ft. Rob Thomas|1999
+She Bangs|Ricky Martin|2000
+Hero|Enrique Iglesias|2001
+Me Gustas Tú|Manu Chao|2001
+Whenever, Wherever|Shakira|2001
+Obsesión|Aventura|2002
+The Ketchup Song (Aserejé)|Las Ketchup|2002
+Gasolina|Daddy Yankee|2004
+La Camisa Negra|Juanes|2004
+La Tortura|Shakira ft. Alejandro Sanz|2005
+Rompe|Daddy Yankee|2005
+Hips Don't Lie|Shakira ft. Wyclef Jean|2006
+I Know You Want Me (Calle Ocho)|Pitbull|2009
+She Wolf|Shakira|2009
+Danza Kuduro|Don Omar ft. Lucenzo|2010
+Waka Waka (This Time for Africa)|Shakira ft. Freshlyground|2010
+Ai Se Eu Te Pego|Michel Teló|2011
+Balada|Gusttavo Lima|2011
+Give Me Everything|Pitbull ft. Ne-Yo, Afrojack & Nayer|2011
+Limbo|Daddy Yankee|2012
+6 AM|J Balvin ft. Farruko|2013
+Darte un Beso|Prince Royce|2013
+Propuesta Indecente|Romeo Santos|2013
+Timber|Pitbull ft. Kesha|2013
+Vivir Mi Vida|Marc Anthony|2013
+Ay Vamos|J Balvin|2014
+Bailando|Enrique Iglesias ft. Descemer Bueno & Gente de Zona|2014
+Fireball|Pitbull ft. John Ryan|2014
+El Mismo Sol|Alvaro Soler|2015
+El Perdón|Nicky Jam & Enrique Iglesias|2015
+Ginza|J Balvin|2015
+Chantaje|Shakira ft. Maluma|2016
+Hasta el Amanecer|Nicky Jam|2016
+Sofia|Alvaro Soler|2016
+Corazón|Maluma ft. Nego do Borel|2017
+Despacito|Luis Fonsi & Daddy Yankee|2017
+Felices los 4|Maluma|2017
+Havana|Camila Cabello ft. Young Thug|2017
+Mayores|Becky G & Bad Bunny|2017
+Mi Gente|J Balvin & Willy William|2017
+Se Preparó|Ozuna|2017
+SUBEME LA RADIO|Enrique Iglesias ft. Descemer Bueno & Zion & Lennox|2017
+Échame la Culpa|Luis Fonsi & Demi Lovato|2017
+Dura|Daddy Yankee|2018
+MALAMENTE|ROSALÍA|2018
+MÍA|Bad Bunny ft. Drake|2018
+Taki Taki|DJ Snake ft. Selena Gomez, Ozuna & Cardi B|2018
+X|Nicky Jam & J Balvin|2018
+Callaíta|Bad Bunny & Tainy|2019
+Con altura|ROSALÍA & J Balvin ft. El Guincho|2019
+Con Calma|Daddy Yankee ft. Snow|2019
+Pa Olvidarte|Emma Heesters & Rolf Sanchez|2019
+RITMO|The Black Eyed Peas & J Balvin|2019
+Tusa|KAROL G & Nicki Minaj|2019
+BICHOTA|KAROL G|2020
+Caramelo|Ozuna|2020
+DÁKITI|Bad Bunny & JHAYCO|2020
+Hawái|Maluma|2020
+Más Más Más|Rolf Sanchez|2020
+Tú Me Dejaste De Querer|C. Tangana, Niño de Elche & La Húngara|2020
+Envolver|Anitta|2021
+In Da Getto|J Balvin & Skrillex|2021
+Pepas|Farruko|2021
+Todo de Ti|Rauw Alejandro|2021
+DESPECHÁ|ROSALÍA|2022
+Me Porto Bonito|Bad Bunny & Chencho Corleone|2022
+Normal|Feid|2022
+PROVENZA|KAROL G|2022
+Quevedo: Bzrp Music Sessions, Vol. 52|Bizarrap & Quevedo|2022
+Tití Me Preguntó|Bad Bunny|2022
+Columbia|Quevedo|2023
+Ella Baila Sola|Eslabon Armado & Peso Pluma|2023
+LALA|Myke Towers|2023
+LUNA|Feid & ATL Jacob|2023
+MONACO|Bad Bunny|2023
+Shakira: Bzrp Music Sessions, Vol. 53|Bizarrap & Shakira|2023
+TQG|KAROL G ft. Shakira|2023
+Gata Only|FloyyMenor & Cris MJ|2024
+Si Antes Te Hubiera Conocido|KAROL G|2024
+BAILE INoLVIDABLE|Bad Bunny|2025
+DtMF|Bad Bunny|2025
+LA PLENA|W Sound, Beéle & Ovy On the Drums|2025
+NUEVAYoL|Bad Bunny|2025
+si te pillara|Beéle|2025
+AGUA|Maluma & Shakira|2026
+BbY WOW|KAROL G, Judeline & rusowsky|2026
+CARITA FELIZ|Myke Towers|2026
+Choque|Bad Gyal & Chencho Corleone|2026
+Dai Dai|Shakira & Burna Boy|2026
+LA GRACIOSA|Quevedo & Elvis Crespo|2026
+
+# Afrobeats
+Pata Pata|Miriam Makeba|1967
+Soul Makossa|Manu Dibango|1972
+Water No Get Enemy|Fela Kuti|1975
+Zombie|Fela Kuti|1976
+Asimbonanga|Johnny Clegg & Savuka|1987
+Scatterlings of Africa|Johnny Clegg & Savuka|1987
+Yé ké yé ké|Mory Kanté|1987
+Didi|Khaled|1992
+7 Seconds|Youssou N'Dour ft. Neneh Cherry|1994
+Aïcha|Khaled|1996
+Simarik|Tarkan|1997
+1er Gaou|Magic System|1999
+African Queen|2Baba|2004
+Wavin' Flag|K'NAAN|2009
+Oliver Twist|D'banj|2012
+Azonto|Fuse ODG & Itz Tiffany|2013
+Personally|P-Square|2013
+Dangerous Love|Fuse ODG ft. Sean Paul|2014
+Magic in the Air|Magic System|2014
+Ojuelegba|Wizkid|2014
+Leg Over|Mr Eazi|2016
+Come Closer|Wizkid ft. Drake|2017
+Eloko Oyo|Fally Ipupa|2017
+Fall|Davido|2017
+If|Davido|2017
+On the Low|Burna Boy|2018
+Ye|Burna Boy|2018
+Dumebi|Rema|2019
+Jerusalema|Master KG ft. Nomcebo Zikode|2019
+Love Nwantiti (ah ah ah)|CKay|2019
+Yo Pe|Innoss'B|2019
+Essence|Wizkid ft. Tems|2020
+Free Mind|Tems|2020
+Peru|Fireboy DML|2021
+Ameno Amapiano Remix|Goya Menor & Nektunez|2022
+Buga (Lo Lo Lo)|Kizz Daniel & Tekno|2022
+Calm Down|Rema|2022
+KU LO SA|Oxlade|2022
+Last Last|Burna Boy|2022
+People|Libianca|2022
+Rush|Ayra Starr|2022
+soso|Omah Lay|2022
+Soweto|Victony & Tempoe|2022
+Tanzania|Uncle Waffles & Tony Duardo ft. Sino Msolo and Boibizza|2022
+Terminator|Asake|2022
+City Boys|Burna Boy|2023
+Lonely At The Top|Asake|2023
+Mnike|Tyler ICU & Tumelo.za|2023
+Unavailable|Davido ft. Musa Keys|2023
+Water|Tyla|2023
+Commas|Ayra Starr|2024
+Love Me JeJe|Tems|2024
+PUSH 2 START|Tyla|2024
+Shake It To The Max (FLY)|MOLIY & Silent Addy|2024
+Baby (Is it a Crime)|Rema|2025
+CHANEL|Tyla|2025
+Kai!|Olamide & Wizkid|2025
+Laho|Shallipopi|2025
+With You|Davido ft. Omah Lay|2025
+Jogodo|Wizkid & Asake|2026
+Oh No|Rema|2026
+SHE DID IT AGAIN|Tyla ft. Zara Larsson|2026
+SLICK|Victony|2026
+
+# Reggae en dancehall
+Israelites|Desmond Dekker|1968
+You Can Get It If You Really Want|Jimmy Cliff|1970
+The Harder They Come|Jimmy Cliff|1972
+Get Up, Stand Up|Bob Marley & The Wailers|1973
+I Shot the Sheriff|Bob Marley & The Wailers|1973
+No Woman, No Cry|Bob Marley & The Wailers|1974
+Jamming|Bob Marley & The Wailers|1977
+One Love / People Get Ready|Bob Marley & The Wailers|1977
+Three Little Birds|Bob Marley & The Wailers|1977
+Is This Love|Bob Marley & The Wailers|1978
+Now That We Found Love|Third World|1978
+Could You Be Loved|Bob Marley & The Wailers|1980
+Redemption Song|Bob Marley & The Wailers|1980
+Electric Avenue|Eddy Grant|1982
+Pass the Dutchie|Musical Youth|1982
+Buffalo Soldier|Bob Marley & The Wailers|1983
+Red Red Wine|UB40|1983
+Reggae Night|Jimmy Cliff|1983
+Bad Boys|Inner Circle|1987
+Gimme Hope Jo'anna|Eddy Grant|1988
+Kingston Town|UB40|1989
+Close to You|Maxi Priest|1990
+Informer|Snow|1992
+Sweat (A La La La La Long)|Inner Circle|1992
+(I Can't Help) Falling in Love With You|UB40|1993
+Oh Carolina|Shaggy|1993
+Baby, I Love Your Way|Big Mountain|1994
+Here Comes the Hotstepper|Ini Kamoze|1994
+You Don't Love Me (No, No, No)|Dawn Penn|1994
+Boombastic|Shaggy|1995
+Shy Guy|Diana King|1995
+Who Am I (Sim Simma)|Beenie Man|1997
+Angel|Shaggy ft. Rayvon|2000
+It Wasn't Me|Shaggy ft. Ricardo Ducent|2000
+Gimme the Light|Sean Paul|2002
+Pon de River, Pon de Bank|Elephant Man|2003
+Turn Me On|Kevin Lyttle|2003
+Temperature|Sean Paul|2005
+We Be Burnin'|Sean Paul|2005
+Welcome to Jamrock|Damian "Jr. Gong" Marley|2005
+She Doesn't Mind|Sean Paul|2011
+Rude|MAGIC!|2013
+Watch Out for This (Bumaye)|Major Lazer ft. Busy Signal, The Flexican & FS Green|2013
+Cheerleader (Felix Jaehn Remix)|OMI ft. Nicky Jam|2014
+Lean On|Major Lazer ft. MØ & DJ Snake|2015
+Light It Up|Major Lazer ft. Nyla|2015
+Cold Water|Major Lazer ft. Justin Bieber & MØ|2016
+Fever|Vybz Kartel|2016
+No Lie|Sean Paul ft. Dua Lipa|2016
+Toast|Koffee|2018
+Go Down Deh|Spice ft. Sean Paul & Shaggy|2021
+
+# K-pop
+Gee|Girls' Generation|2009
+FANTASTIC BABY|BIGBANG|2012
+Gangnam Style|PSY|2012
+TT|TWICE|2016
+DDU-DU DDU-DU|BLACKPINK|2018
+FAKE LOVE|BTS|2018
+SOLO|JENNIE|2018
+What is Love?|TWICE|2018
+Boy With Luv|BTS ft. Halsey|2019
+Kill This Love|BLACKPINK|2019
+Dynamite|BTS|2020
+God's Menu|Stray Kids|2020
+How You Like That|BLACKPINK|2020
+WANNABE|ITZY|2020
+Butter|BTS|2021
+MONEY|LISA|2021
+ANTIFRAGILE|LE SSERAFIM|2022
+Ditto|NewJeans|2022
+Hype Boy|NewJeans|2022
+Pink Venom|BLACKPINK|2022
+That That|PSY|2022
+Cupid|FIFTY FIFTY|2023
+Seven|Jung Kook & Latto|2023
+Standing Next to You|Jung Kook|2023
+Super Shy|NewJeans|2023
+APT.|ROSÉ & Bruno Mars|2024
+Magnetic|ILLIT|2024
+ROCKSTAR|LISA|2024
+Supernova|aespa|2024
+Touch|KATSEYE|2024
+toxic till the end|ROSÉ|2024
+Whiplash|aespa|2024
+Who|Jimin|2024
+Gabriela|KATSEYE|2025
+Gnarly|KATSEYE|2025
 Golden|HUNTR/X|2025
+How It's Done|HUNTR/X|2025
+JUMP|BLACKPINK|2025
+like JENNIE|JENNIE|2025
+Soda Pop|Saja Boys|2025
+Your Idol|Saja Boys|2025
+Animal|KATSEYE|2026
+Hooligan|BTS|2026
+LEMONADE|aespa|2026
+PINKY UP|KATSEYE|2026
+SaWaDiKa|LISA|2026
+SWIM|BTS|2026
+
+# Country
+I Walk the Line|Johnny Cash|1956
+Ring of Fire|Johnny Cash|1963
+Take Me Home, Country Roads|John Denver|1971
+Jolene|Dolly Parton|1973
+Annie's Song|John Denver|1974
+The Gambler|Kenny Rogers|1978
+9 to 5|Dolly Parton|1980
+On the Road Again|Willie Nelson|1980
+Islands In the Stream|Dolly Parton & Kenny Rogers|1983
+Achy Breaky Heart|Billy Ray Cyrus|1992
+Hurt|Johnny Cash|2002
+Need You Now|Lady A|2009
+Calm After the Storm|The Common Linnets, Ilse DeLange & Waylon|2014
+Tennessee Whiskey|Chris Stapleton|2015
+Something in the Orange|Zach Bryan|2022
+Stick Season|Noah Kahan|2022
+Austin (Boots Stop Workin')|Dasha|2023
+Fast Car|Luke Combs|2023
+I Remember Everything|Zach Bryan ft. Kacey Musgraves|2023
+Last Night|Morgan Wallen|2023
+A Bar Song (Tipsy)|Shaboozey|2024
+Good News|Shaboozey|2024
+I Had Some Help|Post Malone ft. Morgan Wallen|2024
+TEXAS HOLD 'EM|Beyoncé|2024
+Choosin' Texas|Ella Langley|2025
+Kingdom of Fear|Cameron Whitcomb|2026
+
+# Film en musical
+Summer Nights|John Travolta & Olivia Newton-John|1978
+You're the One That I Want|John Travolta & Olivia Newton-John|1978
+Chariots of Fire|Vangelis|1981
+Footloose|Kenny Loggins|1984
+Ghostbusters|Ray Parker Jr.|1984
+Summer of '69|Bryan Adams|1984
+Burning Heart|Survivor|1985
+The Power of Love|Huey Lewis & The News|1985
+Danger Zone|Kenny Loggins|1986
+Take My Breath Away|Berlin|1986
+(I've Had) The Time of My Life|Bill Medley & Jennifer Warnes|1987
+La Bamba|Los Lobos|1987
+Under the Sea|Samuel E. Wright|1989
+(Everything I Do) I Do It for You|Bryan Adams|1991
+Beauty and the Beast|Peabo Bryson & Céline Dion|1991
+Can You Feel the Love Tonight|Elton John|1994
+Circle of Life|Elton John|1994
+Hakuna Matata|Nathan Lane|1994
+Kiss from a Rose|Seal|1994
+You've Got a Friend in Me|Randy Newman|1995
+Time|Hans Zimmer|2010
+Let It Go|Idina Menzel|2013
+My Shot|Lin-Manuel Miranda|2015
+City of Stars|Ryan Gosling|2016
+How Far I'll Go|Auli'i Cravalho|2016
+The Greatest Show|Hugh Jackman|2017
+This Is Me|Keala Settle & The Greatest Showman Ensemble|2017
+We Don't Talk About Bruno|Carolina Gaitán - La Gaita|2021
+I'm Just Ken|Ryan Gosling|2023
+Defying Gravity|Cynthia Erivo ft. Ariana Grande|2024
+
+# Kerst
+White Christmas|Bing Crosby|1942
+The Christmas Song|Nat King Cole|1946
+Jingle Bell Rock|Bobby Helms|1957
+Rockin' Around the Christmas Tree|Brenda Lee|1958
+Let It Snow! Let It Snow! Let It Snow!|Dean Martin|1959
+It's the Most Wonderful Time of the Year|Andy Williams|1963
+Feliz Navidad|José Feliciano|1970
+Happy Xmas (War Is Over)|John Lennon|1971
+I Wish It Could Be Christmas Everyday|Wizzard|1973
+Merry Xmas Everybody|Slade|1973
+Step Into Christmas|Elton John|1973
+Eenzame Kerst|André Hazes|1976
+Mary's Boy Child / Oh My Lord|Boney M.|1978
+Wonderful Christmastime|Paul McCartney|1979
+Do They Know It's Christmas?|Band Aid|1984
+Last Christmas|Wham!|1984
+Thank God It's Christmas|Queen|1984
+Merry Christmas Everyone|Shakin' Stevens|1985
+Driving Home for Christmas|Chris Rea|1986
+Christmas in Hollis|Run-DMC|1987
+Fairytale of New York|The Pogues ft. Kirsty MacColl|1987
+All I Want for Christmas Is You|Mariah Carey|1994
+Wonderful Dream (Holidays Are Coming)|Melanie Thornton|2001
+Christmas Lights|Coldplay|2010
+It's Beginning to Look a Lot Like Christmas|Michael Bublé|2011
+Mistletoe|Justin Bieber|2011
+One More Sleep|Leona Lewis|2013
+Underneath the Tree|Kelly Clarkson|2013
+Santa Tell Me|Ariana Grande|2014
+Snowman|Sia|2017
+Merry Christmas|Ed Sheeran & Elton John|2021

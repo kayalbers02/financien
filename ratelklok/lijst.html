@@ -3,103 +3,210 @@
 <head>
 <meta charset="utf-8">
 <title>Ratelklok kaartenlijst</title>
-<meta name="claude:search" content="Overzicht van het partyspel Ratelklok: hoe een beurt werkt, de drie rondes, en alle woordkaarten, personen en liedjes met hun jaartal. Je kunt zoeken, filteren op niveau en periode, en liedjes beluisteren. Tomaatrode kop met een lichte lijst eronder; een spelhandleiding en kaartenregister in één.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="claude:search" content="Overzicht van het partyspel Ratelklok: ruim 2.600 liedjes in zestien genres, 554 woorden en 308 bekende personen, allemaal met hun jaartal. Zoek op titel, artiest of jaar, filter op genre, categorie, niveau en periode, en luister naar fragmenten. Bovenaan staat hoe een beurt werkt en welke mix van nieuw en oud je krijgt. Ziet eruit als een lijst op de iPhone, met een rode kop.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#8a1c0a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
 <link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@500;700;800&display=swap">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="stijl.css">
 <style>
-:root{color-scheme:light;--ink:#2c0d22;--kop:'Bowlby One','Arial Black',Impact,sans-serif}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:#fffaf6;color:var(--ink);font:500 17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(28px,5vw,56px) max(5vw,16px)}.band>*{max-width:1080px;margin-inline:auto}
-h1,h2{font-family:var(--kop);font-weight:400;line-height:1.05;margin:0 0 14px;text-wrap:balance}
-h1{font-size:clamp(32px,8vw,52px)}h2{font-size:clamp(26px,5vw,36px)}h3{font-size:19px;font-weight:800;margin:0 0 4px}p{margin:0 0 12px;max-width:66ch}
-.rood{background:#ff6242}.munt{background:#8fe3cb}
-.stap{list-style:none;counter-reset:s;padding:0;margin-block:22px 0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr))}
-.stap li{counter-increment:s;background:#fffaf6;border-radius:20px;padding:18px;box-shadow:0 6px 0 #2c0d2230}
-.stap li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font:400 18px/1 var(--kop);margin-bottom:10px}
-.stap p{margin:0;font-size:16px}
-.rondes{display:grid;gap:20px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-bottom:26px}
-.mix{display:flex;gap:4px;margin:10px 0 0;padding:0;list-style:none}.mix li{padding:12px;border-radius:12px;font-weight:800;line-height:1.25;background:var(--ink);color:#fff}.mix li:nth-child(2){background:#ff6242;color:var(--ink)}.mix li:nth-child(3){background:#ffd64a;color:var(--ink)}
-.mix small{display:block;font-weight:500;font-size:14px}
-.filter{display:grid;gap:12px;margin-bottom:18px}
-.keuze{display:flex;flex-wrap:wrap;gap:8px}
-button,input{font:inherit;color:inherit}
-button{min-height:44px;border:2px solid var(--ink);border-radius:14px;background:none;padding:6px 15px;font-weight:700;cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:#fff}
-#zoek{width:100%;min-height:50px;border:2px solid var(--ink);border-radius:14px;padding:8px 16px;background:#fff}
-:focus-visible{outline:3px solid #ff6242;outline-offset:3px}
-#lijst{list-style:none;padding:0;margin-block:0}
-#lijst li{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:11px 0;border-top:1px solid #2c0d2230}
-#lijst b{font:400 20px/1.1 var(--kop)}#lijst b small{display:block;font:700 14px/1.3 Figtree,sans-serif}
-#lijst strong{font-weight:800;display:block;line-height:1.25}#lijst span span{font-size:15px;display:block}
-#lijst em{font-style:normal;font-size:14px;font-weight:700;text-align:right}
-#lijst a{color:inherit;font-weight:800;display:inline-flex;align-items:center;min-height:44px}
-@media(max-width:560px){#lijst li{grid-template-columns:82px minmax(0,1fr)}#lijst em{grid-column:2;text-align:left}#lijst b{font-size:18px}#lijst em br{display:none}#lijst em i+i::before{content:', '}.mix li{padding:10px 8px;font-size:15px}.mix li:nth-child(3){flex:1.4!important}}
-#lijst i{font-style:normal}
-#tel{font-weight:800}
+body{-webkit-user-select:auto;user-select:auto}
+/* Houdt de klok en batterij van de iPhone leesbaar als de witte lijst eronderdoor schuift */
+body::before{content:"";position:fixed;inset:0 0 auto;height:var(--boven);background:var(--a);z-index:4}
+main{max-width:760px;padding-inline:0}
+.kop{padding:0 max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px))}
+.kop h1{margin:14px 0 6px}.kop>p{margin-bottom:18px;max-width:46ch;text-wrap:pretty}
+summary{list-style:none;cursor:pointer;min-height:52px;border-radius:26px}summary::-webkit-details-marker{display:none}
+summary .ic{transition:rotate .3s var(--veer)}[open]>summary .ic{rotate:90deg}
+details .in{padding:0 16px 14px}details .in p{max-width:60ch}details .in .rij+p{margin-top:10px}
+.stappen{list-style:none;margin:0;padding:0}.stappen li{padding:9px 0}
+.in .rij{padding:8px 0;min-height:0;align-items:flex-start}.in .rij b{font-weight:600}
+.blad{flex:1;border-radius:38px 38px 0 0;background:var(--vel);color:var(--vt);overflow:clip;padding:0 max(16px,env(safe-area-inset-right,0px)) max(30px,calc(var(--onder) + 16px)) max(16px,env(safe-area-inset-left,0px))}
+.vast{position:sticky;top:var(--boven);z-index:2;margin:0 -16px;padding:16px 16px 12px;background:var(--vel);display:grid;gap:10px}
+.vast::after{content:"";position:absolute;inset:100% 0 auto;height:12px;background:linear-gradient(var(--vel),transparent);pointer-events:none}
+.zoekbalk{display:flex;align-items:center;gap:9px;min-height:46px;border-radius:99px;padding:0 6px 0 15px;background:var(--veld);color:var(--vz)}
+.zoekbalk:focus-within{box-shadow:0 0 0 3px var(--tint)}
+.zoekbalk input{flex:1;min-height:46px;border:0;background:none;padding:0;color:var(--vt);font-size:max(16px,var(--f));-webkit-appearance:none;appearance:none;outline:0}
+.zoekbalk input::placeholder{color:var(--vz);opacity:1}.zoekbalk input::-webkit-search-cancel-button{display:none}
+.zoekbalk button{width:44px;height:44px;display:grid;place-items:center}.zoekbalk button[hidden]{display:none}.zoekbalk button .ic{width:16px;height:16px;stroke-width:3}
+.blad .seg{background:var(--veld);--knop:#fff}.blad .seg::before{background:var(--knop)}.blad .seg label:has(:checked){color:var(--vt)}.blad .seg label:has(:focus-visible){outline-color:var(--tint)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .blad .seg{--knop:#5b5b60}}:root[data-theme=dark] .blad .seg{--knop:#5b5b60}
+.filters{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 14px}
+.filters select{field-sizing:content;-webkit-appearance:none;appearance:none;max-width:100%;min-height:44px;border:0;border-radius:99px;padding:6px 36px 6px 16px;font:600 max(16px,calc(var(--f)*.94))/1.3 var(--letter);color:var(--vt);text-overflow:ellipsis;cursor:pointer;background:var(--cel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a8a90' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 9 5-5 5 5M7 15l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 13px center/16px}
+.filters select.gekozen{color:var(--tint)}
+.aantal{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 16px 4px;font-weight:700}.aantal .dempt{margin:0 -8px}
+.kaarten .rij{padding-block:11px;align-items:center;content-visibility:auto;contain-intrinsic-size:auto 80px}
+.kaarten{--in:86px}
+.kaarten b{flex:none;width:57px;font:800 calc(var(--f)*1.12)/1.1 var(--rond);font-variant-numeric:tabular-nums;letter-spacing:-.01em}.kaarten b.lang{font-size:calc(var(--f)*.84)}
+.kaarten strong{display:block;font-weight:600;line-height:1.25;overflow-wrap:anywhere}.kaarten .rij small{margin-top:2px}
+.speel{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--veld);color:var(--tint);transition:transform .35s var(--veer)}.speel:active{transform:scale(.92)}
+.speel .ic{width:19px;height:19px}.speel .ic:nth-child(2),.speel[aria-pressed=true] .ic:nth-child(1){display:none}.speel[aria-pressed=true] .ic:nth-child(2){display:block}
+.speel[aria-pressed=true]{background:var(--tint);color:var(--cel)}
+.leeg{padding:22px 16px;text-align:center}.leeg p{margin:4px auto 0;color:var(--vz);max-width:34ch}
 </style>
 </head>
 <body>
-<header class="band rood">
-<h1>Zo werkt Ratelklok</h1>
-<p>Twee tot zes teams spelen op één telefoon. Heeft een team genoeg kaarten goed op de tijdlijn, dan wint na die ronde het team met de meeste kaarten.</p>
-<ol class="stap">
-<li><h3>Draai de klok</h3><p>De wijzer kiest je ronde: Ratelen, Wie ben ik? of Luisteren.</p></li>
-<li><h3>Raad zo veel mogelijk</h3><p>Je krijgt 30, 45 of 60 seconden en maximaal vijf kaarten.</p></li>
-<li><h3>Kies drie kaarten</h3><p>Meer geraden? Neem de drie waarvan je het jaar het best weet.</p></li>
-<li><h3>Leg ze op jaar</h3><p>Goed gelegd is een punt. Fout? Dan mag het volgende team de kaart kapen.</p></li>
-</ol>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-terug" viewBox="0 0 24 24"><path d="M15.5 4.5 8 12l7.5 7.5"/></symbol>
+<symbol id="i-verder" viewBox="0 0 24 24"><path d="m8.5 4.5 7.5 7.5-7.5 7.5"/></symbol>
+<symbol id="i-kruis" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-zoek" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.7"/><path d="m15.6 15.6 5 5"/></symbol>
+<symbol id="i-speel" viewBox="0 0 24 24"><path d="M7.5 5v14c0 1 1.1 1.6 2 1.1l11.2-7c.8-.5.8-1.7 0-2.2l-11.2-7c-.9-.5-2 .1-2 1.1z"/></symbol>
+<symbol id="i-stop" viewBox="0 0 24 24"><rect x="5.5" y="5.5" width="13" height="13" rx="2.5"/></symbol>
+<symbol id="i-noot" viewBox="0 0 24 24"><path d="M19.3 3.2 9.6 5.3c-.6.1-1 .7-1 1.3v8.2a3.3 3.3 0 1 0 2 3V10.3l7.1-1.5v4a3.3 3.3 0 1 0 2 3V3.5c0-.2-.2-.3-.4-.3z"/></symbol>
+<symbol id="i-praat" viewBox="0 0 24 24"><path d="M12 3.3c5.2 0 9.3 3.4 9.3 7.7s-4.1 7.7-9.3 7.7c-1 0-2-.1-2.9-.4-1.2 1.1-2.9 2-5 2.3-.5.1-.8-.5-.4-.9.9-.9 1.5-2 1.6-3.1C3.7 15.2 2.7 13.2 2.7 11c0-4.3 4.1-7.7 9.3-7.7z"/></symbol>
+<symbol id="i-mens" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4.6"/><path d="M12 13.8c-4.6 0-8.3 2.5-8.3 5.6 0 .9.7 1.6 1.6 1.6h13.4c.9 0 1.6-.7 1.6-1.6 0-3.1-3.7-5.6-8.3-5.6z"/></symbol>
+</svg>
+<div class="lucht" aria-hidden="true"></div>
+<main>
+<header class="kop">
+<a class="rondje" id="terug" href="./" aria-label="Terug naar het spel"><svg class="ic st" aria-hidden="true"><use href="#i-terug"/></svg></a>
+<h1>Alle kaarten</h1>
+<p>Hier staan ook alle antwoorden. Laat deze lijst dus niet zien aan mensen die nog gaan spelen.</p>
+<div class="lijst">
+<details><summary class="rij"><span>Zo gaat een beurt</span><svg class="ic st" aria-hidden="true"><use href="#i-verder"/></svg></summary>
+<div class="in"><ol class="stappen">
+<li><span><b>Draai de klok.</b> De wijzer kiest welke ronde jullie spelen.</span></li>
+<li><span><b>Speel de ronde.</b> Je raadt zo veel mogelijk kaarten in 30, 45 of 60 seconden, met een maximum van vijf. Bij Luisteren speelt er geen klok mee.</span></li>
+<li><span><b>Kies drie kaarten.</b> Meer dan drie geraden? Houd de drie waarvan jullie het jaar het best weten.</span></li>
+<li><span><b>Leg ze op de tijdlijn.</b> Goed gelegd telt als punt. Ligt een kaart fout, dan mag het volgende team hem pakken.</span></li>
+</ol></div></details>
+<details><summary class="rij"><span>De drie rondes</span><svg class="ic st" aria-hidden="true"><use href="#i-verder"/></svg></summary>
+<div class="in">
+<div class="rij"><i class="tegel" style="--t:#bf4408"><svg class="ic" aria-hidden="true"><use href="#i-praat"/></svg></i><span><b>Ratelen</b><small>Eén speler legt woorden uit en het team raadt. Passen mag drie keer. Het woord zelf, een vertaling of het jaartal zeggen mag niet.</small></span></div>
+<div class="rij"><i class="tegel" style="--t:#0a5fc4"><svg class="ic" aria-hidden="true"><use href="#i-mens"/></svg></i><span><b>Wie ben ik?</b><small>De telefoon gaat dwars op het voorhoofd en het team geeft hints. Daarna leg je het geboortejaar of het sterfjaar.</small></span></div>
+<div class="rij"><i class="tegel" style="--t:#c01c52"><svg class="ic" aria-hidden="true"><use href="#i-noot"/></svg></i><span><b>Luisteren</b><small>Je scant de QR-code en hoort een stukje van 30 seconden. Weet je ook titel en artiest, dan verdien je een ster.</small></span></div>
+</div></details>
+<details><summary class="rij"><span>Welke mix je krijgt</span><svg class="ic st" aria-hidden="true"><use href="#i-verder"/></svg></summary>
+<div class="in">
+<p>Van elke vijf kaarten zijn er:</p>
+<div class="rij"><span><b>Twee van nu</b><small>Vanaf 2010</small></span></div>
+<div class="rij"><span><b>Twee van toen</b><small>1980 tot en met 2009</small></span></div>
+<div class="rij"><span><b>Eén klassieker</b><small>Van voor 1980</small></span></div>
+<p>Bij personen telt het geboortejaar: vanaf 1980, van 1945 tot en met 1979, of eerder. Is een groep op, dan vult het spel aan met de andere.</p>
+</div></details>
+</div>
 </header>
-<section class="band munt">
-<h2>De drie rondes</h2>
-<div class="rondes">
-<div><h3>Ratelen</h3><p>Eén speler legt woorden uit en het team raadt. Je mag drie keer passen. Het woord zelf, een vertaling of het jaartal zeggen mag niet.</p></div>
-<div><h3>Wie ben ik?</h3><p>De telefoon gaat dwars op het voorhoofd en het team geeft hints. Scherm naar de vloer is geraden, naar het plafond is passen. Daarna leg je het geboortejaar of het sterfjaar.</p></div>
-<div><h3>Luisteren</h3><p>Je scant twee QR-codes met een andere telefoon en hoort steeds 30 seconden muziek. Weet je ook titel en artiest, dan verdien je een ster. Daarmee ruil je later een liedje.</p></div>
+<section class="blad" id="blad" aria-label="Kaarten">
+<div class="vast">
+<div class="zoekbalk"><svg class="ic st" aria-hidden="true"><use href="#i-zoek"/></svg><input type="search" id="zoek" aria-label="Zoeken" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button id="wis" aria-label="Wis de zoekopdracht" hidden><svg class="ic st" aria-hidden="true"><use href="#i-kruis"/></svg></button></div>
+<div class="seg" role="radiogroup" aria-label="Soort kaart">
+<label><input type="radio" name="soort" value="muziek" checked>Muziek</label><label><input type="radio" name="soort" value="woord">Woorden</label><label><input type="radio" name="soort" value="wie">Personen</label>
 </div>
-<h3>Van elke vijf kaarten</h3>
-<ul class="mix"><li style="flex:2">2 van nu<small>vanaf 2010</small></li><li style="flex:2">2 van toen<small>1980 tot en met 2009</small></li><li style="flex:1">1 klassieker<small>ouder</small></li></ul>
-<p style="margin-top:12px">Bij personen telt het geboortejaar: vanaf 1980, van 1945 tot en met 1979, of eerder. Is een groep op, dan vult het spel aan met de andere.</p>
+</div>
+<div class="filters"><select id="vak"></select><select id="niveau" aria-label="Niveau"></select><select id="tijd"></select></div>
+<div class="aantal"><span id="aantal" role="status"></span><button class="dempt" id="opnieuw" hidden>Wis filters</button></div>
+<ul class="lijst kaarten" id="kaarten"></ul>
+<button class="breed stil" id="meer" hidden>Toon meer</button>
 </section>
-<main class="band">
-<h2>Alle kaarten</h2>
-<p>Let op: hier staan alle antwoorden. Laat deze lijst niet zien aan mensen die nog gaan spelen.</p>
-<div class="filter">
-<div class="keuze" id="soort" role="group" aria-label="Soort kaart"></div>
-<div class="keuze" id="niveau" role="group" aria-label="Niveau"></div>
-<div class="keuze" id="periode" role="group" aria-label="Periode"></div>
-<input type="search" id="zoek" placeholder="Zoek op naam, jaar of categorie" aria-label="Zoeken" autocomplete="off">
-</div>
-<p id="tel" aria-live="polite"></p>
-<ul id="lijst"></ul>
 </main>
 <script src="kaarten.js"></script>
 <script src="personen.js"></script>
 <script src="muziek.js"></script>
+<script src="gegevens.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),h=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-const jaar=y=>y<0?-y+' v.Chr.':y, per=(y,a,b)=>y>=a?'nu':y>=b?'toen':'klassiek';
-const K=[];
-for(const [m,O] of [['makkelijk',KAARTEN],['moeilijk',MOEILIJK]])for(const [c,t] of Object.entries(O))for(const r of t.trim().split('\n')){const [n,d,v,y]=r.split('|');K.push({s:'woord',m,n,x:`In welk jaar ${v}?`,y:+y,z:c,p:per(+y,2010,1980)})}
-for(const [m,t] of Object.entries(PERSONEN))for(const r of t.trim().split('\n')){const [n,w,g,o]=r.split('|');K.push({s:'wie',m,n,x:w,y:+g,o:o?+o:0,z:'',p:per(+g,1980,1945)})}
-for(const [n,a,y,u] of MUZIEK)K.push({s:'muziek',n,x:a,y,u,z:'',p:per(y,2010,1980)});
-K.sort((a,b)=>b.y-a.y||a.n.localeCompare(b.n,'nl'));
-const aantal=s=>K.filter(k=>k.s===s).length;
-const F={soort:[['woord',`Woorden (${aantal('woord')})`],['wie',`Personen (${aantal('wie')})`],['muziek',`Liedjes (${aantal('muziek')})`]],niveau:[['','Elk niveau'],['makkelijk','Makkelijk'],['moeilijk','Moeilijk']],periode:[['','Alle periodes'],['nu','Van nu'],['toen','Van toen'],['klassiek','Klassiekers']]};
-const S={soort:'woord',niveau:'',periode:''};
-const teken=()=>{
- for(const f in F)$(f).innerHTML=F[f].map(([w,l])=>`<button data-f="${f}" data-w="${w}" aria-pressed="${S[f]===w}">${l}</button>`).join('');
- $('niveau').hidden=S.soort==='muziek';$('niveau').style.display=S.soort==='muziek'?'none':'';
- const q=$('zoek').value.trim().toLowerCase();
- const l=K.filter(k=>k.s===S.soort&&(!S.niveau||k.s==='muziek'||k.m===S.niveau)&&(!S.periode||k.p===S.periode)&&(!q||`${k.n} ${k.x} ${jaar(k.y)} ${k.o?jaar(k.o):''} ${k.z}`.toLowerCase().includes(q)));
- const uit=S.soort==='muziek'?l.filter(k=>k.u).length:0;
- $('tel').textContent=l.length?`${l.length} ${l.length===1?'kaart':'kaarten'}`+(S.soort==='muziek'?`, waarvan ${uit} met geluid. Alleen die komen in het spel.`:''):'Niets gevonden. Probeer een ander woord of een ander filter.';
- $('lijst').innerHTML=l.map(k=>`<li><b>${jaar(k.y)}${k.o?`<small>overleden ${jaar(k.o)}</small>`:''}</b><span><strong>${h(k.n)}</strong><span>${h(k.x)}</span></span><em>${k.s==='muziek'?(k.u?`<a href="${h(k.u)}" target="_blank" rel="noopener">Luister</a>`:'Nog geen geluid'):[k.z,k.m].filter(Boolean).map(x=>`<i>${h(x)}</i>`).join('<br>')}</em></li>`).join('')};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;const {f,w}=b.dataset;S[f]=w;teken();document.querySelector(`[data-f="${f}"][data-w="${w}"]`).focus({preventScroll:true})});
-$('zoek').addEventListener('input',teken);
-teken();
+const $ = i => document.getElementById(i), h = veilig, ic = icoon, STAP = 100;
+const plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const jaar = k => k.y ?? k.g;
+const zin = s => s && s + (/[.!?]$/.test(s) ? ' ' : '. ');
+const SOORT = {
+  muziek: {l: LIEDJES, n: ['liedje', 'liedjes'], zoek: 'Zoek titel, artiest of jaar', vak: ['Genre', 'Alle genres', k => k.s, GENRES],
+    regel: k => k.d, klein: k => k.s + (k.e ? ', grove taal' : '')},
+  woord: {l: WOORDEN, n: ['woord', 'woorden'], zoek: 'Zoek woord of jaar', vak: ['Categorie', 'Alle categorieën', k => k.c, [...new Set(WOORDEN.map(k => k.c))]],
+    regel: k => `${zin(k.d)}In welk jaar ${k.v}?`, klein: k => `${k.c}, ${k.m}`},
+  wie: {l: MENSEN, n: ['persoon', 'personen'], zoek: 'Zoek naam of jaar',
+    regel: k => k.w, klein: k => `Geboren in ${jaartal(k.g)}${k.o === null ? '' : `, overleden in ${jaartal(k.o)}`}, ${k.m}`},
+};
+const orde = new Intl.Collator('nl');
+// In claude.ai mag de pagina zelf geen geluid ophalen. Daar opent het fragment in een nieuw tabblad.
+const elders = !!window.claude;
+let nu, lijst = [], klaar = 0;
+const gekozen = {vak: '', niveau: '', tijd: ''};
+
+function soort(s) {
+  nu = SOORT[s];
+  if (!nu.tekst) {
+    nu.l = [...nu.l].sort((a, b) => jaar(b) - jaar(a) || orde.compare(a.t, b.t));
+    nu.tekst = nu.l.map(k => plat([k.t, nu.regel(k), nu.klein(k), jaartal(jaar(k)), tijdvak(jaar(k))].join(' ')));
+  }
+  $('vak').hidden = !nu.vak; $('niveau').hidden = s === 'muziek';
+  if (nu.vak) $('vak').setAttribute('aria-label', nu.vak[0]);
+  $('tijd').setAttribute('aria-label', s === 'wie' ? 'Geboortejaar' : 'Jaren');
+  $('zoek').placeholder = nu.zoek;
+  gekozen.vak = gekozen.niveau = gekozen.tijd = '';
+  filter();
+}
+const WAARDE = {vak: k => nu.vak[2](k), niveau: k => k.m, tijd: k => tijdvak(jaar(k))};
+function filter() {
+  stop();
+  const woorden = plat($('zoek').value).split(/\s+/).filter(Boolean);
+  const past = (k, behalve) => Object.keys(gekozen).every(f => f === behalve || !gekozen[f] || WAARDE[f](k) === gekozen[f]);
+  const gezocht = nu.l.filter((k, i) => woorden.every(w => nu.tekst[i].includes(w)));
+  lijst = gezocht.filter(k => past(k));
+  // Achter elke keuze staat hoeveel kaarten je dan overhoudt
+  for (const f of Object.keys(gekozen)) {
+    const e = $(f);
+    if (e.hidden) continue;
+    const tel = {};
+    for (const k of gezocht) if (past(k, f)) { const w = WAARDE[f](k); tel[w] = (tel[w] || 0) + 1; }
+    const [alles, namen] = f === 'vak' ? [nu.vak[1], nu.vak[3]] : f === 'niveau' ? ['Elk niveau', ['makkelijk', 'moeilijk']]
+      : [nu.l === SOORT.wie.l ? 'Elk geboortejaar' : 'Alle jaren', TIJDEN.map(t => t[0])];
+    e.innerHTML = `<option value="">${alles}</option>` + namen.filter(n => tel[n] || n === gekozen[f]).map(n =>
+      `<option value="${h(n)}">${h(n[0].toUpperCase() + n.slice(1))} (${telt(tel[n] || 0)})</option>`).join('');
+    e.value = gekozen[f];
+    e.classList.toggle('gekozen', !!gekozen[f]);
+  }
+  $('wis').hidden = !$('zoek').value;
+  $('opnieuw').hidden = !(woorden.length || Object.values(gekozen).some(Boolean));
+  $('aantal').textContent = `${telt(lijst.length)} ${nu.n[lijst.length === 1 ? 0 : 1]}`;
+  $('kaarten').innerHTML = lijst.length ? '' : '<li class="leeg"><strong>Niets gevonden</strong><p>Controleer de spelling of wis de filters.</p></li>';
+  klaar = 0; meer();
+  if ($('blad').getBoundingClientRect().top < 0) $('blad').scrollIntoView();
+}
+const knop = k => !k.f ? '' : elders
+  ? `<a class="speel" href="${adres(k.f)}" target="_blank" rel="noopener" aria-label="Luister naar ${h(k.t)}">${ic('speel')}</a>`
+  : `<button class="speel" data-f="${h(k.f)}" aria-pressed="false" aria-label="Luister naar ${h(k.t)}">${ic('speel')}${ic('stop')}</button>`;
+function meer() {
+  const deel = lijst.slice(klaar, klaar += STAP);
+  $('kaarten').insertAdjacentHTML('beforeend', deel.map(k => { const j = jaartal(jaar(k));
+    return `<li class="rij"><b${j.length > 5 ? ' class="lang"' : ''}>${j}</b><span><strong>${h(k.t)}</strong><small>${h(nu.regel(k))}</small><small>${h(nu.klein(k))}</small></span>${knop(k)}</li>`; }).join(''));
+  $('meer').hidden = klaar >= lijst.length;
+}
+
+// Fragmenten: er speelt er altijd maar één
+let geluid, knopAan = null;
+function stop() {
+  if (knopAan) { knopAan.setAttribute('aria-pressed', 'false'); knopAan = null; geluid.pause(); }
+}
+function speel(b) {
+  const zelfde = b === knopAan;
+  stop();
+  if (zelfde) return;
+  if (!geluid) { geluid = new Audio(); geluid.onended = stop; }
+  knopAan = b; b.setAttribute('aria-pressed', 'true');
+  geluid.src = adres(b.dataset.f);
+  geluid.play().catch(e => {
+    if (e.name === 'AbortError' || knopAan !== b) return;
+    stop(); b.previousElementSibling.lastElementChild.textContent = 'Speelt nu niet af. Controleer je internet.';
+  });
+}
+
+document.addEventListener('change', e => { if (e.target.name === 'soort') soort(e.target.value); else if (e.target.id in gekozen) { gekozen[e.target.id] = e.target.value; filter(); } });
+let wacht; $('zoek').addEventListener('input', () => { clearTimeout(wacht); wacht = setTimeout(filter, 90); });
+$('zoek').addEventListener('keydown', e => { if (e.key === 'Enter') e.target.blur(); });
+$('wis').onclick = () => { $('zoek').value = ''; filter(); $('zoek').focus(); };
+$('opnieuw').onclick = () => { $('zoek').value = ''; for (const f in gekozen) gekozen[f] = ''; filter(); $(nu.vak ? 'vak' : 'niveau').focus(); };
+$('meer').onclick = meer;
+$('kaarten').addEventListener('click', e => { const b = e.target.closest('button.speel'); if (b) speel(b); });
+document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
+new IntersectionObserver(v => { if (v.some(x => x.isIntersecting)) meer(); }, {rootMargin: '1200px'}).observe($('meer'));
+if (elders) $('terug').remove();
+soort(document.querySelector('[name=soort]:checked').value);
 }
 </script>
 </body>
