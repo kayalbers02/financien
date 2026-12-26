@@ -8,7 +8,7 @@ const oud = {};
 if (existsSync(map + 'muziek.js') && !process.argv.includes('--opnieuw'))
   for (const [t, a, , u] of new Function(readFileSync(map + 'muziek.js', 'utf8') + ';return MUZIEK')()) if (u) oud[t + '|' + a] = u;
 const plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ø/g, 'o').replace(/&/g, 'en').replace(/[^a-z0-9]/g, '');
-const FOUT = /karaoke|tribute|live|remix|cover|instrumental|acoustic|sped up|slowed|made famous|re-?recorded|taylor's version|demo|medley|mix\b|piano|alt\.radio|12''|hot shot 2020|without rap|vriendschap/i;
+const FOUT = /karaoke|tribute|\blive\b|remix|cover|instrumental|acoustic|sped up|slowed|made famous|re-?recorded|taylor's version|demo|medley|mix\b|piano|alt\.radio|12''|hot shot 2020|without rap|vriendschap/i;
 const wacht = ms => new Promise(r => setTimeout(r, ms));
 const uit = nummers.map(([t, a, j]) => [t, a, +j, oud[t + '|' + a] || '']);
 const bewaar = () => writeFileSync(map + 'muziek.js', '// Gemaakt door haal-muziek.mjs, pas nummers.txt aan. Per nummer: titel, artiest, jaar, fragment.\nconst MUZIEK = [\n' + uit.map(r => JSON.stringify(r)).join(',\n') + '\n];\n');
