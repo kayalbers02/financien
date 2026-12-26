@@ -61,7 +61,17 @@ Stranger Things|Eerste seizoen|begon het eerste seizoen|2016
 De Luizenmoeder|Eerste seizoen|begon het eerste seizoen|2018
 Squid Game|Eerste seizoen|begon het eerste seizoen|2021
 De Verraders|Eerste seizoen in Nederland|begon het eerste seizoen in Nederland|2021
-Barbie|De film met echte acteurs|kwam de film uit|2023`,
+Barbie|De film met echte acteurs|kwam de film uit|2023
+Peppa Pig|Start van de serie|begon de serie|2004
+Paw Patrol|Start van de serie|begon de serie|2013
+Inside Out|De eerste film|kwam de eerste film uit|2015
+Vaiana|De film van Disney|kwam de eerste film uit|2016
+Encanto|De film van Disney|kwam de film uit|2021
+Wednesday|Serie op Netflix|begon de serie|2022
+Baywatch|Start van de serie|begon de serie|1989
+De Slimste Mens|Eerste seizoen in Nederland|begon het eerste seizoen in Nederland|2012
+The Masked Singer|Eerste seizoen in Nederland|begon het eerste seizoen in Nederland|2019
+B&B Vol Liefde|Eerste seizoen|begon het eerste seizoen|2021`,
 "Speelgoed en strips": `
 Teddybeer|De eerste knuffels|werd de eerste gemaakt|1902
 Mickey Mouse|Eerste tekenfilm|verscheen de eerste tekenfilm|1928
@@ -90,7 +100,11 @@ Furby|Pratend knuffeldier|kwam de eerste uit|1998
 K3|De meidengroep begint|begon de groep|1998
 Ice Bucket Challenge|Rage met een emmer ijswater|was dit een rage|2014
 Pokémon Go|Iedereen buiten op zoek|kwam het spel uit|2016
-Fidget spinner|Rage op school|was dit een rage|2017`,
+Fidget spinner|Rage op school|was dit een rage|2017
+Bratz|Poppen met grote ogen|kwamen de poppen uit|2001
+Loombandjes|Armbandjes van elastiekjes|was dit een rage|2014
+Pop it|Speeltje met bubbels|was dit een rage|2021
+Labubu|Knuffelmonster aan je tas|was dit wereldwijd een rage|2025`,
 Nederland: `
 De Nachtwacht|Rembrandt maakt het schilderij af|was het schilderij af|1642
 Artis|De dierentuin gaat open|ging de dierentuin open|1838
@@ -127,7 +141,15 @@ Rookverbod in de kroeg|Asbakken van tafel|ging het verbod in|2008
 Koning Willem-Alexander|Hij komt op de troon|werd hij koning|2013
 Koningsdag|De eerste keer|was de allereerste Koningsdag|2014
 Vliegramp MH17|Boven Oekraïne|was de ramp|2014
-Avondklok|Tijdens corona|moesten we 's avonds binnenblijven|2021`,
+Avondklok|Tijdens corona|moesten we 's avonds binnenblijven|2021
+TMF|Muziekzender|begon de zender|1995
+Koe Hermien|Ze ontsnapt op weg naar de slacht|was ze op de vlucht|2004
+Strippenkaart|Plaatsgemaakt voor de ov-chipkaart|werd hij overal afgeschaft|2011
+Project X Haren|Feest loopt uit de hand|was dit feest|2012
+Picnic|Boodschappen aan huis|begon het bedrijf|2015
+Gratis plastic tasjes|Verboden in winkels|kwam het verbod|2016
+Statiegeld op blikjes|Vijftien cent|ging het in|2023
+Blokker|Failliet|ging het bedrijf failliet|2024`,
 Wereld: `
 Pompeï|De vulkaan barst uit|werd de stad bedolven door de vulkaan|79
 Columbus|Hij komt aan in Amerika|kwam hij aan in Amerika|1492
@@ -165,7 +187,11 @@ Brexit|De Britten stemmen|stemden de Britten voor vertrek|2016
 Brand in de Notre-Dame|De kerk in Parijs|stond de kerk in brand|2019
 Corona|De eerste lockdown|was de eerste lockdown in Nederland|2020
 Oorlog in Oekraïne|De grote aanval van Rusland|begon de grote aanval van Rusland|2022
-Koningin Elizabeth|Ze overlijdt|overleed ze|2022`,
+Koningin Elizabeth|Ze overlijdt|overleed ze|2022
+Bruiloft van Harry en Meghan|In Windsor|trouwden ze|2018
+Schip vast in het Suezkanaal|De Ever Given|lag het schip vast|2021
+Koning Charles|Kroning in Londen|werd hij gekroond|2023
+Dubai-chocolade|Met pistache|was dit een rage|2024`,
 "Techniek en games": `
 Telefoon|De uitvinding|kreeg Bell het patent op de telefoon|1876
 Coca-Cola|Eerste verkoop|werd het eerste glas verkocht|1886
@@ -214,7 +240,18 @@ Apple Watch|De eerste|kwam de eerste uit|2015
 Tikkie|De app begint|kwam de app uit|2016
 Fortnite|Het spel komt uit|kwam het spel uit|2017
 Nintendo Switch|De eerste|kwam de eerste uit|2017
-ChatGPT|Voor iedereen te gebruiken|kon iedereen het voor het eerst gebruiken|2022`,
+ChatGPT|Voor iedereen te gebruiken|kon iedereen het voor het eerst gebruiken|2022
+Snake|Spelletje op de Nokia|stond het voor het eerst op een Nokia|1997
+MSN Messenger|Chatten na school|kwam het programma uit|1999
+Habbo Hotel|Virtueel hotel|begon het eerste hotel|2000
+PlayStation 2|De spelcomputer|kwam hij uit|2000
+Roblox|Zelf spellen maken|kwam het spel uit|2006
+Siri|Pratende hulp op de iPhone|kwam ze op de iPhone|2011
+Among Us|Zoek de bedrieger|kwam het spel uit|2018
+TikTok|Musical.ly krijgt een nieuwe naam|ging Musical.ly op in TikTok|2018
+PlayStation 5|De spelcomputer|kwam hij uit|2020
+Wordle|Woordspel met gekleurde vakjes|werd het spel een hit|2022
+X|De nieuwe naam van Twitter|kreeg Twitter deze naam|2023`,
 Sport: `
 Olympische Spelen|De eerste van deze tijd, in Athene|waren de eerste moderne Spelen|1896
 Tour de France|De eerste keer|was de allereerste Tour|1903
@@ -243,7 +280,11 @@ Mathieu van der Poel|Hij wint de Amstel Gold Race|won hij voor het eerst de Amst
 Max Verstappen|Eerste keer wereldkampioen|werd hij voor het eerst wereldkampioen|2021
 Formule 1 in Zandvoort|Het is terug|kwam de race terug|2021
 Lionel Messi|Hij wordt wereldkampioen|werd hij wereldkampioen|2022
-Luke Littler|Eerste keer wereldkampioen darts|werd hij voor het eerst wereldkampioen|2025`
+Luke Littler|Eerste keer wereldkampioen darts|werd hij voor het eerst wereldkampioen|2025
+Eerste zege van Max Verstappen|Grand Prix van Spanje|won hij zijn eerste race|2016
+Feyenoord kampioen met Arne Slot|Eredivisie|werd Feyenoord met hem kampioen|2023
+Lionel Messi naar Miami|Vertrek uit Parijs|vertrok hij naar Miami|2023
+Olympische Spelen in Parijs|Opening op de Seine|waren deze Spelen|2024`
 };
 
 const MOEILIJK = {
@@ -286,7 +327,35 @@ Interstellar|Film over de ruimte|kwam de film uit|2014
 La casa de papel|Start van de serie|begon de serie|2017
 Joker|Film met Joaquin Phoenix|kwam deze film uit|2019
 Parasite|Zuid-Koreaanse Oscarwinnaar|kwam de film uit|2019
-Oppenheimer|Film over de atoombom|kwam de film uit|2023`,
+Oppenheimer|Film over de atoombom|kwam de film uit|2023
+MTV|Muziekzender|begon de zender|1981
+Beverly Hills 90210|Start van de serie|begon de serie|1990
+The Fresh Prince of Bel-Air|Met Will Smith|begon de serie|1990
+Buffy|Vampierenserie|begon de serie|1997
+Sex and the City|Start van de serie|begon de serie|1998
+Jackass|Stunts op tv|begon de serie|2000
+Costa!|Film met Katja Schuurman|kwam de film uit|2001
+Lost|Serie over een vliegramp|begon de serie|2004
+Desperate Housewives|Start van de serie|begon de serie|2004
+Prison Break|Start van de serie|begon de serie|2005
+Twilight|De eerste film|kwam de eerste film uit|2008
+Penoza|Serie over Carmen|begon de serie|2010
+The Hunger Games|De eerste film|kwam de eerste film uit|2012
+The Avengers|De eerste film|kwam de eerste film uit|2012
+Peaky Blinders|Start van de serie|begon de serie|2013
+Deadpool|De eerste film|kwam de eerste film uit|2016
+The Crown|Serie over Elizabeth|begon de serie|2016
+Black Panther|Marvelfilm|kwam de eerste film uit|2018
+Mocro Maffia|Start van de serie|begon de serie|2018
+Drive to Survive|Serie over Formule 1|begon de serie|2019
+Chernobyl|Miniserie van HBO|kwam de serie uit|2019
+Bridgerton|Serie op Netflix|begon de serie|2020
+Emily in Paris|Serie op Netflix|begon de serie|2020
+Tiger King|Documentaire op Netflix|kwam het eerste seizoen uit|2020
+Top Gun: Maverick|Het vervolg|kwam het vervolg uit|2022
+The Last of Us|De serie|begon de serie|2023
+Wicked|Film met Ariana Grande|kwam de eerste film uit|2024
+Adolescence|Miniserie op Netflix|kwam de serie uit|2025`,
 "Speelgoed en strips": `
 Batman|Eerste strip|verscheen de eerste strip|1939
 De Kleine Prins|Boek van Saint-Exupéry|verscheen het boek|1943
@@ -295,7 +364,12 @@ In de ban van de ring|Eerste deel van het boek|verscheen het eerste deel|1954
 Sjakie en de chocoladefabriek|Boek van Roald Dahl|verscheen het boek|1964
 Rupsje Nooitgenoeg|Prentenboek|verscheen het boek|1969
 Matilda|Boek van Roald Dahl|verscheen het boek|1988
-Harry Potter-boek|Het allereerste deel|verscheen het eerste boek|1997`,
+Harry Potter-boek|Het allereerste deel|verscheen het eerste boek|1997
+Jenga|Toren van blokjes|kwam het spel uit|1983
+Planking|Stijf op je buik liggen|was dit een rage|2011
+Selfie|Engels woord van het jaar|werd het in Engeland woord van het jaar|2013
+Harlem Shake|Dansfilmpjes|was dit een rage|2013
+Fyre Festival|Mislukt festival op de Bahama's|was dit festival|2017`,
 Nederland: `
 Lof der Zotheid|Boek van Erasmus|verscheen het boek|1511
 Beeldenstorm|Kerken worden vernield|was de Beeldenstorm|1566
@@ -332,7 +406,23 @@ Moord op Pim Fortuyn|Op het Mediapark|werd hij vermoord|2002
 Moord op Theo van Gogh|In Amsterdam|werd hij vermoord|2004
 Aanslag op Koninginnedag|In Apeldoorn|was de aanslag|2009
 Rijksmuseum|Heropening na de verbouwing|ging het museum weer open|2013
-Noord/Zuidlijn|Metro in Amsterdam|ging de metro rijden|2018`,
+Noord/Zuidlijn|Metro in Amsterdam|ging de metro rijden|2018
+Thunderdome|Hardcorefeest|was het eerste feest|1992
+Awakenings|Technofeest|was het eerste feest|1997
+MKZ-crisis|Ziekte onder koeien|was de uitbraak|2001
+Natalee Holloway|Verdwenen op Aruba|verdween ze|2005
+Icesave|IJslandse spaarbank|ging de bank failliet|2008
+DSB Bank|Bank van Dirk Scheringa|ging de bank failliet|2009
+Swapfiets|Fiets met blauwe voorband|begon het bedrijf|2014
+V&D|Warenhuis|ging het bedrijf failliet|2015
+Boerenprotest|Trekkers naar Den Haag|was het eerste grote protest op het Malieveld|2019
+Moord op Peter R. de Vries|In Amsterdam|werd hij neergeschoten|2021
+Toeslagenaffaire|Kabinet-Rutte III valt|viel het kabinet hierover|2021
+Overstroming in Limburg|Valkenburg onder water|was de overstroming|2021
+BBB|Grote winst voor Caroline van der Plas|won de partij de Provinciale Statenverkiezingen|2023
+PVV wordt de grootste|Verkiezingen Tweede Kamer|werd de partij voor het eerst de grootste|2023
+Joost Klein|Uit het Songfestival gezet|werd hij gediskwalificeerd|2024
+NAVO-top in Den Haag|Met Donald Trump|was deze top|2025`,
 Wereld: `
 Moord op Julius Caesar|In de senaat van Rome|werd hij vermoord|-44
 Val van het West-Romeinse Rijk|Laatste keizer afgezet|viel het rijk|476
@@ -372,7 +462,22 @@ Kredietcrisis|Bank Lehman Brothers valt om|ging Lehman Brothers failliet|2008
 Osama bin Laden|Gedood in Pakistan|werd hij gedood|2011
 Kernramp van Fukushima|In Japan|was de ramp|2011
 Aanslag op Charlie Hebdo|In Parijs|was de aanslag|2015
-Bestorming van het Capitool|In Washington|was de bestorming|2021`,
+Bestorming van het Capitool|In Washington|was de bestorming|2021
+Ramp met de Concorde|Bij Parijs|was de ramp|2000
+Aanslag in Madrid|Bommen in treinen|was de aanslag|2004
+Dood van Michael Jackson|In Los Angeles|overleed hij|2009
+Aswolk uit IJsland|Vliegtuigen aan de grond|was de uitbarsting|2010
+Mijnwerkers in Chili|Gered na 69 dagen|werden ze gered|2010
+Edward Snowden|Klokkenluider|lekte hij de geheimen|2013
+De Krim|Rusland neemt het gebied in|nam Rusland het gebied in|2014
+Aanslag in de Bataclan|In Parijs|was de aanslag|2015
+Klimaatakkoord van Parijs|Afspraken over opwarming|werd het gesloten|2015
+Jongens in de grot|Voetbalteam in Thailand|werden ze gered|2018
+George Floyd|Begin van grote protesten|kwam hij om het leven|2020
+Explosie in Beiroet|In de haven|was de explosie|2020
+Duikboot Titan|Op weg naar de Titanic|verongelukte de duikboot|2023
+Paus Leo|Eerste Amerikaanse paus|werd hij gekozen|2025
+Roof uit het Louvre|Juwelen gestolen|was de roof|2025`,
 "Techniek en games": `
 Boekdrukkunst|Bijbel van Gutenberg|was de Gutenbergbijbel af|1455
 Stethoscoop|Van dokter Laennec|werd dit uitgevonden|1816
@@ -403,7 +508,25 @@ Boson van Higgs|Deeltje gevonden bij CERN|werd het deeltje gevonden|2012
 Grand Theft Auto V|Het vijfde deel|kwam dit spel uit|2013
 Bol.com|De webwinkel|kwam de website online|1999
 AirPods|Draadloze oortjes|kwamen de eerste uit|2016
-James Webb-telescoop|Opvolger van Hubble|werd de telescoop gelanceerd|2021`,
+James Webb-telescoop|Opvolger van Hubble|werd de telescoop gelanceerd|2021
+ICQ|Chatprogramma met 'uh-oh'|kwam het programma uit|1996
+Winamp|Muziekspeler op de pc|kwam het programma uit|1997
+iMac|Gekleurde computer van Apple|kwam de eerste uit|1998
+LimeWire|Muziek downloaden|kwam het programma uit|2000
+MySpace|Sociaal netwerk|kwam de website online|2003
+Laatste vlucht van de Concorde|Supersonisch vliegtuig|was de laatste vlucht|2003
+Call of Duty|Het eerste spel|kwam het eerste spel uit|2003
+Motorola RAZR|Platte klaptelefoon|kwam de eerste uit|2004
+Nintendo DS|Met twee schermen|kwam de eerste uit|2004
+Guitar Hero|Het eerste spel|kwam het eerste spel uit|2005
+Amazon Alexa|Slimme speaker|kwam ze op de markt|2014
+Face ID|Ontgrendelen met je gezicht|kwam het op de iPhone|2017
+CoronaMelder|App van de overheid|kwam de app uit|2020
+Elon Musk koopt Twitter|Voor 44 miljard dollar|kocht hij het bedrijf|2022
+Threads|App van Meta|kwam de app uit|2023
+Apple Vision Pro|Bril van Apple|kwam de bril uit|2024
+DeepSeek|Chinese AI|schrok de beurs van deze chatbot|2025
+Nintendo Switch 2|Spelcomputer|kwam hij uit|2025`,
 Sport: `
 Jesse Owens|Vier keer goud in Berlijn|won hij vier keer goud|1936
 Fanny Blankers-Koen|Vier keer goud in Londen|won ze vier keer goud|1948
@@ -432,5 +555,20 @@ Brazilië verliest met 7-1|Van Duitsland|was deze wedstrijd|2014
 Leicester City kampioen|Verrassing in Engeland|werd de club kampioen|2016
 Feyenoord kampioen met Dirk Kuijt|Hij scoort drie keer|werd Feyenoord met Kuijt kampioen|2017
 Ajax tegen Tottenham|Verloren halve finale|was deze wedstrijd|2019
-Annemiek van Vleuten|Goud op de tijdrit|won ze olympisch goud|2021`
+Annemiek van Vleuten|Goud op de tijdrit|won ze olympisch goud|2021
+Ireen Wüst|Eerste olympische goud|won ze haar eerste goud|2006
+Maarten van der Weijden|Olympisch goud in open water|won hij goud|2008
+Cristiano Ronaldo naar Real Madrid|Vertrek uit Manchester|vertrok hij naar Madrid|2009
+Ranomi Kromowidjojo|Twee keer goud in Londen|won ze op beide sprintafstanden|2012
+Eerste PDC-titel van Michael van Gerwen|Wereldkampioen darts|won hij zijn eerste PDC-titel|2014
+Neymar naar Parijs|Duurste transfer ooit|was deze transfer|2017
+Suzanne Schulting|Goud op de shorttrack|won ze haar eerste olympische goud|2018
+Elfstedenzwemtocht|Maarten van der Weijden haalt de finish|zwom hij de hele tocht uit|2019
+Tadej Pogačar|Eerste Tourzege|won hij voor het eerst de Tour|2020
+Christian Eriksen|Hij zakt in elkaar op het EK|gebeurde dit|2021
+Irene Schouten|Drie keer goud in Peking|won ze drie keer goud|2022
+Harrie Lavreysen|Drie keer goud in Parijs|won hij drie keer goud|2024
+Goud voor Sifan Hassan op de marathon|In Parijs|won ze deze marathon|2024
+Femke Bol en de gemengde estafette|Olympisch goud|won dit team goud|2024
+Arne Slot kampioen met Liverpool|Premier League|werd hij kampioen|2025`
 };

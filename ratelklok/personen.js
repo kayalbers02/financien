@@ -72,7 +72,49 @@ Frans Bauer|Zanger|1973|
 Gordon|Zanger en presentator|1968|
 Enzo Knol|Vlogger|1993|
 Usain Bolt|Sprinter|1986|
-David Beckham|Voetballer|1975|`,
+David Beckham|Voetballer|1975|
+Ariana Grande|Zangeres|1993|
+Miley Cyrus|Zangeres|1992|
+Selena Gomez|Zangeres|1992|
+Katy Perry|Zangeres|1984|
+Bruno Mars|Zanger|1985|
+Olivia Rodrigo|Zangeres|2003|
+Sabrina Carpenter|Zangeres|1999|
+Joost Klein|Zanger van Europapa|1997|
+Flemming|Zanger|1996|
+Davina Michelle|Zangeres|1995|
+Jan Smit|Zanger|1985|
+Anouk|Zangeres|1975|
+Robbie Williams|Zanger|1974|
+Will Smith|Acteur|1968|
+Jennifer Lopez|Zangeres en actrice|1969|
+Jennifer Aniston|Actrice uit Friends|1969|
+Angelina Jolie|Actrice|1975|
+Julia Roberts|Actrice|1967|
+Tom Holland|Speelt Spider-Man|1996|
+Zendaya|Actrice|1996|
+Margot Robbie|Speelt Barbie|1990|
+Prins Harry|Zoon van koning Charles|1984|
+Meghan Markle|Vrouw van prins Harry|1981|
+Kate Middleton|Vrouw van prins William|1982|
+Volodymyr Zelensky|President van Oekraïne|1978|
+Joe Biden|Was president van Amerika|1942|
+Jeff Bezos|Oprichter van Amazon|1964|
+Wesley Sneijder|Voetballer|1984|
+Robin van Persie|Voetballer|1983|
+Memphis Depay|Voetballer|1994|
+Frenkie de Jong|Voetballer|1997|
+Lamine Yamal|Voetballer|2007|
+Erling Haaland|Voetballer|2000|
+Rafael Nadal|Tennisser|1986|
+Jutta Leerdam|Schaatsster|1998|
+Mathieu van der Poel|Wielrenner|1995|
+Johan Derksen|Van Vandaag Inside|1949|
+Gerard Joling|Zanger|1960|
+Liam Payne|Zanger van One Direction|1993|2024
+Paul Walker|Acteur uit Fast & Furious|1973|2013
+Matthew Perry|Chandler uit Friends|1969|2023
+Hulk Hogan|Worstelaar|1953|2025`,
 moeilijk: `
 Cleopatra|Koningin van Egypte|-69|-30
 Julius Caesar|Romeinse leider|-100|-44
@@ -184,5 +226,88 @@ Martin Garrix|Dj|1996|
 Kylian Mbappé|Voetballer|1998|
 MrBeast|YouTuber|1998|
 Femke Bol|Atlete|2000|
-Luke Littler|Darter|2007|`
+Luke Littler|Darter|2007|
+Kendrick Lamar|Rapper|1987|
+Drake|Rapper|1986|
+Kanye West|Rapper|1977|
+Travis Scott|Rapper|1991|
+Bad Bunny|Zanger|1994|
+The Weeknd|Zanger|1990|
+Post Malone|Rapper en zanger|1995|
+Charli XCX|Zangeres van Brat|1992|
+Chappell Roan|Zangeres|1998|
+Froukje|Zangeres|2001|
+Snelle|Rapper|1995|
+Antoon|Zanger|2002|
+Ronnie Flex|Rapper|1992|
+Boef|Rapper|1993|
+Roxeanne Hazes|Zangeres|1993|
+Famke Louise|Zangeres|1998|
+Ilse DeLange|Zangeres|1977|
+André Rieu|Violist|1949|
+Justin Timberlake|Zanger|1981|
+Paris Hilton|Realityster|1981|
+Victoria Beckham|Spice Girl|1974|
+Pamela Anderson|Actrice uit Baywatch|1967|
+Keanu Reeves|Acteur uit The Matrix|1964|
+Kate Winslet|Actrice uit Titanic|1975|
+Ryan Reynolds|Speelt Deadpool|1976|
+Ryan Gosling|Speelt Ken|1980|
+Timothée Chalamet|Acteur|1995|
+Millie Bobby Brown|Eleven uit Stranger Things|2004|
+Jenna Ortega|Speelt Wednesday|2002|
+Sydney Sweeney|Actrice|1997|
+Kylie Jenner|Realityster|1997|
+Logan Paul|YouTuber en worstelaar|1995|
+Jake Paul|YouTuber en bokser|1997|
+Sam Altman|Baas van OpenAI|1985|
+Emmanuel Macron|President van Frankrijk|1977|
+Kamala Harris|Was vicepresident van Amerika|1964|
+Rob Jetten|Politicus|1987|
+Dilan Yeşilgöz|Politica|1977|
+Caroline van der Plas|Politica|1967|
+Dick Schoof|Was premier van Nederland|1957|
+Frans Timmermans|Politicus|1961|
+Eva Jinek|Presentatrice|1978|
+Humberto Tan|Presentator|1965|
+Matthijs van Nieuwkerk|Presentator|1960|
+Arjen Lubach|Cabaretier en presentator|1979|
+Wilfred Genee|Presentator|1967|
+René van der Gijp|Van Vandaag Inside|1961|
+Sylvie Meis|Presentatrice|1978|
+Patty Brard|Zangeres en presentatrice|1955|
+Monica Geuze|Vlogger en presentatrice|1995|
+Dylan Haegens|YouTuber|1992|
+Arne Slot|Trainer|1978|
+Ronald Koeman|Voetballer en trainer|1963|
+Dennis Bergkamp|Voetballer|1969|
+Edwin van der Sar|Keeper|1970|
+Clarence Seedorf|Voetballer|1976|
+Rafael van der Vaart|Voetballer|1983|
+Zinedine Zidane|Voetballer|1972|
+Ronaldinho|Voetballer|1980|
+Cody Gakpo|Voetballer|1999|
+Jude Bellingham|Voetballer|2003|
+Vivianne Miedema|Voetbalster|1996|
+Lieke Martens|Voetbalster|1992|
+Lando Norris|Coureur|1999|
+Charles Leclerc|Coureur|1997|
+Michael Schumacher|Coureur|1969|
+Tadej Pogačar|Wielrenner|1998|
+Harrie Lavreysen|Baanwielrenner|1997|
+Simone Biles|Turnster|1997|
+LeBron James|Basketballer|1984|
+Tiger Woods|Golfer|1975|
+Tupac|Rapper|1971|1996
+The Notorious B.I.G.|Rapper|1972|1997
+Heath Ledger|Speelde The Joker|1979|2008
+Patrick Swayze|Acteur uit Dirty Dancing|1952|2009
+Steve Irwin|The Crocodile Hunter|1962|2006
+George Michael|Zanger van Wham!|1963|2016
+Antonie Kamerling|Acteur uit GTST|1966|2010
+Bart de Graaff|Oprichter van BNN|1967|2002
+Sylvia Millecam|Actrice en presentatrice|1956|2004
+Hugh Hefner|Baas van Playboy|1926|2017
+Chadwick Boseman|Speelde Black Panther|1976|2020
+Ozzy Osbourne|Zanger van Black Sabbath|1948|2025`
 };

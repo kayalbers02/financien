@@ -1,6 +1,6 @@
 // Ratelklok offline: toon de bewaarde versie en haal op de achtergrond de nieuwste op.
 // Deze worker werkt alleen binnen deze map en alleen met de eigen cache.
-const CACHE = 'ratelklok-3';
+const CACHE = 'ratelklok-4';
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'kaarten.js', 'personen.js', 'muziek.js', 'qrcode.js', 'manifest.webmanifest', 'icon-192.png'])));
   self.skipWaiting();

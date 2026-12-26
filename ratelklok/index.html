@@ -246,8 +246,14 @@ const actief=()=>S.teams[S.dief??S.beurt];
 const score=t=>t.lijn.length;
 const STAPEL={woord:'stapel',wie:'mensen',muziek:'liedjes'};
 const bron=(soort,o)=>soort==='woord'?alle(o.cats,o.niveau):soort==='wie'?mensen.filter(k=>past2(k,o.niveau)):liedjes;
+// Vaste mix, zodat elke leeftijd iets herkent: van elke vijf kaarten 2 van nu, 2 uit 1980-2009 en 1 klassieker.
+// Bij personen telt het geboortejaar: vanaf 1980, vanaf 1945 of eerder. De stapel wordt van achteren gepakt.
+const periode=k=>isWie(k)?(k.g>=1980?0:k.g>=1945?1:2):k.y>=2010?0:k.y>=1980?1:2;
+const meng=l=>{const g=[[],[],[]];for(const k of schud(l.slice()))g[periode(k)].push(k);const uit=[];
+ while(uit.length<l.length)for(const i of schud([0,0,1,1,2])){const k=g[i].pop();if(k)uit.push(k)}
+ return uit.reverse()};
 const trek=(soort=S.soort)=>{const st=STAPEL[soort];
- if(!S[st].length){const bezet=new Set([...S.teams.flatMap(t=>t.lijn),...S.praat.map(p=>p.k),...S.rij].map(sleutel));S[st]=schud(bron(soort,S).filter(k=>!bezet.has(sleutel(k))))}
+ if(!S[st].length){const bezet=new Set([...S.teams.flatMap(t=>t.lijn),...S.praat.map(p=>p.k),...S.rij].map(sleutel));S[st]=meng(bron(soort,S).filter(k=>!bezet.has(sleutel(k))))}
  const k=S[st].pop();if(!k)return null;const s=sleutel(k);P.gezien=P.gezien.filter(x=>x!==s);P.gezien.push(s);return {...k}};
 /* QR-code: opent het fragment zelf, zodat de titel niet in beeld komt */
 const qr=k=>{const q=qrcode(0,'M');q.addData(k.u||spotify(k));q.make();const n=q.getModuleCount();let d='';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))d+=`M${x+4} ${y+4}h1v1h-1z`;
@@ -262,7 +268,7 @@ const start=()=>{
  fout='';
  const oud=new Set(P.gezien);
  S={scherm:'klaar',teams:P.namen.map((n,k)=>({n:n.trim()||NAMEN[k],k,lijn:[],ster:0})),rondes:P.rondes.slice(),niveau:P.niveau,soort:P.rondes[0],vorig:{},sec:P.sec,doel:P.doel,kaap:P.kaap,cats:P.cats.slice(),beurt:0,ronde:1,praat:[],rij:[],dief:null,plek:null,winst:0};
- for(const x of SOORTEN){const l=bron(x,S);S[STAPEL[x]]=[...schud(l.filter(k=>oud.has(sleutel(k)))),...schud(l.filter(k=>!oud.has(sleutel(k))))]}
+ for(const x of SOORTEN){const l=bron(x,S);S[STAPEL[x]]=[...meng(l.filter(k=>oud.has(sleutel(k)))),...meng(l.filter(k=>!oud.has(sleutel(k))))]}
  for(const t of S.teams){const k=trek(S.rondes[0]);t.lijn=[isWie(k)?kiesJaar(k,false):k]}
  thuis=false;teken(true)};
 // De klok kiest een ronde, liefst een andere dan de vorige beurt van dit team
