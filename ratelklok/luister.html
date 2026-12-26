@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Welk jaar is dit?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#8a1c0a">
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://audio-ssl.itunes.apple.com">
+<link rel="stylesheet" href="stijl.css">
+<style>
+.midden{gap:18px}.midden .wek{transition:transform .35s var(--veer);border-radius:40%}.midden .wek:active{transform:scale(.97)}
+.teken{fill:var(--a)}.teken>*{display:none}
+[data-stand=stil] .af,[data-stand=laadt] .af,[data-stand=fout] .af,[data-stand=speelt] .pauze,[data-stand=klaar] .weer{display:block}
+[data-stand=laadt] .teken{animation:ademen .8s ease-in-out infinite alternate}@keyframes ademen{to{opacity:.25}}
+#tekst{min-height:2.8em}
+.bar{justify-content:center}
+.leeg .wek,.leeg #tekst{display:none}
+@media(orientation:landscape) and (max-height:520px){main{max-width:820px}.midden{display:grid;grid-template:1fr auto 1fr/auto 1fr;gap:10px 34px;text-align:left;align-content:center;justify-items:start}.midden .wek{grid-area:1/1/4;width:min(40vw,62dvh)}.midden h1{align-self:end}#tekst{min-height:0}.leeg .midden{display:flex;text-align:center}}
+</style>
+</head>
+<body>
+<div class="lucht" aria-hidden="true"></div>
+<main data-s="luisteren">
+<div class="midden">
+<h1 id="titel">Welk jaar is dit?</h1>
+<p id="zoek">Je zoekt het jaar waarin dit liedje voor het eerst uitkwam.</p>
+<button class="wek" id="knop" data-stand="stil"></button>
+<p id="tekst" role="status"></p>
+</div>
+<div class="bar"><a class="knop" href="./">Open Ratelklok</a></div>
+</main>
+<noscript>Zet JavaScript aan om te luisteren.</noscript>
+<script src="wekker.js"></script>
+<script>
+{
+// Deze pagina opent als iemand de QR-code uit het spel scant. Achter het # staat welk fragment het is en welk team speelt.
+const $ = i => document.getElementById(i), knop = $('knop'), geluid = new Audio();
+const STAND = {stil: ['Speel het liedje af', 'Tik op de klok om te luisteren.'], laadt: ['Speel het liedje af', 'Even laden'], speelt: ['Pauzeer het liedje', 'Hoor je niets? Zet je telefoon harder.'],
+  klaar: ['Speel het liedje nog een keer af', 'Nog een keer? Tik op de klok.'], fout: ['Probeer het opnieuw', '']};
+knop.innerHTML = klok(`${ring(0)}<g class="teken"><path class="af" d="M133 134v52c0 5 5 8 9.500 5.500l42-26c4-2.500 4-8.500 0-11l-42-26c-4.500-2.500-9.500.5-9.500 5.500z"/><g class="pauze"><rect x="126" y="130" width="17" height="60" rx="6"/><rect x="157" y="130" width="17" height="60" rx="6"/></g><g class="weer"><path d="M150 131a29 29 0 1 0 29 29" fill="none" stroke="var(--a)" stroke-width="11" stroke-linecap="round"/><path d="M148 112l26 19-26 19z"/></g></g>`, '');
+knop.firstChild.removeAttribute('role'); knop.firstChild.removeAttribute('aria-label'); knop.firstChild.setAttribute('aria-hidden', 'true');
+const toon = s => {
+  if (s === knop.dataset.stand && $('tekst').textContent) return;
+  knop.dataset.stand = s; knop.setAttribute('aria-label', STAND[s][0]);
+  $('tekst').textContent = s === 'fout' ? navigator.onLine ? 'Dit liedje speelt hier niet af. Probeer het op de telefoon met het spel.' : 'Geen internet. Tik op de klok om het opnieuw te proberen.' : STAND[s][1];
+};
+const loop = () => { const deel = geluid.currentTime / geluid.duration * 100 || 0; $('ring').setAttribute('stroke-dasharray', deel + ' 200'); $('ring').style.opacity = deel ? 1 : 0; if (!geluid.paused) requestAnimationFrame(loop); };
+const speel = vanzelf => {
+  if (geluid.error) geluid.load();
+  if (!vanzelf) toon('laadt');
+  naamloos();
+  geluid.play().catch(e => { if (e.name !== 'AbortError') toon(e.name === 'NotAllowedError' ? 'stil' : 'fout'); });
+};
+geluid.preload = 'auto';
+geluid.onplaying = () => { toon('speelt'); knop.classList.remove('hallo'); void knop.offsetWidth; knop.classList.add('hallo'); loop(); };
+geluid.onwaiting = () => { if (!geluid.paused) toon('laadt'); };
+geluid.onpause = () => toon(geluid.ended ? 'klaar' : 'stil');
+geluid.onended = () => toon('klaar');
+geluid.onerror = () => toon('fout');
+knop.onclick = () => geluid.paused ? speel() : geluid.pause();
+const laad = () => {
+  const [code, team] = location.hash.slice(1).split('.'), goed = /^[0-9a-z]{2}[\w-]{22}[0-9a-z]+$/.test(code);
+  kleur(TINT[team] || THUIS);
+  document.body.classList.toggle('leeg', !goed);
+  $('titel').textContent = goed ? 'Welk jaar is dit?' : 'Scan eerst de code';
+  $('zoek').textContent = goed ? 'Je zoekt het jaar waarin dit liedje voor het eerst uitkwam.' : 'Open het spel op een andere telefoon en scan daar de QR‑code. Dan hoor je hier het liedje.';
+  geluid.pause();
+  if (!goed) return;
+  geluid.src = adres(code); toon('stil'); loop(); speel(true); // zonder tik mag het meestal niet, dan wacht de pagina op de knop
+};
+addEventListener('hashchange', laad); laad();
+}
+</script>
+</body>
+</html>

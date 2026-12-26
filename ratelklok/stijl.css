@@ -26,7 +26,7 @@ html{background:var(--a);font:400 17px/1.4 var(--letter);-webkit-text-size-adjus
 body{margin:0;color:#fff;font-family:var(--letter);font-size:var(--f);line-height:1.4;overflow-x:clip;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-font-smoothing:antialiased}
 .lucht{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
  radial-gradient(90% 46% at 100% 0,color-mix(in srgb,var(--c) 42%,transparent),transparent 72%),
- radial-gradient(110% 52% at 0 104%,color-mix(in srgb,var(--d) 43%,transparent),transparent 74%),
+ radial-gradient(110% 52% at 0 104%,color-mix(in srgb,var(--d) 41%,transparent),transparent 74%),
  linear-gradient(var(--a),var(--b) 62%)}
 h1,h2,h3,p{margin:0}p{text-wrap:pretty}
 h1,h2{font-family:var(--rond);font-weight:800;line-height:1.08;letter-spacing:-.018em;text-wrap:balance;overflow-wrap:break-word}
@@ -57,7 +57,7 @@ main{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;max-w
 .stip{flex:none;width:14px;height:14px;border-radius:50%;background:var(--k,var(--c));box-shadow:0 0 0 2px rgba(255,255,255,.9)}
 .bar .knop:not(.wit){background:color-mix(in srgb,var(--a) 42%,transparent);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5)}
 .bar{position:sticky;bottom:0;z-index:3;margin-top:auto;padding:16px 0 max(16px,calc(var(--onder) + 4px));display:flex;gap:10px;isolation:isolate}
-.bar::before{content:"";position:absolute;z-index:-1;inset:-14px -16px 0;pointer-events:none;background:linear-gradient(transparent,color-mix(in srgb,var(--b) 80%,transparent) 42%,var(--b))}
+.bar::before{content:"";position:absolute;z-index:-1;inset:-14px calc(50% - 50vw) 0;pointer-events:none;background:linear-gradient(transparent,color-mix(in srgb,var(--b) 80%,transparent) 42%,var(--b))}
 .kolom{flex-direction:column}
 @media(min-width:900px),(min-width:720px) and (orientation:portrait){.bar::before{inset-inline:-44px;-webkit-mask:linear-gradient(90deg,transparent,#000 40px calc(100% - 40px),transparent);mask:linear-gradient(90deg,transparent,#000 40px calc(100% - 40px),transparent)}}
 
@@ -90,7 +90,13 @@ label.rij{cursor:pointer}
 .seg label:has(:checked){color:var(--a)}
 .seg label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
 
+/* Opstartscherm zolang de kaarten laden, alleen zichtbaar als dat even duurt */
+.laadt{margin:auto;border-radius:30px;animation:erbij .3s .25s both}
+@keyframes erbij{from{opacity:0}}
+
 /* Beginscherm */
+.tip{display:flex;align-items:center;margin-bottom:12px;padding:8px 14px 8px 9px;border-radius:22px;background:var(--glas);box-shadow:var(--rand)}
+.tip button:first-child{flex:1;display:flex;align-items:center;gap:12px;min-height:46px;text-align:left;font-weight:600;line-height:1.25}.tip img{border-radius:11px}.tip small{display:block;font-weight:400;opacity:.92}
 .held{text-align:center;padding:2px 0 22px}
 .held svg{width:min(66vw,270px);margin:0 auto 4px}
 .held p{margin-top:6px;font-size:calc(var(--f)*1.06);text-wrap:balance}
@@ -101,6 +107,7 @@ label.rij{cursor:pointer}
 .hervat small{display:block;font-weight:400}
 @media(min-width:900px){
  main.thuis{max-width:1060px}
+ .thuis .bar::before{right:max(-44px,calc((min(1060px,100vw) - 100vw)/2 - 16px))}
  .thuis .twee{display:grid;grid-template-columns:1fr minmax(0,560px);gap:56px;align-items:start}
  .held{position:sticky;top:9vh}.held svg{width:340px}.opzet{padding-top:28px}
 }
@@ -166,7 +173,7 @@ svg.klok{display:block;height:auto;overflow:visible}
 
 /* Tijdlijn */
 .plak{position:sticky;top:0;z-index:2;margin:0 -16px;padding:max(8px,calc(var(--boven) + 4px)) 16px 14px}
-.plak::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .25s;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);background:color-mix(in srgb,var(--a) 45%,transparent);-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+.plak::before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;opacity:0;transition:opacity .25s;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);background:color-mix(in srgb,var(--a) 45%,transparent);-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
 .plak.vast::before{opacity:1}
 .plak .kaart{padding:13px 16px;border-radius:26px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
 .plak .kaart h1{font-size:clamp(20px,6vw,28px)!important;margin:2px 0 4px}

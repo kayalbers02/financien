@@ -40,7 +40,7 @@ async function zoek(t, a) {
   }
   return l;
 }
-// Kort opschrijven: 2 tekens voor de server, 22 voor de map, de rest voor het bestand. adres() in gegevens.js doet het omgekeerde.
+// Kort opschrijven: 2 tekens voor de server, 22 voor de map, de rest voor het bestand. adres() in wekker.js doet het omgekeerde.
 const code = u => {
   const m = u.match(/^https:\/\/audio-ssl\.itunes\.apple\.com\/itunes-assets\/AudioPreview(\d+)\/v4\/(..)\/(..)\/(..)\/([0-9a-f-]{36})\/mzaf_([1-9]\d*)\.plus\.aac\.p\.m4a$/);
   if (!m || !m[5].startsWith(m[2] + m[3] + m[4])) return '';

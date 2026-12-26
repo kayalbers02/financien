@@ -5,11 +5,8 @@ const h = veilig, ic = icoon, kalm = matchMedia('(prefers-reduced-motion:reduce)
 const ingesloten = !!window.claude; // in een claude.ai-pagina mag geen geluid van buiten spelen en valt er niets te installeren
 const appel = /iPhone|iPad|iPod/.test(navigator.userAgent) || /Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1;
 const losseApp = matchMedia('(display-mode:standalone)').matches || navigator.standalone === true;
+const telefoon = appel || /Android/.test(navigator.userAgent);
 
-/* Kleuren van de achtergrond: diep, vol en twee keer gloed. Eerst het beginscherm, dan de zes teams */
-const THUIS = ['#8a1c0a', '#c03217', '#ff9448', '#ff3f74'];
-const TINT = [['#06483a', '#0a7355', '#5ff0c0', '#2fd3e0'], ['#6a3200', '#9c5200', '#ffcf3f', '#ff8a1e'], ['#37198a', '#5f37c8', '#c9a9ff', '#ff7ad9'],
-  ['#0a3384', '#0b5fc0', '#6fd8ff', '#6a6cff'], ['#840f4d', '#bd2470', '#ff9ccb', '#ff6a5e'], ['#2c4a08', '#4a7009', '#d6f050', '#2fc79a']];
 const NAMEN = ['De Kletskousen', 'Radio Ratel', 'De Kwebbels', 'Snelle Jaren', 'De Flapuiten', 'Tikkende Tantes'];
 const MAX = 5, PASSEN = 3, LEG = 3, STAPELS = 40, SLEUTEL = 'ratelklok-v1';
 const CATS = [...Object.keys(KAARTEN), EIGEN];
@@ -23,14 +20,14 @@ const RONDES = {
   wie: {n: WIE, ic: 'mens', kl: '#0a5fc4', sub: 'Telefoon op je voorhoofd', kort: 'Eén speler houdt de telefoon op het voorhoofd en raadt wie erop staat. Het team geeft hints.',
     stap: ['Eén speler houdt de telefoon dwars op het voorhoofd, met het scherm naar het team.', 'Het team geeft hints, zonder de naam te noemen.', 'Goed geraden? Kantel het scherm naar de vloer. Passen? Kantel het naar het plafond.', 'Reageert kantelen niet? Dan tikt een teamgenoot op de knoppen.'],
     let: 'Straks zoek je het jaar waarin de persoon is geboren of overleden.'},
-  muziek: {n: 'Luisteren', ic: 'noot', kl: '#c01c52', sub: 'Liedjes scannen of afspelen', kort: 'Scan de QR-code en luister naar twee liedjes.',
-    stap: ['Scan de QR-code met een andere telefoon. Of speel het liedje op deze telefoon af.', 'Luister samen. De titel komt niet in beeld.', 'Jullie krijgen twee liedjes achter elkaar.'],
+  muziek: {n: 'Luisteren', ic: 'noot', kl: '#c01c52', sub: 'Liedjes scannen of afspelen', kort: 'Scan de QR‑code en luister naar twee liedjes.',
+    stap: ['Scan de QR‑code met een andere telefoon. Of speel het liedje op deze telefoon af.', 'Luister samen. De titel komt niet in beeld.', 'Jullie krijgen twee liedjes achter elkaar.'],
     let: 'Je zoekt het jaar waarin het liedje voor het eerst uitkwam.'}};
 const SOORTEN = Object.keys(RONDES);
 
 /* P = voorkeuren, S = lopend spel (null als er geen is), thuis = toon het beginscherm */
 let P = {namen: NAMEN.slice(0, 2), sec: 30, doel: 10, kaap: true, geluid: true, cats: CATS.slice(), niveau: 'moeilijk', rondes: SOORTEN.slice(),
-  zonder: ['Kerst'], tijdUit: [], grof: true, eigen: [], gezien: [], kent: {}}, S = null, thuis = true, fout = '';
+  zonder: ['Kerst'], tijdUit: [], grof: true, eigen: [], gezien: [], kent: {}, tip: true}, S = null, thuis = true, fout = '';
 const pak = () => ({P, S, thuis});
 const zet = d => {
   if (!d) return;
@@ -63,7 +60,8 @@ const vraag = k => isWie(k) && !k.v ? (k.o ? 'Geboortejaar of sterfjaar: jullie 
   : k.c === EIGEN && k.d ? `${k.d}. In welk jaar was dit?` : `In welk jaar ${isLied(k) ? 'kwam dit liedje uit' : k.v || 'was dit'}?`;
 const kiesJaar = (k, dood) => { k.dood = dood; k.y = dood ? k.o : k.g; k.d = dood ? 'Overleden' : 'Geboren'; k.v = dood ? 'is deze persoon overleden' : 'is deze persoon geboren'; return k; };
 const kaarten = n => n + (n === 1 ? ' kaart' : ' kaarten');
-const fragment = k => k.u || adres(k.f); // k.u: liedjes uit een bewaard spel van een oudere versie
+// Het fragment zelf voor deze telefoon en de luisterpagina voor een andere. k.u: liedjes uit een bewaard spel van een oudere versie
+const fragment = k => k.u || adres(k.f), link = k => k.u || luisterlink(k.f, actief().k);
 
 const STAPEL = {woord: 'stapel', wie: 'mensen', muziek: 'liedjes'};
 const bron = soort => soort === 'woord' ? woorden(S.cats, S.niveau) : soort === 'wie' ? MENSEN.filter(k => past2(k, S.niveau)) : muziek();
@@ -94,10 +92,10 @@ const trek = (soort = S.soort) => {
   return {...k};
 };
 
-/* QR-code: opent het fragment zelf, zodat de titel niet in beeld komt */
+/* QR-code: opent de luisterpagina op een andere telefoon, in de kleur van het team en zonder de titel */
 const qr = k => {
   if (!window.qrcode) return '';
-  const q = qrcode(0, 'L'); q.addData(fragment(k)); q.make();
+  const q = qrcode(0, 'L'); q.addData(link(k)); q.make();
   const n = q.getModuleCount(); let d = '';
   for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) { let b = 1; while (x + b < n && q.isDark(y, x + b)) b++; d += `M${x + 2} ${y + 2}h${b}v1h-${b}z`; x += b; }
   return `<svg viewBox="0 0 ${n + 4} ${n + 4}" role="img" aria-label="QR-code naar het liedje" shape-rendering="crispEdges"><path d="${d}" fill="#000"/></svg>`;
@@ -135,8 +133,7 @@ const speel = k => {
   if (!band.paused) return stil();
   const u = fragment(k);
   if (band.src !== u) band.src = u;
-  // Een neutrale titel, anders verklapt het toegangsscherm van de telefoon iets
-  if (window.MediaMetadata && navigator.mediaSession) navigator.mediaSession.metadata = new MediaMetadata({title: 'Welk jaar is dit?', artist: 'Ratelklok', artwork: [{src: 'icon-512.png', sizes: '512x512', type: 'image/png'}]});
+  naamloos();
   toonSpeler('Even laden');
   band.play().then(() => toonSpeler('Stop', true), e => {
     if (e.name === 'AbortError' || !S || S.nu !== k) return;
@@ -145,14 +142,6 @@ const speel = k => {
 };
 
 /* De wekker: met gezicht op het beginscherm, als draaiklok en als aftelklok */
-const bel = r => `<g transform="rotate(${r} 150 160)"><path d="M107 52a43 39 0 0 1 86 0z" fill="url(#kast)"/><path d="M121 42a32 28 0 0 1 19-16" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="6" stroke-linecap="round"/></g>`;
-const klok = (binnen, label, vak = '24 12 252 270', erbij = '') => `<svg class="klok" viewBox="${vak}" role="img" aria-label="${label}">
-<defs><linearGradient id="kast" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--c)"/><stop offset="1" style="stop-color:var(--d)"/></linearGradient></defs>${erbij}
-<path d="M90 236l-18 34M210 236l18 34" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
-<g class="bellen"><path d="M150 62V34" stroke="#fff" stroke-width="10"/><rect x="130" y="18" width="40" height="19" rx="9.5" fill="#fff"/>${bel(-35)}${bel(35)}</g>
-<circle cx="150" cy="160" r="105" fill="url(#kast)"/><circle cx="150" cy="160" r="104" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
-<path d="M58 137a95 95 0 0 1 49-61" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="7" stroke-linecap="round"/>
-<circle cx="150" cy="160" r="85" fill="#fff"/>${binnen}</svg>`;
 const streepjes = weg => [...Array(12).keys()].filter(i => !weg.includes(i)).map(i => `<path d="M150 ${i % 3 ? 84 : 82}v${i % 3 ? 6 : 11}" transform="rotate(${i * 30} 150 160)" stroke="#1c1c1e" stroke-width="${i % 3 ? 3 : 5}" stroke-linecap="round"/>`).join('');
 const jaarpil = (x, y, r, t) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-37" y="-20" width="74" height="40" rx="20" fill="#fff" fill-opacity=".2" stroke="#fff" stroke-opacity=".6"/><text y="7.500" text-anchor="middle" fill="#fff" class="pilt">${t}</text></g>`;
 const gezicht = () => klok(`${streepjes([1, 11])}
@@ -160,7 +149,7 @@ const gezicht = () => klok(`${streepjes([1, 11])}
 <path d="M102 110q14-12 29-5M198 110q-14-12-29-5" stroke="#1c1c1e" stroke-width="6" fill="none" stroke-linecap="round"/>
 <path d="M105 173q45-11 90 0 2 54-45 54t-45-54z" fill="#1c1c1e"/><path d="M112 174q38-7 76 0l-2 13q-36-5-72 0z" fill="#fff"/><path d="M122 216q28-29 56 0-12 11-28 11t-28-11z" fill="#ff5a5f"/>`,
   'Wekker met een lachend gezicht', '-56 12 412 270', jaarpil(6, 74, -13, 1969) + jaarpil(296, 70, 12, 1989) + jaarpil(-4, 206, 9, 1994) + jaarpil(303, 208, -10, 2026));
-const telklok = (f, n) => klok(`<circle cx="150" cy="160" r="67" fill="none" stroke="#1c1c1e" stroke-opacity=".1" stroke-width="15"/><circle id="ring" cx="150" cy="160" r="67" fill="none" stroke-width="15" stroke-linecap="round" pathLength="100" stroke-dasharray="${Math.min(1, f) * 100} 200" transform="rotate(-90 150 160)"/><text id="tel" x="150" y="183" text-anchor="middle">${n}</text>`, 'Aftelklok');
+const telklok = (f, n) => klok(`${ring(Math.min(1, f))}<text id="tel" x="150" y="183" text-anchor="middle">${n}</text>`, 'Aftelklok');
 const punt = (g, st) => { const a = (g - 90) * Math.PI / 180; return [(150 + st * Math.cos(a)).toFixed(1), (160 + st * Math.sin(a)).toFixed(1)]; };
 const draaiklok = () => {
   const n = S.rondes.length, vakken = S.rondes.map((x, i) => {
@@ -312,7 +301,7 @@ const opLijn = (k, nieuw) => `<li${nieuw ? ' class="nieuw"' : ''}><div class="ja
 const geheim = k => isLied(k) ? {...k, t: 'Het liedje', d: ''} : k;
 const speler = k => {
   const binnen = `<span class="aan">${ic('speel')}</span><span><span id="speeltekst">Speel op deze telefoon</span><span class="baan"><i id="baan"></i></span></span>`;
-  return ingesloten ? `<a class="speler" id="speel" href="${h(fragment(k))}" target="_blank" rel="noopener">${binnen}</a>` : `<button class="speler" id="speel" data-a="speel">${binnen}</button>`;
+  return ingesloten ? `<a class="speler" id="speel" href="${h(link(k))}" target="_blank" rel="noopener">${binnen}</a>` : `<button class="speler" id="speel" data-a="speel">${binnen}</button>`;
 };
 const zoekIn = k => encodeURIComponent(k.t + ' ' + k.d);
 const grote = (a, tekst, extra = '') => `<button class="knop wit groot" data-a="${a}" ${extra}>${tekst}</button>`;
@@ -403,7 +392,9 @@ const tegel = (n, kl, k = '') => `<span class="tegel" style="--t:${kl}">${ic(n, 
 const naar = (a, icn, kl, titel, waarde = '', k = '') => `<button type="button" class="rij" data-a="${a}">${tegel(icn, kl, k)}<span>${titel}</span>${waarde ? `<span class="waarde">${waarde}</span>` : ''}${ic('verder', 'st')}</button>`;
 const huis = () => {
   const lopend = S && S.scherm !== 'winst';
-  return `<div class="twee"><header class="held"><div data-a="bel">${gezicht()}</div><h1 tabindex="-1">Ratelklok</h1><p>Raad tegen de klok, leg daarna alles op jaar.</p></header>
+  // Wie op de telefoon in de browser speelt, krijgt bovenaan de tip om er een app van te maken
+  const tip = P.tip && telefoon && !losseApp && !ingesloten;
+  return `${tip ? `<div class="tip"><button data-a="installeer"><img src="icon-180.png" alt="" width="46" height="46"><span>Speel het als app<small>Zet Ratelklok op je beginscherm</small></span></button><button class="weg" data-a="tipweg" aria-label="Deze tip sluiten">${ic('kruis', 'st')}</button></div>` : ''}<div class="twee"><header class="held"><div data-a="bel">${gezicht()}</div><h1 tabindex="-1">Ratelklok</h1><p>Raad tegen de klok, leg daarna alles op jaar.</p></header>
 <form class="opzet" id="opzet">
 ${lopend ? `<button type="button" class="knop wit hervat" data-a="hervat"><span>Verder spelen<small>Ronde ${S.ronde}, beurt van ${h(S.teams[S.beurt].n)}</small></span>${ic('speel')}</button>` : ''}
 <div class="groep"><h2>Teams</h2><div class="lijst">${P.namen.map((n, i) => `<div class="rij"><i class="stip" style="--k:${TINT[i][2]}"></i><input type="text" id="team${i}" aria-label="Naam van team ${i + 1}" maxlength="22" value="${h(n)}" autocomplete="off" enterkeyhint="done">${P.namen.length > 2 ? `<button type="button" class="weg" data-a="weg" data-i="${i}" aria-label="Team ${i + 1} verwijderen">${ic('kruis', 'st')}</button>` : ''}</div>`).join('')}
@@ -460,7 +451,6 @@ let bevestig = null;
 const vraagje = (titel, tekst, ja, nee, doe) => { $('vraag-k').textContent = titel; $('vraag-p').textContent = tekst; $('vraag-ja').textContent = ja; $('vraag-nee').textContent = nee; bevestig = doe; $('vraag').showModal(); };
 
 /* Tekenen */
-const kleur = t => { ['--a', '--b', '--c', '--d'].forEach((v, i) => html.style.setProperty(v, t[i])); document.querySelector('meta[name=theme-color]').content = t[0]; };
 let getekend = false;
 const teken = nieuw => {
   const doe = () => {
@@ -533,7 +523,7 @@ const A = {
   erbij: () => { leesOpzet(); P.namen.push(NAMEN.find(n => !P.namen.includes(n)) || 'Team ' + (P.namen.length + 1)); teken(); $('team' + (P.namen.length - 1)).select(); },
   weg: i => { leesOpzet(); P.namen.splice(i, 1); teken(); },
   bel: (i, b) => { b.classList.remove('hallo'); void b.offsetWidth; b.classList.add('hallo'); for (let j = 0; j < 8; j++) toon(j % 2 ? 1480 : 1180, .06, .08, 'square', j * .07); tril(30); },
-  regels: () => open('regels'), installeer: () => open('installeer'), woorden: () => { leesOpzet(); tekenWoorden(); open('woorden'); }, muziek: () => { tekenMuziek(); open('muziek'); }, eigen: () => { tekenEigen(); open('eigen'); },
+  regels: () => open('regels'), installeer: () => open('installeer'), tipweg: () => { leesOpzet(); P.tip = false; teken(); }, woorden: () => { leesOpzet(); tekenWoorden(); open('woorden'); }, muziek: () => { tekenMuziek(); open('muziek'); }, eigen: () => { tekenEigen(); open('eigen'); },
   eweg: i => { P.eigen.splice(i, 1); tekenEigen(); bewaar(); },
   alles: (i, b) => { const w = b.dataset.w; P[w] = P[w].length ? [] : w === 'zonder' ? GENRES.slice() : TIJDEN.map(t => t[0]); for (const x of $('muziekvel').querySelectorAll(`[name=${w}]`)) x.checked = !P[w].length; telMuziek(); bewaar(); },
   installeerNu: async () => { $('installeer').close(); try { await installatie.prompt(); } catch {} },
@@ -580,7 +570,7 @@ $('rondelijst').innerHTML = SOORTEN.map(x => `<div class="rij">${tegel(RONDES[x]
 /* Installeren, offline werken en een opstartscherm voor de iPhone */
 let installatie = null, werker = null, vers = false;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installatie = e; $('installeerknop').hidden = false; $('stappen-iphone').hidden = $('stappen-android').hidden = true; });
-if (/Android/.test(navigator.userAgent)) { $('stappen-iphone').hidden = true; $('stappen-android').hidden = false; }
+if (telefoon && !appel) { $('stappen-iphone').hidden = true; $('stappen-android').hidden = false; }
 // Staat er een nieuwe versie klaar? Dan pas herladen op het beginscherm, nooit midden in een spel.
 const ververs = () => { if (vers && !document.querySelector('dialog[open]') && document.activeElement?.tagName !== 'INPUT') { vers = false; location.reload(); } };
 if (!ingesloten && 'serviceWorker' in navigator) {

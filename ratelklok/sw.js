@@ -1,8 +1,8 @@
 // Ratelklok zonder internet: alle bestanden staan op het toestel, alleen de liedjes komen van buiten.
 // Verhoog het nummer bij elke wijziging, anders blijven telefoons de oude versie tonen.
 // Deze worker werkt alleen binnen deze map en alleen met de eigen cache.
-const CACHE = 'ratelklok-7';
-const BESTANDEN = ['./', 'lijst.html', 'stijl.css', 'kaarten.js', 'personen.js', 'muziek.js', 'gegevens.js', 'spel.js', 'qrcode.js',
+const CACHE = 'ratelklok-8';
+const BESTANDEN = ['./', 'lijst.html', 'luister.html', 'stijl.css', 'wekker.js', 'kaarten.js', 'personen.js', 'muziek.js', 'gegevens.js', 'spel.js', 'qrcode.js',
   'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(BESTANDEN.map(b => new Request(b, {cache: 'reload'})))).then(() => self.skipWaiting())

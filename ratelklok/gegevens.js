@@ -19,15 +19,6 @@ const TIJDEN = [['Voor 1970', -9999, 1969], ['Jaren 70', 1970, 1979], ['Jaren 80
   ['Jaren 00', 2000, 2009], ['Jaren 10', 2010, 2019], ['2020 tot 2025', 2020, 2025], ['Uit 2026', 2026, 9999]];
 const tijdvak = y => TIJDEN.find(([, van, tot]) => y >= van && y <= tot)[0];
 
-// Van de korte code terug naar het adres bij Apple: 2 tekens voor de server, 22 voor de map, de rest voor het bestand
-const adres = f => {
-  const map = [...atob(f.slice(2, 24).replace(/-/g, '+').replace(/_/g, '/') + '==')].map(x => x.charCodeAt().toString(16).padStart(2, '0')).join('');
-  let nr = 0n;
-  for (const x of f.slice(24)) nr = nr * 36n + BigInt(parseInt(x, 36));
-  return `https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview${parseInt(f.slice(0, 2), 36)}/v4/${map.slice(0, 2)}/${map.slice(2, 4)}/${map.slice(4, 6)}/${
-    map.replace(/(.{8})(.{4})(.{4})(.{4})(.{12})/, '$1-$2-$3-$4-$5')}/mzaf_${nr}.plus.aac.p.m4a`;
-};
 const jaartal = y => y < 0 ? -y + ' v.Chr.' : String(y);
 const veilig = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';');
 const telt = n => n.toLocaleString('nl-NL');
-const icoon = (n, k = '') => `<svg class="ic ${k}" aria-hidden="true"><use href="#i-${n}"/></svg>`;

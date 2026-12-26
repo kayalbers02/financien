@@ -79,7 +79,7 @@ details .in{padding:0 16px 14px}details .in p{max-width:60ch}details .in .rij+p{
 <div class="in">
 <div class="rij"><i class="tegel" style="--t:#bf4408"><svg class="ic" aria-hidden="true"><use href="#i-praat"/></svg></i><span><b>Ratelen</b><small>Eén speler legt woorden uit en het team raadt. Passen mag drie keer. Het woord zelf, een vertaling of het jaartal zeggen mag niet.</small></span></div>
 <div class="rij"><i class="tegel" style="--t:#0a5fc4"><svg class="ic" aria-hidden="true"><use href="#i-mens"/></svg></i><span><b>Wie ben ik?</b><small>De telefoon gaat dwars op het voorhoofd en het team geeft hints. Daarna leg je het geboortejaar of het sterfjaar.</small></span></div>
-<div class="rij"><i class="tegel" style="--t:#c01c52"><svg class="ic" aria-hidden="true"><use href="#i-noot"/></svg></i><span><b>Luisteren</b><small>Je scant de QR-code en hoort een stukje van 30 seconden. Weet je ook titel en artiest, dan verdien je een ster.</small></span></div>
+<div class="rij"><i class="tegel" style="--t:#c01c52"><svg class="ic" aria-hidden="true"><use href="#i-noot"/></svg></i><span><b>Luisteren</b><small>Je scant de QR‑code en hoort een stukje van 30 seconden. Weet je ook titel en artiest, dan verdien je een ster.</small></span></div>
 </div></details>
 <details><summary class="rij"><span>Welke mix je krijgt</span><svg class="ic st" aria-hidden="true"><use href="#i-verder"/></svg></summary>
 <div class="in">
@@ -104,6 +104,7 @@ details .in{padding:0 16px 14px}details .in p{max-width:60ch}details .in .rij+p{
 <button class="breed stil" id="meer" hidden>Toon meer</button>
 </section>
 </main>
+<script src="wekker.js"></script>
 <script src="kaarten.js"></script>
 <script src="personen.js"></script>
 <script src="muziek.js"></script>
@@ -123,7 +124,7 @@ const SOORT = {
     regel: k => k.w, klein: k => `Geboren in ${jaartal(k.g)}${k.o === null ? '' : `, overleden in ${jaartal(k.o)}`}, ${k.m}`},
 };
 const orde = new Intl.Collator('nl');
-// In claude.ai mag de pagina zelf geen geluid ophalen. Daar opent het fragment in een nieuw tabblad.
+// In claude.ai mag de pagina zelf geen geluid ophalen. Daar opent de luisterpagina in een nieuw tabblad.
 const elders = !!window.claude;
 let nu, lijst = [], klaar = 0;
 const gekozen = {vak: '', niveau: '', tijd: ''};
@@ -169,7 +170,7 @@ function filter() {
   if ($('blad').getBoundingClientRect().top < 0) $('blad').scrollIntoView();
 }
 const knop = k => !k.f ? '' : elders
-  ? `<a class="speel" href="${adres(k.f)}" target="_blank" rel="noopener" aria-label="Luister naar ${h(k.t)}">${ic('speel')}</a>`
+  ? `<a class="speel" href="${luisterlink(k.f)}" target="_blank" rel="noopener" aria-label="Luister naar ${h(k.t)}">${ic('speel')}</a>`
   : `<button class="speel" data-f="${h(k.f)}" aria-pressed="false" aria-label="Luister naar ${h(k.t)}">${ic('speel')}${ic('stop')}</button>`;
 function meer() {
   const deel = lijst.slice(klaar, klaar += STAP);
