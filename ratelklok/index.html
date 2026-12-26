@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ratelklok</title>
-<meta name="claude:search" content="Ratelklok is een Nederlands partyspel voor twee tot zes teams op één telefoon. Je legt makkelijke begrippen uit tegen de klok, scant een QR-code om een muziekfragment te horen en legt alles op jaartal in je eigen tijdlijn. Met woordkaarten, 150 liedjes en eigen kaarten. Tomaatrood met een ratelende wekker; een woordspel, muziekquiz en tijdlijnspel in één.">
+<meta name="claude:search" content="Ratelklok is een Nederlands partyspel voor twee tot zes teams op één telefoon. Een draaiende klok kiest je ronde: woorden uitleggen, een liedje scannen via QR-code, of een persoon raden met de telefoon op je voorhoofd. Daarna leg je alles op jaartal in je tijdlijn. Met makkelijke, moeilijke en eigen kaarten. Tomaatrood met een ratelende wekker; een woordspel, muziekquiz en tijdlijnspel in één.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ff6242">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -62,6 +62,8 @@ input[type=text],input[type=number]{width:100%;min-height:48px;border:0;border-r
 .stand .nu{font-weight:800;text-decoration:underline;text-underline-offset:3px}
 /* uitleggen */
 .wek{display:flex;justify-content:center}.wek svg{width:min(56vw,250px)}
+.midden>.wek{width:100%}.midden>.wek svg{width:min(80vw,310px)}
+.uitleg>.wek svg{width:min(56vw,250px)}
 .ratel .wek{animation:ratel .12s linear infinite alternate}
 @keyframes ratel{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
 @media(prefers-reduced-motion:reduce){.ratel .wek{animation:none}}
@@ -97,7 +99,21 @@ input[type=text],input[type=number]{width:100%;min-height:48px;border:0;border-r
 .qr{background:#fff;border-radius:22px;padding:14px;width:min(100%,320px);box-shadow:0 7px 0 #2c0d2230}.qr svg{display:block;width:100%;height:auto}
 .knop{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 18px;border-radius:14px;background:var(--kaart);color:var(--ink);font-weight:800;text-decoration:none}
 [aria-pressed=true].ster{background:var(--ink);color:#fff}
-dialog{border:0;border-radius:22px;padding:22px;width:min(560px,calc(100vw - 32px));max-height:88vh;background:var(--kaart);color:var(--ink)}
+.vraag{display:block;font-weight:800;font-size:18px;line-height:1.3;margin-top:2px}
+.stappen{width:100%;text-align:left;background:var(--kaart);border-radius:22px;padding:18px 20px 18px 42px;margin:0;display:grid;gap:10px;box-shadow:0 7px 0 #2c0d2230}
+.stappen li::marker{font-weight:800}
+.let{font-weight:800;border:3px solid var(--ink);border-radius:18px;padding:12px 16px;width:100%;max-width:none!important}
+.richting{display:block;padding-left:72px;font-weight:800;font-size:15px}
+.duo{display:flex;gap:8px;justify-content:center;margin-top:10px}.duo button{flex:1;border:2px solid var(--ink)}.duo [aria-pressed=true]{background:var(--ink);color:#fff}
+#wijzer{transform-origin:150px 134px}
+.hoofd{position:fixed;top:0;left:0;width:100vw;height:100vh;height:100dvh;background:var(--bg);display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:14px 22px;z-index:5;text-align:center}
+@media(orientation:portrait){.hoofd{left:100%;width:100vh;width:100dvh;height:100vw;transform-origin:0 0;transform:rotate(90deg)}}
+.hoofd .naam{align-self:center;font:400 var(--maat)/1.02 var(--kop);text-wrap:balance}
+.hoofd .naam small{display:block;font:700 20px/1.3 Figtree,sans-serif;margin-top:8px}
+.hoofd .klokje{font:400 34px/1 var(--kop)}
+.hoofd .knoppen{display:flex;gap:12px}.hoofd .knoppen button{flex:1;min-height:58px;font-size:19px}.hoofd .goed{background:var(--ink);color:#fff}
+#flits{position:fixed;inset:0;z-index:9;pointer-events:none;opacity:0}
+dialog ul{margin:4px 0 0;padding-left:20px}dialog{border:0;border-radius:22px;padding:22px;width:min(560px,calc(100vw - 32px));max-height:88vh;background:var(--kaart);color:var(--ink)}
 dialog::backdrop{background:#2c0d22b8}
 dialog h2{font-size:28px;margin-bottom:12px}dialog p,dialog ol{margin:0 0 12px}dialog ol{padding-left:22px}dialog li{margin-bottom:8px}
 dialog input[type]{background:#fff;border:2px solid var(--ink);margin:4px 0 12px}
@@ -108,19 +124,24 @@ dialog .eigen{list-style:none;padding:0}dialog .eigen li{display:flex;justify-co
 </head>
 <body>
 <main id="app"></main>
+<div id="flits" aria-hidden="true"></div>
 
 <dialog id="regels" aria-labelledby="rk">
 <h2 id="rk">Zo speel je het</h2>
+<p>Verzamel als eerste team genoeg kaarten in jullie tijdlijn. Een beurt gaat zo:</p>
 <ol>
-<li><b>Ratelen.</b> Eén speler legt begrippen uit, het eigen team raadt. Maximaal vijf kaarten per beurt, en je mag twee keer passen.</li>
-<li><b>Niet zeggen:</b> het begrip of een deel ervan, een vertaling, en het jaartal.</li>
-<li><b>Luisteren.</b> Scan de QR-code met een andere telefoon en je hoort een liedje. In welk jaar kwam het uit?</li>
-<li><b>Leggen.</b> Elke geraden kaart en elk liedje leg je op de goede plek in jullie tijdlijn. Pas daarna zie je het jaar.</li>
-<li><b>Kapen.</b> Ligt een kaart fout? Dan mag het volgende team hem in de eigen tijdlijn proberen te leggen.</li>
-<li><b>Sterren.</b> Weet je ook de titel en de artiest? Dan krijg je een ster. Met een ster ruil je een liedje dat je niet kent voor een ander.</li>
-<li><b>Winnen.</b> Wie na een volle ronde het doel heeft gehaald en de meeste kaarten heeft, wint. Bij gelijkspel volgt een extra ronde.</li>
+<li><b>Draai de klok.</b> De wijzer kiest welke ronde jullie spelen.</li>
+<li><b>Speel de ronde.</b>
+<ul><li><b>Ratelen:</b> één speler legt woorden uit, het team raadt.</li>
+<li><b>Wie ben ik?</b> Eén speler houdt de telefoon op het voorhoofd en raadt welke persoon erop staat. Het team geeft hints.</li>
+<li><b>Luisteren:</b> scan de QR-code met een andere telefoon en luister naar een liedje.</li></ul></li>
+<li><b>Kies drie kaarten.</b> Meer dan drie geraden? Kies de drie waarvan jullie het jaar het best weten.</li>
+<li><b>Leg ze op de tijdlijn.</b> Op elke kaart staat precies welk jaar je zoekt, bijvoorbeeld: in welk jaar kwam de film uit? Boven is vroeger, onder is later.</li>
 </ol>
-<p>Kaarten uit hetzelfde jaar mogen in elke volgorde liggen.</p>
+<p><b>Wie ben ik?</b> Leeft de persoon niet meer? Dan kiezen jullie zelf of je het geboortejaar of het sterfjaar legt.</p>
+<p><b>Kapen.</b> Ligt een kaart fout? Dan mag het volgende team hem in de eigen tijdlijn leggen.</p>
+<p><b>Sterren.</b> Weet je bij een liedje ook titel en artiest, dan krijg je een ster. Daarmee ruil je later een liedje dat je niet kent.</p>
+<p><b>Winnen.</b> Wie na een volle ronde het doel heeft gehaald en de meeste kaarten heeft, wint. Bij gelijkspel volgt een extra ronde. Kaarten uit hetzelfde jaar mogen in elke volgorde liggen.</p>
 <div class="rij"><button data-a="dicht">Begrepen</button></div>
 </dialog>
 
@@ -129,7 +150,7 @@ dialog .eigen{list-style:none;padding:0}dialog .eigen li{display:flex;justify-co
 <p>Voeg gebeurtenissen van je familie of vrienden toe, zoals een geboorte of vakantie. Ze blijven op dit apparaat.</p>
 <form id="eform">
 <label for="e-t">Begrip</label><input type="text" id="e-t" maxlength="60" required autocomplete="off">
-<label for="e-d">Toelichting (mag leeg)</label><input type="text" id="e-d" maxlength="80" autocomplete="off">
+<label for="e-d">Wat gebeurde er? (mag leeg)</label><input type="text" id="e-d" maxlength="80" autocomplete="off">
 <label for="e-y">Jaar</label><input type="number" id="e-y" min="-3000" max="2100" step="1" required inputmode="numeric">
 <div class="rij"><button>Kaart toevoegen</button><button type="button" class="stil" data-a="dicht">Klaar</button></div>
 </form>
@@ -143,6 +164,7 @@ dialog .eigen{list-style:none;padding:0}dialog .eigen li{display:flex;justify-co
 </dialog>
 
 <script src="kaarten.js"></script>
+<script src="personen.js"></script>
 <script src="muziek.js"></script>
 <script src="qrcode.js"></script>
 <script>
@@ -151,27 +173,42 @@ const $=i=>document.getElementById(i), app=$('app');
 const h=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const KLEUR=['#8fe3cb','#ffd64a','#c9b8ff','#8ed1ff','#ffb5d2','#cfea74'];
 const NAMEN=['De Kletskousen','Radio Ratel','De Kwebbels','Snelle Jaren','De Flapuiten','Tikkende Tantes'];
-const MAX=5, PASSEN=2, SLEUTEL='ratelklok-v1';
+const MAX=5, PASSEN=3, LEG=3, SLEUTEL='ratelklok-v1';
 const basis=[];
-for(const [c,t] of Object.entries(KAARTEN)) for(const r of t.trim().split('\n')){const [a,d,y]=r.split('|');basis.push({c,t:a,d,y:+y})}
-const CATS=[...Object.keys(KAARTEN),'Eigen kaarten'];
-const liedjes=MUZIEK.map(([t,d,y,u])=>({c:'Muziek',t,d,y,u}));
-const MODI=[['mix','Woorden en muziek'],['woorden','Alleen woorden'],['muziek','Alleen muziek']];
+for(const [m,O] of [['makkelijk',KAARTEN],['moeilijk',MOEILIJK]]) for(const [c,t] of Object.entries(O)) for(const r of t.trim().split('\n')){const [a,d,v,y]=r.split('|');basis.push({c,t:a,d,v,y:+y,m})}
+const CATS=[...Object.keys(KAARTEN),'Eigen kaarten'], WIE='Wie ben ik?';
+const mensen=Object.entries(PERSONEN).flatMap(([m,t])=>t.trim().split('\n').map(r=>{const [n,w,g,o]=r.split('|');return {c:WIE,t:n,w,g:+g,o:o?+o:null,m}}));
+// Alleen liedjes met een fragment, want een zoeklink naar Spotify verklapt de titel
+const liedjes=MUZIEK.filter(m=>m[3]).map(([t,d,y,u])=>({c:'Muziek',t,d,y,u,v:'kwam dit liedje uit'}));
+const NIVEAUS=[['makkelijk','Makkelijk'],['gemengd','Gemengd'],['moeilijk','Moeilijk']];
+// De drie rondes die de klok kan kiezen, met uitleg en waar je bij het leggen op moet letten
+const RONDES={
+woord:{n:'Ratelen',kl:'#ff6242',stap:['Geef de telefoon aan één speler. Die legt de woorden uit.','Zeg niet het woord zelf, geen vertaling en geen jaartal.','Het team raadt. Tik op Geraden of Pas.'],let:'Onthoud bij elk woord wanneer het gebeurde. Dat jaar zoek je straks.'},
+wie:{n:WIE,kl:'#ffb5d2',stap:['Eén speler houdt de telefoon dwars op het voorhoofd, met het scherm naar het team.','Het team geeft hints, zonder de naam te noemen.','Goed geraden? Kantel het scherm naar de vloer. Passen? Kantel het naar het plafond.','Reageert kantelen niet? Dan tikt een teamgenoot op de knoppen.'],let:'Straks zoek je het jaar waarin de persoon is geboren of overleden.'},
+muziek:{n:'Luisteren',kl:'#ffd64a',stap:['Pak een tweede telefoon en scan de QR-code.','Luister samen naar het liedje.','Jullie krijgen twee liedjes achter elkaar.'],let:'Je zoekt het jaar waarin het liedje voor het eerst uitkwam.'}};
+const SOORTEN=Object.keys(RONDES);
 
 // P = voorkeuren, S = lopend spel (null als er geen is), thuis = toon het beginscherm
-let P={namen:NAMEN.slice(0,2),sec:30,doel:10,kaap:true,geluid:true,cats:CATS.slice(),modus:'mix',eigen:[],gezien:[]}, S=null, thuis=true, fout='';
+let P={namen:NAMEN.slice(0,2),sec:30,doel:10,kaap:true,geluid:true,cats:CATS.slice(),niveau:'moeilijk',rondes:SOORTEN.slice(),eigen:[],gezien:[]}, S=null, thuis=true, fout='';
 const pak=()=>({P,S,thuis});
 const zet=d=>{if(!d)return;P={...P,...d.P};S=d.S||null;
  // Bewaarde spellen van de eerste versie: oude categorieën en ontbrekende velden omzetten
  for(const o of [P,S])if(o){o.cats=o.cats.filter(c=>CATS.includes(c));if(!o.cats.some(c=>c!=='Eigen kaarten'))o.cats=CATS.slice()}
- if(S){S.modus??='woorden';S.liedjes??=[];for(const t of S.teams)t.ster??=0}
- thuis=d.thuis??true;if(S?.scherm==='uitleg')pauze()};
+ // Tweede versie: 'modus' werd een keuze uit rondes
+ if(d.P?.modus&&!d.P.rondes)P.rondes={woorden:['woord'],muziek:['muziek']}[d.P.modus]||SOORTEN.slice();
+ if(S){S.liedjes??=[];S.mensen??=[];S.niveau??='gemengd';S.soort??='woord';S.rondes??=P.rondes;for(const t of S.teams)t.ster??=0}
+ thuis=d.thuis??true;if(loopt())pauze()};
+const loopt=()=>S?.scherm==='uitleg'||S?.scherm==='hoofd';
 const bewaar=()=>{try{localStorage.setItem(SLEUTEL,JSON.stringify(pak()))}catch{}};
 
 const sleutel=k=>k.c+'|'+k.t;
 const jaar=y=>y<0?-y+' v.Chr.':String(y);
 const schud=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const alle=cats=>[...basis,...P.eigen.map(k=>({...k,c:'Eigen kaarten'}))].filter(k=>cats.includes(k.c));
+const past2=(k,n)=>n==='gemengd'||!k.m||k.m===n;
+const alle=(cats,n)=>[...basis,...P.eigen.map(k=>({...k,c:'Eigen kaarten',v:k.d?'was dit':'gebeurde dit'}))].filter(k=>cats.includes(k.c)&&past2(k,n));
+const isWie=k=>k?.c===WIE, isLied=k=>k?.c==='Muziek';
+const vraag=k=>isWie(k)&&!k.v?(k.o?'Geboortejaar of sterfjaar: jullie kiezen':'In welk jaar is deze persoon geboren?'):k.c==='Eigen kaarten'&&k.d?`${k.d}. In welk jaar was dit?`:`In welk jaar ${k.v||'was dit'}?`;
+const kiesJaar=(k,dood)=>{k.dood=dood;k.y=dood?k.o:k.g;k.d=dood?'Overleden':'Geboren';k.v=dood?'is deze persoon overleden':'is deze persoon geboren';return k};
 const spotify=k=>'https://open.spotify.com/search/'+encodeURIComponent(k.t+' '+k.d);
 const kaarten=n=>n+(n===1?' kaart':' kaarten');
 
@@ -203,15 +240,15 @@ const gezicht=()=>klok('#8fe3cb','#5cc4a8',`${streep.replace(/<path[^>]*rotate\(
 const telklok=(f,n)=>klok('#ff6242','#d9432a',`<circle id="taart" cx="150" cy="134" r="35" fill="none" stroke="${KLEUR[actief().k]}" stroke-width="70" pathLength="100" stroke-dasharray="${f*100} 100" transform="rotate(-90 150 134)"/>${streep}<circle cx="150" cy="134" r="41" fill="#fffaf6"/><text id="tel" x="150" y="152" text-anchor="middle" font-family="Bowlby One,Arial Black,sans-serif" font-size="50" fill="#2c0d22">${n}</text>`);
 
 /* Spelverloop */
+const draaiklok=()=>{const r=S.rondes,n=r.length,pt=(g,st)=>{const a=(g-90)*Math.PI/180;return (150+st*Math.cos(a)).toFixed(1)+' '+(134+st*Math.sin(a)).toFixed(1)};
+ return klok('#fffaf6','#ecd9cf',r.map((x,i)=>{const a=i*360/n,b=(i+1)*360/n,m=(a+b)/2,[tx,ty]=pt(m,n===2?38:42).split(' ');return `<path d="M150 134L${pt(a,72)}A72 72 0 ${b-a>180?1:0} 1 ${pt(b,72)}Z" fill="${RONDES[x].kl}" stroke="#2c0d22" stroke-width="3"/><text x="${tx}" y="${+ty+4}" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="13" fill="#2c0d22">${x==='wie'?'Wie ben':RONDES[x].n}</text>${x==='wie'?`<text x="${tx}" y="${+ty+18}" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="13" fill="#2c0d22">ik?</text>`:''}`}).join('')+'<g id="wijzer"><path d="M150 134V76" stroke="#2c0d22" stroke-width="7" stroke-linecap="round"/><path d="M150 64l-10 17h20z" fill="#2c0d22"/></g><circle cx="150" cy="134" r="9" fill="#2c0d22"/>')};
 const actief=()=>S.teams[S.dief??S.beurt];
 const score=t=>t.lijn.length;
-const trek=()=>{
- if(!S.stapel.length){const bezet=new Set([...S.teams.flatMap(t=>t.lijn),...S.praat.map(p=>p.k)].map(sleutel));S.stapel=schud(alle(S.cats).filter(k=>!bezet.has(sleutel(k))))}
- const k=S.stapel.pop()||null;if(k){const s=sleutel(k);P.gezien=P.gezien.filter(x=>x!==s);P.gezien.push(s)}return k};
-const trekLied=()=>{
- if(!S.liedjes.length){const bezet=new Set(S.teams.flatMap(t=>t.lijn).map(sleutel));S.liedjes=schud(liedjes.filter(k=>!bezet.has(sleutel(k))))}
- const k=S.liedjes.pop()||null;if(k){const s=sleutel(k);P.gezien=P.gezien.filter(x=>x!==s);P.gezien.push(s)}return k};
-const isLied=k=>k?.c==='Muziek';
+const STAPEL={woord:'stapel',wie:'mensen',muziek:'liedjes'};
+const bron=(soort,o)=>soort==='woord'?alle(o.cats,o.niveau):soort==='wie'?mensen.filter(k=>past2(k,o.niveau)):liedjes;
+const trek=(soort=S.soort)=>{const st=STAPEL[soort];
+ if(!S[st].length){const bezet=new Set([...S.teams.flatMap(t=>t.lijn),...S.praat.map(p=>p.k),...S.rij].map(sleutel));S[st]=schud(bron(soort,S).filter(k=>!bezet.has(sleutel(k))))}
+ const k=S[st].pop();if(!k)return null;const s=sleutel(k);P.gezien=P.gezien.filter(x=>x!==s);P.gezien.push(s);return {...k}};
 /* QR-code: opent het fragment zelf, zodat de titel niet in beeld komt */
 const qr=k=>{const q=qrcode(0,'M');q.addData(k.u||spotify(k));q.make();const n=q.getModuleCount();let d='';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))d+=`M${x+4} ${y+4}h1v1h-1z`;
  return `<svg viewBox="0 0 ${n+8} ${n+8}" role="img" aria-label="QR-code naar het liedje" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#000"/></svg>`};
@@ -219,23 +256,46 @@ const geluidje=new Audio();geluidje.onended=()=>{const b=$('speel');if(b)b.textC
 const stil=()=>{geluidje.pause()};
 const start=()=>{
  leesOpzet();
- const pot=alle(P.cats), nodig=P.namen.length*(P.doel+2);
- if(P.modus!=='muziek'&&pot.length<nodig){fout=pot.length?`Je keuze levert ${kaarten(pot.length)} op en dit spel heeft er minstens ${nodig} nodig. Kies er een categorie bij.`:'Kies minstens één categorie.';return teken()}
+ if(!P.rondes.length){fout='Kies minstens één ronde.';return teken()}
+ const pot=alle(P.cats,P.niveau), nodig=P.namen.length*(P.doel+2);
+ if(P.rondes.includes('woord')&&pot.length<nodig){fout=pot.length?`Je keuze levert ${kaarten(pot.length)} op en dit spel heeft er minstens ${nodig} nodig. Kies er een categorie bij.`:'Kies minstens één categorie.';return teken()}
  fout='';
  const oud=new Set(P.gezien);
- S={scherm:'klaar',teams:P.namen.map((n,k)=>({n:n.trim()||NAMEN[k],k,lijn:[],ster:0})),modus:P.modus,sec:P.sec,doel:P.doel,kaap:P.kaap,cats:P.cats.slice(),beurt:0,ronde:1,praat:[],rij:[],dief:null,plek:null,winst:0};
- S.stapel=[...schud(pot.filter(k=>oud.has(sleutel(k)))),...schud(pot.filter(k=>!oud.has(sleutel(k))))];
- S.liedjes=[...schud(liedjes.filter(k=>oud.has(sleutel(k)))),...schud(liedjes.filter(k=>!oud.has(sleutel(k))))];
- for(const t of S.teams)t.lijn=[S.modus==='muziek'?trekLied():trek()];
+ S={scherm:'klaar',teams:P.namen.map((n,k)=>({n:n.trim()||NAMEN[k],k,lijn:[],ster:0})),rondes:P.rondes.slice(),niveau:P.niveau,soort:P.rondes[0],vorig:{},sec:P.sec,doel:P.doel,kaap:P.kaap,cats:P.cats.slice(),beurt:0,ronde:1,praat:[],rij:[],dief:null,plek:null,winst:0};
+ for(const x of SOORTEN){const l=bron(x,S);S[STAPEL[x]]=[...schud(l.filter(k=>oud.has(sleutel(k)))),...schud(l.filter(k=>!oud.has(sleutel(k))))]}
+ for(const t of S.teams){const k=trek(S.rondes[0]);t.lijn=[isWie(k)?kiesJaar(k,false):k]}
  thuis=false;teken(true)};
-const begin=()=>{S.praat=[];if(S.modus==='muziek')return naarLeggen();S.passen=PASSEN;S.over=S.sec*1000;S.nu=trek();S.scherm='uitleg';S.eind=Date.now()+S.over;S.pauze=false;wakker(true);toon(880,.1);teken(true)};
+// De klok kiest een ronde, liefst een andere dan de vorige beurt van dit team
+let draait=false;
+const draai=()=>{if(draait)return;const v=S.vorig?.[S.beurt],keus=S.rondes.length>1?S.rondes.filter(x=>x!==v):S.rondes;
+ S.soort=keus[Math.random()*keus.length|0];(S.vorig??={})[S.beurt]=S.soort;
+ const klaar=()=>{draait=false;if(thuis||!S)return;S.scherm='ronde';teken(true)};
+ const w=$('wijzer'),n=S.rondes.length;if(!w||n<2||matchMedia('(prefers-reduced-motion:reduce)').matches)return klaar();
+ draait=true;app.querySelector('[data-a=draai]').disabled=true;
+ const doel=1440+(S.rondes.indexOf(S.soort)+.25+Math.random()*.5)*360/n;
+ for(let i=0;i<16;i++)toon(700+i*20,.03,.08,'square',1.7*(1-Math.sqrt(1-i/16)));
+ w.animate([{transform:'rotate(0deg)'},{transform:`rotate(${doel}deg)`}],{duration:1900,easing:'cubic-bezier(.15,.7,.2,1)',fill:'forwards'}).finished.then(()=>setTimeout(klaar,500),klaar)};
+const begin=async()=>{S.praat=[];S.rij=[];
+ if(S.soort==='muziek'){S.rij=[trek(),trek()].filter(Boolean);return naarLeggen()}
+ const wie=S.soort==='wie';if(wie)await magKantelen();
+ S.passen=wie?99:PASSEN;S.nu=trek();S.over=S.sec*1000+(wie?4000:0);S.scherm=wie?'hoofd':'uitleg';S.eind=Date.now()+S.over;S.pauze=false;wakker(true);toon(880,.1);teken(true)};
+/* Kantelen: de stand van het scherm ten opzichte van de vloer. 1 = scherm naar plafond, -1 = naar vloer, 0 = rechtop */
+let paraat=false;
+const magKantelen=async()=>{paraat=false;try{await window.DeviceOrientationEvent?.requestPermission?.()}catch{}};
+addEventListener('deviceorientation',e=>{if(e.beta==null||thuis||S?.scherm!=='hoofd'||S.pauze||S.over>S.sec*1000){paraat=false;return}
+ const r=Math.PI/180,stand=Math.cos(e.beta*r)*Math.cos(e.gamma*r);
+ if(Math.abs(stand)<.35)paraat=true;else if(paraat&&Math.abs(stand)>.7){paraat=false;klaarMet(stand<0)}});
+const flits=ok=>{const f=$('flits');f.style.background=ok?'#fffaf6':'#2c0d22';f.animate([{opacity:.9},{opacity:0}],{duration:450});try{navigator.vibrate?.(ok?120:[50,60,50])}catch{}};
 const pauze=()=>{if(S.pauze)return;S.over=Math.max(0,Math.min(S.over,S.eind-Date.now()));S.pauze=true};
 const verder=()=>{S.eind=Date.now()+S.over;S.pauze=false;teken()};
-const klaarMet=ok=>{S.praat.push({k:S.nu,ok});if(!ok)S.passen--;toon(ok?1040:300,.08,.16,'triangle');
+const klaarMet=ok=>{if(S.scherm==='hoofd')flits(ok);S.praat.push({k:S.nu,ok});if(!ok)S.passen--;toon(ok?1040:300,.08,.16,'triangle');
  S.nu=S.praat.filter(p=>p.ok).length<MAX?trek():null;S.nu?teken():stopUitleg()};
 const stopUitleg=()=>{if(S.nu)S.praat.push({k:S.nu,ok:false,laat:true});S.nu=null;S.scherm='check';wekker();wakker(false);teken(true)};
-const naarLeggen=()=>{S.rij=S.praat.filter(p=>p.ok).map(p=>p.k);if(S.modus!=='woorden'){const l=trekLied();if(l)S.rij.push(l)}S.totaal=S.rij.length;S.winst=0;volgende()};
-const volgende=()=>{stil();S.dief=null;S.plek=null;S.ster=false;S.nu=S.rij.shift()||null;if(S.nu){S.scherm=isLied(S.nu)?'luister':'leg';teken(true)}else{S.scherm='einde';teken(true)}};
+const naarLeggen=()=>{
+ if(S.soort!=='muziek'){S.rij=S.praat.filter(p=>p.ok).map(p=>p.k);if(S.rij.length>LEG){S.kies=[];S.scherm='kies';return teken(true)}}
+ S.totaal=S.rij.length;S.winst=0;volgende()};
+const gekozen=()=>{S.rij=S.rij.filter((_,i)=>S.kies.includes(i));S.totaal=S.rij.length;S.winst=0;volgende()};
+const volgende=()=>{stil();S.dief=null;S.plek=null;S.ster=false;S.nu=S.rij.shift()||null;if(S.nu){if(isWie(S.nu))kiesJaar(S.nu,false);S.scherm=isLied(S.nu)?'luister':'leg';teken(true)}else{S.scherm='einde';teken(true)}};
 const past=(l,i,y)=>(i===0||l[i-1].y<=y)&&(i===l.length||y<=l[i].y);
 const legVast=()=>{
  const t=actief(),i=S.plek;
@@ -250,19 +310,28 @@ const kop=()=>`<div class="top"><b>${h(actief().n)}</b><button class="tekst" dat
 const stand=()=>{const max=Math.max(S.doel,...S.teams.map(score));return `<ul class="stand" aria-label="Tussenstand">${S.teams.map((t,i)=>`<li><span class="${i===S.beurt&&S.scherm!=='winst'?'nu':''}">${h(t.n)}</span><span>${t.ster?t.ster+(t.ster===1?' ster, ':' sterren, '):''}${score(t)} van ${S.doel}</span><i><i style="width:${score(t)/max*100}%"></i></i></li>`).join('')}</ul>`};
 const rij=(k,nieuw)=>`<li class="${nieuw?'nieuw':''}"><div class="jaar"><b class="${k.y<0?'lang':''}">${jaar(k.y)}</b><span>${h(k.t)}<small>${h(k.d)}</small></span></div></li>`;
 const luister=k=>isLied(k)?`<a href="${spotify(k)}" target="_blank" rel="noopener">Luister op Spotify</a>`:'';
-const geheim=k=>isLied(k)?{...k,t:'Het liedje',d:'Titel en artiest zie je zo meteen'}:k;
+const geheim=k=>isLied(k)?{...k,t:'Het liedje',d:''}:k;
 const T={
-klaar:()=>{const extra=S.beurt===0&&S.ronde>1&&Math.max(...S.teams.map(score))>=S.doel;return kop()+`<div class="midden"><h2 tabindex="-1">${h(actief().n)} is aan de beurt</h2>
- <p>${extra?'Gelijkspel, dus er komt een extra ronde. ':''}${S.modus==='muziek'?'Pak een tweede telefoon erbij om de QR-code te scannen.':'Geef de telefoon aan de speler die gaat uitleggen. De rest van het team raadt.'+(S.modus==='mix'?' Daarna volgt een liedje.':'')}</p>${stand()}</div>
- <div class="bar"><button class="groot" data-a="begin">${S.modus==='muziek'?'Naar het liedje':`Start de klok: ${S.sec} seconden`}</button></div>`},
+klaar:()=>{const extra=S.beurt===0&&S.ronde>1&&Math.max(...S.teams.map(score))>=S.doel,een=S.rondes.length===1;return kop()+`<div class="midden"><h2 tabindex="-1">${h(actief().n)} is aan de beurt</h2>
+ ${extra?'<p>Gelijkspel, dus er komt een extra ronde.</p>':''}${een?'':`<div class="wek">${draaiklok()}</div>`}${stand()}</div>
+ <div class="bar"><button class="groot" data-a="draai">${een?'Naar de ronde':'Draai de klok'}</button></div>`},
+ronde:()=>{const x=RONDES[S.soort];return kop()+`<div class="midden"><h2 tabindex="-1">${x.n}</h2><ol class="stappen">${x.stap.map(t=>`<li>${t}</li>`).join('')}</ol><p class="let">${x.let}</p></div>
+ <div class="bar"><button class="groot" data-a="begin">${S.soort==='muziek'?'Naar het eerste liedje':`Start: ${S.sec} seconden`}</button></div>`},
+hoofd:()=>{const tel=S.over>S.sec*1000,n=Math.ceil((S.over-(tel?S.sec*1000:0))/1000),lang=Math.max(...S.nu.t.split(' ').map(w=>w.length));
+ return `<div class="hoofd" style="--maat:min(${(tel||S.pauze?9:Math.min(15,118/lang)).toFixed(1)}vmax,24vmin)"><div class="top"><span class="klokje" id="tel">${tel?'':n}</span><button data-a="${S.pauze?'verder':'pauze'}">${S.pauze?'Verder':'Pauze'}</button></div>
+ <div class="naam" tabindex="-1">${S.pauze?'Pauze':tel?`Zet op je voorhoofd<div id="af">${n}</div>`:`${h(S.nu.t)}<small>${h(S.nu.w)}</small>`}</div>
+ <div class="knoppen">${S.pauze||tel?'':'<button data-a="pas">Pas</button><button class="goed" data-a="goed">Geraden</button>'}</div></div>`},
+kies:()=>kop()+`<h2 tabindex="-1">Kies drie kaarten</h2><p style="margin-top:8px">Van welke drie weten jullie het jaar het best? Alleen die leg je op de tijdlijn.</p>
+ <ul class="lijst">${S.rij.map((k,i)=>`<li><button data-a="kiesk" data-i="${i}" aria-pressed="${S.kies.includes(i)}"><span>${h(k.t)}<small>${h(vraag(k))}</small></span><span>${S.kies.includes(i)?'Gekozen':'Kies'}</span></button></li>`).join('')}</ul>
+ <div class="bar"><button class="groot" data-a="gekozen" ${S.kies.length===LEG?'':'disabled'}>${S.kies.length===LEG?'Naar de tijdlijn':`Nog ${LEG-S.kies.length} kiezen`}</button></div>`,
 uitleg:()=>{const n=S.praat.filter(p=>p.ok).length;return `<div class="top"><span class="pips" role="img" aria-label="${n} van ${MAX} geraden">${[...Array(MAX)].map((_,i)=>`<i class="${i<n?'aan':''}"></i>`).join('')}</span><button data-a="${S.pauze?'verder':'pauze'}">${S.pauze?'Verder':'Pauze'}</button></div>
  <div class="uitleg midden"><div class="wek">${telklok(S.over/S.sec/1000,Math.ceil(S.over/1000))}</div>
  <div class="kaart">${S.pauze?'<strong>Pauze</strong><span>De kaart is verborgen en de klok staat stil.</span>':`<small>${h(S.nu.c)}</small><strong>${h(S.nu.t)}</strong><span>${h(S.nu.d)}</span>`}</div></div>
  <div class="bar">${S.pauze?'<button class="groot" data-a="verder">Verder spelen</button>':`<button class="pas" data-a="pas" ${S.passen?'':'disabled'}>Pas (${S.passen})</button><button class="goed" data-a="goed">Geraden</button>`}</div>`},
 check:()=>{const n=S.praat.filter(p=>p.ok).length;return kop()+`<h2 tabindex="-1">${n?kaarten(n)+' geraden':'Niets geraden'}</h2><p style="margin-top:8px">Klopt dit? Tik op een kaart om hem aan te passen.</p>
- <ul class="lijst">${S.praat.map((p,i)=>`<li><button data-a="wissel" data-i="${i}" aria-pressed="${p.ok}"><span>${h(p.k.t)}<small>${h(p.k.d)}</small></span><span>${p.ok?'Geraden':p.laat?'Te laat':'Niet geraden'}</span></button></li>`).join('')}</ul>
- <div class="bar"><button class="groot" data-a="leggen">${n?'Naar de tijdlijn':S.modus==='mix'?'Naar het liedje':'Verder'}</button></div>`},
-luister:()=>{const k=S.nu,t=S.teams[S.beurt];return kop()+`<div class="midden"><h2 tabindex="-1">Scan en luister</h2><p>Scan de code met een andere telefoon en druk op afspelen. In welk jaar kwam dit liedje uit?</p>
+ <ul class="lijst">${S.praat.map((p,i)=>`<li><button data-a="wissel" data-i="${i}" aria-pressed="${p.ok}"><span>${h(p.k.t)}<small>${h(p.k.w||p.k.d)}</small></span><span>${p.ok?'Geraden':p.laat?'Te laat':'Niet geraden'}</span></button></li>`).join('')}</ul>
+ <div class="bar"><button class="groot" data-a="leggen">${n>LEG?'Kies jullie kaarten':n?'Naar de tijdlijn':'Verder'}</button></div>`},
+luister:()=>{const k=S.nu,t=S.teams[S.beurt];return kop()+`<div class="midden"><h2 tabindex="-1">Scan en luister</h2><p>Scan de code met een andere telefoon en druk op afspelen. In welk jaar kwam het voor het eerst uit?</p>
  <div class="qr">${qr(k)}</div>
  <a class="knop" id="speel" data-a="speel" href="${h(k.u||spotify(k))}" target="_blank" rel="noopener">Speel op deze telefoon</a>
  ${k.u?'':'<p>Let op: bij dit liedje toont Spotify de titel. Laat iemand scannen die niet meedoet.</p>'}
@@ -270,12 +339,15 @@ luister:()=>{const k=S.nu,t=S.teams[S.beurt];return kop()+`<div class="midden"><
  <div class="bar"><button class="groot" data-a="naarleg">Leg op de tijdlijn</button></div>`},
 leg:()=>{const t=actief(),l=t.lijn,k=geheim(S.nu);
  const gat=i=>{const aan=S.plek===i,tekst=l.length===0?'Hier':i===0?`Vóór ${jaar(l[0].y)}`:i===l.length?`Na ${jaar(l[i-1].y)}`:`Tussen ${jaar(l[i-1].y)} en ${jaar(l[i].y)}`;return `<li><button class="gat" id="gat${i}" data-a="plek" data-i="${i}" aria-pressed="${aan}">${aan?h(k.t):tekst}</button></li>`};
- return kop()+`<div class="plak"><div class="kaart"><small>${S.dief===null?`Kaart ${S.totaal-S.rij.length} van ${S.totaal}: waar hoort deze?`:'Kapen: waar hoort deze in jullie tijdlijn?'}</small><strong tabindex="-1">${h(k.t)}</strong><span>${h(k.d)}</span>${isLied(S.nu)?'<div><button class="tekst" data-a="terugqr">Nog eens luisteren</button></div>':''}</div></div>
- <ol class="lijn">${gat(0)}${l.map((x,i)=>rij(x)+gat(i+1)).join('')}</ol>
+ return kop()+`<div class="plak"><div class="kaart"><small>${S.dief===null?`Kaart ${S.totaal-S.rij.length} van ${S.totaal}`:'Kapen'}</small><strong tabindex="-1">${h(k.t)}</strong><span class="vraag">${h(vraag(k))}</span>
+ ${isWie(k)&&k.o&&S.dief===null?`<div class="duo"><button data-a="gd" data-i="0" aria-pressed="${!k.dood}">Geboortejaar</button><button data-a="gd" data-i="1" aria-pressed="${!!k.dood}">Sterfjaar</button></div>`:''}
+ ${isLied(k)?'<button class="tekst" data-a="terugqr">Nog eens luisteren</button>':''}</div></div>
+ <p>Tik op de plek waar dit jaar tussen past.</p><span class="richting" style="margin-top:10px">Vroeger</span>
+ <ol class="lijn">${gat(0)}${l.map((x,i)=>rij(x)+gat(i+1)).join('')}</ol><span class="richting" style="margin-bottom:16px">Later</span>
  <div class="bar"><button class="groot" data-a="vast" ${S.plek===null?'disabled':''}>${S.plek===null?'Kies een plek':'Leg vast'}</button></div>`},
-kaap:()=>{const k=geheim(S.nu);return kop()+`<div class="midden"><h2 tabindex="-1">Mis! ${h(actief().n)} mag kapen</h2><p>De kaart ligt niet goed bij ${h(S.teams[S.beurt].n)}. Leg hem goed in jullie eigen tijdlijn en hij is van jullie.</p><div class="kaart"><small>${h(k.c)}</small><strong>${h(k.t)}</strong><span>${h(k.d)}</span></div></div>
+kaap:()=>{const k=geheim(S.nu);return kop()+`<div class="midden"><h2 tabindex="-1">Mis! ${h(actief().n)} mag kapen</h2><p>De kaart ligt niet goed bij ${h(S.teams[S.beurt].n)}. Leg hem goed in jullie eigen tijdlijn en hij is van jullie.</p><div class="kaart"><small>${h(k.c)}</small><strong>${h(k.t)}</strong><span class="vraag">${h(vraag(k))}</span></div></div>
  <div class="bar"><button class="groot" data-a="kapen">Kaap de kaart</button></div>`},
-jaar:()=>{const t=actief(),k=S.nu;return kop()+`<div class="uitslag"><h2 tabindex="-1">${S.goed?(S.dief===null?'Raak!':'Gekaapt!'):'Helaas, mis'}</h2><div class="getal">${jaar(k.y)}</div><p><b>${h(k.t)}</b><br>${h(k.d)}</p>${isLied(k)?`<button class="ster" data-a="ster" aria-pressed="${!!S.ster}">${S.ster?'Ster gegeven aan':'Titel en artiest goed? Ster voor'} ${h(S.teams[S.beurt].n)}</button>`:''}${luister(k)}</div>
+jaar:()=>{const t=actief(),k=S.nu;return kop()+`<div class="uitslag"><h2 tabindex="-1">${S.goed?(S.dief===null?'Raak!':'Gekaapt!'):'Helaas, mis'}</h2><div class="getal">${jaar(k.y)}</div><p><b>${h(k.t)}</b><br>${isWie(k)?h(k.w)+'<br>'+(k.o?`Geboren in ${jaar(k.g)}, overleden in ${jaar(k.o)}`:`Geboren in ${jaar(k.g)}`):h(k.d)}</p>${isLied(k)?`<button class="ster" data-a="ster" aria-pressed="${!!S.ster}">${S.ster?'Ster gegeven aan':'Titel en artiest goed? Ster voor'} ${h(S.teams[S.beurt].n)}</button>`:''}${luister(k)}</div>
  ${S.goed?`<ol class="lijn">${t.lijn.map(x=>rij(x,sleutel(x)===sleutel(k))).join('')}</ol>`:''}
  <div class="bar"><button class="groot" data-a="volgende">${S.rij.length?'Volgende kaart':'Beurt afronden'}</button></div>`},
 einde:()=>kop()+`<div class="midden"><h2 tabindex="-1">${S.winst?`${kaarten(S.winst)} erbij`:'Geen kaarten erbij'}</h2>${stand()}</div><div class="bar"><button class="groot" data-a="team">${winnaar()?'Naar de uitslag':'Volgend team'}</button></div>`,
@@ -284,12 +356,13 @@ winst:()=>{const w=winnaar();return `<div class="midden"><h2 tabindex="-1" style
  <div class="bar"><button class="groot" data-a="revanche">Revanche</button><button data-a="naarhuis" style="flex:none">Begin</button></div>`}
 };
 const optie=(naam,w,label,aan,type='radio')=>`<label><input type="${type}" name="${naam}" value="${h(w)}" ${aan?'checked':''}><span>${h(label)}</span></label>`;
-const huis=()=>`<div class="twee"><div class="held"><h1 tabindex="-1">Ratelklok</h1>${gezicht()}<p>Leg uit tegen de klok, leg daarna alles op jaar.</p></div>
+const huis=()=>`<div class="twee"><div class="held"><h1 tabindex="-1">Ratelklok</h1>${gezicht()}<p>Raad tegen de klok, leg daarna alles op jaar.</p></div>
 <form class="opzet" id="opzet">
 ${S&&S.scherm!=='winst'?`<p style="margin-bottom:18px"><button type="button" style="width:100%;min-height:56px" data-a="hervat">Verder met ronde ${S.ronde}: ${h(S.teams[S.beurt].n)}</button></p>`:''}
 <fieldset><legend>Teams</legend>${P.namen.map((n,i)=>`<div class="team"><span class="stip" style="background:${KLEUR[i]}"></span><input type="text" id="team${i}" aria-label="Naam van team ${i+1}" maxlength="22" value="${h(n)}" autocomplete="off">${P.namen.length>2?`<button type="button" data-a="weg" data-i="${i}" aria-label="Team ${i+1} verwijderen">Weg</button>`:''}</div>`).join('')}
 ${P.namen.length<6?'<button type="button" data-a="erbij">Team toevoegen</button>':''}</fieldset>
-<fieldset><legend>Wat speel je?</legend><div class="keuze">${MODI.map(([w,l])=>optie('modus',w,l,P.modus===w)).join('')}</div></fieldset>
+<fieldset><legend>Rondes op de klok</legend><div class="keuze">${SOORTEN.map(x=>optie('rondes',x,RONDES[x].n,P.rondes.includes(x),'checkbox')).join('')}</div></fieldset>
+<fieldset><legend>Hoe moeilijk?</legend><div class="keuze">${NIVEAUS.map(([w,l])=>optie('niveau',w,l,P.niveau===w)).join('')}</div></fieldset>
 <fieldset><legend>Tijd per beurt</legend><div class="keuze">${[30,45,60].map(s=>optie('sec',s,s+' seconden',P.sec===s)).join('')}</div></fieldset>
 <fieldset><legend>Kaarten om te winnen</legend><div class="keuze">${[[6,'6, kort'],[10,'10, normaal'],[15,'15, lang']].map(([w,l])=>optie('doel',w,l,P.doel===w)).join('')}</div></fieldset>
 <fieldset><legend>Woorden over</legend><div class="keuze">${CATS.map(c=>optie('cats',c,c==='Eigen kaarten'?`${c} (${P.eigen.length})`:c,P.cats.includes(c),'checkbox')).join('')}</div></fieldset>
@@ -297,7 +370,7 @@ ${P.namen.length<6?'<button type="button" data-a="erbij">Team toevoegen</button>
 <div class="links"><button type="button" class="tekst" data-a="regels">Spelregels</button><button type="button" class="tekst" data-a="eigen">Eigen kaarten maken</button></div>
 <div class="bar" style="flex-direction:column;gap:0">${fout?`<p class="fout" role="alert">${h(fout)}</p>`:''}<button type="button" class="groot" data-a="start">Nieuw spel starten</button></div>
 </form></div>`;
-const leesOpzet=()=>{const f=$('opzet');if(!f)return;const d=new FormData(f);P.namen=P.namen.map((n,i)=>$('team'+i)?.value??n);P.sec=+d.get('sec');P.doel=+d.get('doel');P.modus=d.get('modus');P.cats=d.getAll('cats');P.kaap=d.has('kaap');P.geluid=d.has('geluid')};
+const leesOpzet=()=>{const f=$('opzet');if(!f)return;const d=new FormData(f);P.namen=P.namen.map((n,i)=>$('team'+i)?.value??n);P.sec=+d.get('sec');P.doel=+d.get('doel');P.rondes=d.getAll('rondes');P.niveau=d.get('niveau');P.cats=d.getAll('cats');P.kaap=d.has('kaap');P.geluid=d.has('geluid')};
 
 const teken=nieuw=>{
  app.className=thuis?'thuis':'';
@@ -309,7 +382,7 @@ const teken=nieuw=>{
 const tekenEigen=()=>{$('elijst').innerHTML=P.eigen.map((k,i)=>`<li><span><b>${jaar(k.y)}</b> ${h(k.t)}</span><button class="tekst" data-a="eweg" data-i="${i}" aria-label="${h(k.t)} verwijderen">Weg</button></li>`).join('')};
 
 const A={
- start,begin,verder,leggen:naarLeggen,vast:()=>S.plek!==null&&legVast(),volgende,team:volgendTeam,
+ start,draai,gekozen,begin,verder,leggen:naarLeggen,vast:()=>S.plek!==null&&legVast(),volgende,team:volgendTeam,
  pauze:()=>{pauze();teken()},goed:()=>klaarMet(true),pas:()=>S.passen&&klaarMet(false),
  wissel:i=>{const p=S.praat[i];if(!p.ok&&S.praat.filter(x=>x.ok).length>=MAX)return;p.ok=!p.ok;teken();app.querySelectorAll('.lijst button')[i].focus()},
  // Als losse app speelt het fragment hier af; in een ingesloten pagina mag dat niet en opent de link
@@ -318,7 +391,9 @@ const A={
   geluidje.src=S.nu.u;geluidje.play().then(()=>b.textContent='Stop',()=>{b.textContent='Afspelen lukt niet, scan de code'})},
  plek:i=>{S.plek=i;teken();$('gat'+i).focus({preventScroll:true})},
  naarleg:()=>{stil();S.scherm='leg';teken(true)},terugqr:()=>{S.scherm='luister';teken(true)},
- ruil:()=>{const t=S.teams[S.beurt],n=trekLied();if(!n||!t.ster)return;stil();t.ster--;S.nu=n;teken(true)},
+ ruil:()=>{const t=S.teams[S.beurt],n=trek('muziek');if(!n||!t.ster)return;stil();t.ster--;S.nu=n;teken(true)},
+ gd:i=>{kiesJaar(S.nu,!!i);S.plek=null;teken()},
+ kiesk:i=>{if(S.kies.includes(i))S.kies=S.kies.filter(x=>x!==i);else if(S.kies.length<LEG)S.kies.push(i);else return;teken();app.querySelectorAll('.lijst button')[i].focus({preventScroll:true})},
  ster:()=>{S.ster=!S.ster;S.teams[S.beurt].ster+=S.ster?1:-1;teken();app.querySelector('.ster').focus()},
  kapen:()=>{S.scherm='leg';teken(true)},
  stop:()=>{stil();$('stop').showModal()},naarhuis:()=>{$('stop').close();if(S.scherm==='winst')S=null;thuis=true;teken(true)},
@@ -336,15 +411,18 @@ document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id!=='efor
  P.eigen=P.eigen.filter(k=>k.t!==t);P.eigen.unshift({t,d:$('e-d').value.trim(),y});if(!P.cats.includes('Eigen kaarten'))P.cats.push('Eigen kaarten');
  e.target.reset();tekenEigen();teken();$('e-t').focus()});
 app.addEventListener('input',()=>{if(thuis){leesOpzet();bewaar()}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&!thuis&&S?.scherm==='uitleg'&&!S.pauze){pauze();teken()}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&!thuis&&loopt()&&!S.pauze){pauze();teken()}});
 
 let vorige=-1;
 setInterval(()=>{
- if(thuis||S?.scherm!=='uitleg'||S.pauze)return;
+ if(thuis||!loopt()||S.pauze)return;
+ const vol=S.sec*1000,telde=S.over>vol;
  S.over=Math.max(0,S.eind-Date.now());
+ if(telde&&S.over<=vol){toon(1040,.15);teken()}
+ if(S.over>vol){if($('af'))$('af').textContent=Math.ceil((S.over-vol)/1000);return}
  const n=Math.ceil(S.over/1000);
  $('taart')?.setAttribute('stroke-dasharray',S.over/S.sec/10+' 100');if($('tel'))$('tel').textContent=n;
- app.classList.toggle('ratel',n<=5);
+ app.classList.toggle('ratel',n<=5&&S.scherm==='uitleg');
  if(n!==vorige){vorige=n;if(n<=5&&n>0)toon(n%2?900:760,.05,.12)}
  if(!S.over)stopUitleg();
 },100);
